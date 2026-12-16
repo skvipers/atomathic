@@ -1,0 +1,68 @@
+// Run while python lab.py is serving on the same machine.
+const {chromium} = require('playwright-core');
+const assert = require('node:assert/strict');
+
+async function run() {
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({viewport: {width: 1280, height: 800}});
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    page.on('response', r => { if (!r.ok()) errors.push(r.status() + ' ' + r.url()); });
+    const base = 'http://127.0.0.1:' + (process.env.ATOMATHIC_PORT || '8765');
+    await page.goto(base + '/#chemistry/rings');
+    const toggle = page.locator('.expToggle');
+    const input = page.getByRole('combobox', {name: 'Поиск по всем опытам'});
+    const options = page.locator('#expList [role=option]');
+    await toggle.click();
+    assert.equal(await options.count(), 28);
+    await input.fill('фибоначчи');
+    await input.press('Enter');
+    await page.waitForSelector('#fibSettings:visible');
+    await page.keyboard.press('/');
+    assert.equal(await options.count(), 34);
+    await input.fill('счетчик');
+    await input.press('Enter');
+    await page.waitForSelector('#slCounter:visible');
+    await page.goBack();
+    await page.waitForSelector('#fibSettings:visible');
+    await toggle.click();
+    await input.fill('no-such-experiment');
+    assert.equal(await options.count(), 0);
+    await input.press('Enter');
+    await input.press('Escape');
+    assert(await toggle.evaluate(el => el === document.activeElement));
+    await toggle.click();
+    await input.fill('geometry/logic/');
+    await input.press('ArrowDown');
+    await input.press('Enter');
+    await page.waitForSelector('#syncSettings:visible');
+    await page.reload();
+    await page.waitForSelector('#syncSettings:visible');
+
+    for (const width of [320, 375, 720, 880, 1024, 1440]) {
+      await page.setViewportSize({width, height: 720});
+      for (const [query, selector] of [
+        ['rings', '#slRings'], ['пробелов', '#slClean'], ['фибоначчи', '#fibSettings'],
+      ]) {
+        await toggle.click();
+        await input.fill(query);
+        const box = await page.locator('#expPanel').boundingBox();
+        assert(box.x >= 0 && box.x + box.width <= width && box.y + box.height <= 721);
+        await options.first().click();
+        await page.waitForSelector(selector + ':visible');
+        const overflow = await page.evaluate(() => {
+          const buttons = document.querySelectorAll('.segments button, nav a, .expToggle');
+          return [...buttons].filter(el => el.clientWidth && el.scrollWidth > el.clientWidth + 2)
+            .map(el => el.textContent);
+        });
+        assert.deepEqual(overflow, [], query + ' at ' + width);
+      }
+    }
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+  }
+}
+
+run().catch(error => { console.error(error); process.exitCode = 1; });

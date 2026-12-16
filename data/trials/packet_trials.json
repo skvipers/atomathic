@@ -1,0 +1,600 @@
+{
+  "orbits": [
+    {
+      "period": 74152,
+      "marks": [
+        {
+          "move": 14838,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "direction": -1
+        },
+        {
+          "move": 40267,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "direction": 1
+        }
+      ],
+      "machine": [
+        40268
+      ],
+      "node2": [
+        70852
+      ],
+      "shortest": [
+        "11001"
+      ],
+      "suffix_counts": [
+        297,
+        5,
+        5,
+        5,
+        5,
+        1
+      ],
+      "corner_word": "100011"
+    },
+    {
+      "period": 74152,
+      "marks": [
+        {
+          "move": 30297,
+          "source": 25,
+          "corner": 26,
+          "destination": 24,
+          "direction": -1
+        },
+        {
+          "move": 55726,
+          "source": 24,
+          "corner": 26,
+          "destination": 25,
+          "direction": 1
+        }
+      ],
+      "machine": [
+        55727
+      ],
+      "node2": [
+        51380
+      ],
+      "shortest": [
+        "11001"
+      ],
+      "suffix_counts": [
+        297,
+        5,
+        5,
+        5,
+        5,
+        1
+      ],
+      "corner_word": "100011"
+    },
+    {
+      "period": 74152,
+      "marks": [
+        {
+          "move": 29848,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "direction": -1
+        },
+        {
+          "move": 55277,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "direction": 1
+        }
+      ],
+      "machine": [
+        55278
+      ],
+      "node2": [
+        11710
+      ],
+      "shortest": [
+        "11001"
+      ],
+      "suffix_counts": [
+        297,
+        5,
+        5,
+        5,
+        5,
+        1
+      ],
+      "corner_word": "100011"
+    },
+    {
+      "period": 74152,
+      "marks": [
+        {
+          "move": 5639,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "direction": -1
+        },
+        {
+          "move": 31068,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "direction": 1
+        }
+      ],
+      "machine": [
+        31069
+      ],
+      "node2": [
+        61653
+      ],
+      "shortest": [
+        "11001"
+      ],
+      "suffix_counts": [
+        297,
+        5,
+        5,
+        5,
+        5,
+        1
+      ],
+      "corner_word": "100011"
+    },
+    {
+      "period": 74152,
+      "marks": [
+        {
+          "move": 41551,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "direction": -1
+        },
+        {
+          "move": 66980,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "direction": 1
+        }
+      ],
+      "machine": [
+        66981
+      ],
+      "node2": [
+        23413
+      ],
+      "shortest": [
+        "11001"
+      ],
+      "suffix_counts": [
+        297,
+        5,
+        5,
+        5,
+        5,
+        1
+      ],
+      "corner_word": "100011"
+    },
+    {
+      "period": 74152,
+      "marks": [
+        {
+          "move": 6768,
+          "source": 24,
+          "corner": 26,
+          "destination": 25,
+          "direction": 1
+        },
+        {
+          "move": 55491,
+          "source": 25,
+          "corner": 26,
+          "destination": 24,
+          "direction": -1
+        }
+      ],
+      "machine": [
+        6769
+      ],
+      "node2": [
+        2422
+      ],
+      "shortest": [
+        "11001"
+      ],
+      "suffix_counts": [
+        297,
+        5,
+        5,
+        5,
+        5,
+        1
+      ],
+      "corner_word": "100011"
+    }
+  ],
+  "census": {
+    "states": 474552,
+    "cycles": 3836,
+    "marked_states": 222456,
+    "separated": [
+      {
+        "start": [
+          [
+            1,
+            0
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "corner": 0,
+        "delay": 5685
+      },
+      {
+        "start": [
+          [
+            14,
+            13
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            24,
+            26
+          ]
+        ],
+        "corner": 13,
+        "delay": 5685
+      },
+      {
+        "start": [
+          [
+            24,
+            26
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "corner": 26,
+        "delay": 5685
+      },
+      {
+        "start": [
+          [
+            1,
+            0
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            25,
+            26
+          ]
+        ],
+        "corner": 13,
+        "delay": 20391
+      },
+      {
+        "start": [
+          [
+            14,
+            13
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "corner": 26,
+        "delay": 20391
+      },
+      {
+        "start": [
+          [
+            24,
+            26
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "corner": 0,
+        "delay": 20391
+      },
+      {
+        "start": [
+          [
+            2,
+            0
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "corner": 0,
+        "delay": 51549
+      },
+      {
+        "start": [
+          [
+            12,
+            13
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            24,
+            26
+          ]
+        ],
+        "corner": 13,
+        "delay": 51549
+      },
+      {
+        "start": [
+          [
+            25,
+            26
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "corner": 26,
+        "delay": 51549
+      },
+      {
+        "start": [
+          [
+            1,
+            0
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            25,
+            26
+          ]
+        ],
+        "corner": 13,
+        "delay": 51987
+      },
+      {
+        "start": [
+          [
+            14,
+            13
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "corner": 26,
+        "delay": 51987
+      },
+      {
+        "start": [
+          [
+            24,
+            26
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "corner": 0,
+        "delay": 51987
+      }
+    ],
+    "marked_cycles": 3,
+    "perturbations": [
+      {
+        "period": 146262,
+        "delay": null
+      },
+      {
+        "period": 74152,
+        "delay": 66981
+      },
+      {
+        "period": 146262,
+        "delay": null
+      }
+    ]
+  },
+  "sizes": [
+    {
+      "size": 27,
+      "direction": 1,
+      "period": 74152,
+      "gap": 74152,
+      "matches": 1,
+      "events": [
+        {
+          "step": 0,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "local_index": 0,
+          "word": "100011"
+        }
+      ]
+    },
+    {
+      "size": 27,
+      "direction": -1,
+      "period": 74152,
+      "gap": 74152,
+      "matches": 1,
+      "events": [
+        {
+          "step": 0,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "local_index": 0,
+          "word": "000011"
+        }
+      ]
+    },
+    {
+      "size": 81,
+      "direction": 1,
+      "period": 537445,
+      "gap": 537445,
+      "matches": 2,
+      "events": [
+        {
+          "step": 0,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "local_index": 0,
+          "word": "100011"
+        }
+      ]
+    },
+    {
+      "size": 81,
+      "direction": -1,
+      "period": 6937974,
+      "gap": 2312658,
+      "matches": 3,
+      "events": [
+        {
+          "step": 0,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "local_index": 0,
+          "word": "000011"
+        },
+        {
+          "step": 2312658,
+          "source": 79,
+          "corner": 80,
+          "destination": 78,
+          "local_index": 18778,
+          "word": "000011"
+        },
+        {
+          "step": 4625316,
+          "source": 39,
+          "corner": 40,
+          "destination": 41,
+          "local_index": 39145,
+          "word": "000011"
+        }
+      ]
+    },
+    {
+      "size": 243,
+      "direction": 1,
+      "period": 103030047,
+      "gap": 34343349,
+      "matches": 6,
+      "events": [
+        {
+          "step": 0,
+          "source": 1,
+          "corner": 0,
+          "destination": 2,
+          "local_index": 0,
+          "word": "100011"
+        },
+        {
+          "step": 34343349,
+          "source": 122,
+          "corner": 121,
+          "destination": 120,
+          "local_index": 131069,
+          "word": "100011"
+        },
+        {
+          "step": 68686698,
+          "source": 240,
+          "corner": 242,
+          "destination": 241,
+          "local_index": 263343,
+          "word": "100011"
+        }
+      ]
+    },
+    {
+      "size": 243,
+      "direction": -1,
+      "period": 2370122,
+      "gap": 2370122,
+      "matches": 0,
+      "events": [
+        {
+          "step": 0,
+          "source": 2,
+          "corner": 0,
+          "destination": 1,
+          "local_index": 0,
+          "word": "000011"
+        }
+      ]
+    }
+  ]
+}

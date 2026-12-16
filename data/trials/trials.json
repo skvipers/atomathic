@@ -1,0 +1,324 @@
+{
+  "group": 3,
+  "probability": 70,
+  "steps": 6,
+  "trials": 32,
+  "longer": 32,
+  "summary": {
+    "n": {
+      "min": 141,
+      "median": 248.0,
+      "max": 359
+    },
+    "diameter": {
+      "min": 23,
+      "median": 37.0,
+      "max": 47
+    },
+    "control": {
+      "min": 10,
+      "median": 11.0,
+      "max": 12
+    },
+    "average": {
+      "min": 11.1379,
+      "median": 15.997050000000002,
+      "max": 21.1394
+    },
+    "control_average": {
+      "min": 5.3105,
+      "median": 6.10075,
+      "max": 6.6559
+    }
+  },
+  "records": [
+    {
+      "seed": 1,
+      "n": 221,
+      "edges": 330,
+      "diameter": 30,
+      "control": 10,
+      "average": 14.3683,
+      "control_average": 5.958
+    },
+    {
+      "seed": 2,
+      "n": 183,
+      "edges": 273,
+      "diameter": 32,
+      "control": 10,
+      "average": 13.3114,
+      "control_average": 5.7521
+    },
+    {
+      "seed": 3,
+      "n": 207,
+      "edges": 309,
+      "diameter": 33,
+      "control": 10,
+      "average": 14.3007,
+      "control_average": 5.9568
+    },
+    {
+      "seed": 4,
+      "n": 281,
+      "edges": 420,
+      "diameter": 37,
+      "control": 10,
+      "average": 18.0326,
+      "control_average": 6.2686
+    },
+    {
+      "seed": 5,
+      "n": 289,
+      "edges": 432,
+      "diameter": 39,
+      "control": 11,
+      "average": 17.5726,
+      "control_average": 6.2978
+    },
+    {
+      "seed": 6,
+      "n": 201,
+      "edges": 300,
+      "diameter": 30,
+      "control": 10,
+      "average": 13.9937,
+      "control_average": 5.7407
+    },
+    {
+      "seed": 7,
+      "n": 347,
+      "edges": 519,
+      "diameter": 47,
+      "control": 11,
+      "average": 21.1394,
+      "control_average": 6.5446
+    },
+    {
+      "seed": 8,
+      "n": 283,
+      "edges": 423,
+      "diameter": 39,
+      "control": 11,
+      "average": 17.067,
+      "control_average": 6.3714
+    },
+    {
+      "seed": 9,
+      "n": 225,
+      "edges": 336,
+      "diameter": 34,
+      "control": 10,
+      "average": 15.229,
+      "control_average": 5.9855
+    },
+    {
+      "seed": 10,
+      "n": 359,
+      "edges": 537,
+      "diameter": 45,
+      "control": 11,
+      "average": 20.1739,
+      "control_average": 6.6559
+    },
+    {
+      "seed": 11,
+      "n": 197,
+      "edges": 294,
+      "diameter": 30,
+      "control": 11,
+      "average": 14.0006,
+      "control_average": 5.8981
+    },
+    {
+      "seed": 12,
+      "n": 231,
+      "edges": 345,
+      "diameter": 35,
+      "control": 10,
+      "average": 15.7735,
+      "control_average": 5.9849
+    },
+    {
+      "seed": 13,
+      "n": 151,
+      "edges": 225,
+      "diameter": 25,
+      "control": 10,
+      "average": 11.6958,
+      "control_average": 5.508
+    },
+    {
+      "seed": 14,
+      "n": 213,
+      "edges": 318,
+      "diameter": 33,
+      "control": 11,
+      "average": 14.6028,
+      "control_average": 5.9673
+    },
+    {
+      "seed": 15,
+      "n": 351,
+      "edges": 525,
+      "diameter": 43,
+      "control": 11,
+      "average": 19.3283,
+      "control_average": 6.5833
+    },
+    {
+      "seed": 16,
+      "n": 267,
+      "edges": 399,
+      "diameter": 41,
+      "control": 10,
+      "average": 17.4614,
+      "control_average": 6.2209
+    },
+    {
+      "seed": 17,
+      "n": 275,
+      "edges": 411,
+      "diameter": 38,
+      "control": 11,
+      "average": 17.5017,
+      "control_average": 6.2419
+    },
+    {
+      "seed": 18,
+      "n": 241,
+      "edges": 360,
+      "diameter": 33,
+      "control": 10,
+      "average": 15.3168,
+      "control_average": 6.0248
+    },
+    {
+      "seed": 19,
+      "n": 229,
+      "edges": 342,
+      "diameter": 37,
+      "control": 11,
+      "average": 15.4764,
+      "control_average": 6.0119
+    },
+    {
+      "seed": 20,
+      "n": 327,
+      "edges": 489,
+      "diameter": 41,
+      "control": 11,
+      "average": 19.0685,
+      "control_average": 6.4935
+    },
+    {
+      "seed": 21,
+      "n": 233,
+      "edges": 348,
+      "diameter": 38,
+      "control": 10,
+      "average": 15.3147,
+      "control_average": 6.0483
+    },
+    {
+      "seed": 22,
+      "n": 227,
+      "edges": 339,
+      "diameter": 32,
+      "control": 10,
+      "average": 15.2868,
+      "control_average": 5.962
+    },
+    {
+      "seed": 23,
+      "n": 301,
+      "edges": 450,
+      "diameter": 40,
+      "control": 12,
+      "average": 17.6234,
+      "control_average": 6.4133
+    },
+    {
+      "seed": 24,
+      "n": 141,
+      "edges": 210,
+      "diameter": 23,
+      "control": 10,
+      "average": 11.1379,
+      "control_average": 5.3105
+    },
+    {
+      "seed": 25,
+      "n": 255,
+      "edges": 381,
+      "diameter": 35,
+      "control": 11,
+      "average": 16.2206,
+      "control_average": 6.1532
+    },
+    {
+      "seed": 26,
+      "n": 191,
+      "edges": 285,
+      "diameter": 34,
+      "control": 10,
+      "average": 13.6903,
+      "control_average": 5.6542
+    },
+    {
+      "seed": 27,
+      "n": 209,
+      "edges": 312,
+      "diameter": 32,
+      "control": 10,
+      "average": 14.4305,
+      "control_average": 5.9435
+    },
+    {
+      "seed": 28,
+      "n": 301,
+      "edges": 450,
+      "diameter": 43,
+      "control": 11,
+      "average": 18.5102,
+      "control_average": 6.316
+    },
+    {
+      "seed": 29,
+      "n": 281,
+      "edges": 420,
+      "diameter": 39,
+      "control": 11,
+      "average": 17.4771,
+      "control_average": 6.2629
+    },
+    {
+      "seed": 30,
+      "n": 277,
+      "edges": 414,
+      "diameter": 44,
+      "control": 11,
+      "average": 18.0059,
+      "control_average": 6.354
+    },
+    {
+      "seed": 31,
+      "n": 271,
+      "edges": 405,
+      "diameter": 41,
+      "control": 11,
+      "average": 16.9635,
+      "control_average": 6.2281
+    },
+    {
+      "seed": 32,
+      "n": 347,
+      "edges": 519,
+      "diameter": 41,
+      "control": 11,
+      "average": 19.0965,
+      "control_average": 6.5778
+    }
+  ]
+}

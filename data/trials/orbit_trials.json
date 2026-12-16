@@ -1,0 +1,317 @@
+{
+  "small": {
+    "total": 13824,
+    "silent": 3912,
+    "exchanged": 98,
+    "permutations": {
+      "1": 84,
+      "2": 14
+    },
+    "periods": {
+      "54": 24,
+      "20481": 1,
+      "113403": 2,
+      "822087": 13,
+      "3876399": 82,
+      "6467448": 388,
+      "19873506": 402,
+      "38776296": 765,
+      "108026868": 2235
+    },
+    "example": 20481
+  },
+  "large": {
+    "period": 70508109324,
+    "labelled": 70508109324,
+    "ticks": [
+      {
+        "slot": 0,
+        "corner": 0,
+        "target": 2,
+        "count": 25007,
+        "first": 1,
+        "second": 117145
+      },
+      {
+        "slot": 0,
+        "corner": 0,
+        "target": 1,
+        "count": 24929,
+        "first": 3209815,
+        "second": 7895815
+      },
+      {
+        "slot": 0,
+        "corner": 13,
+        "target": 14,
+        "count": 24800,
+        "first": 569149,
+        "second": 949603
+      },
+      {
+        "slot": 0,
+        "corner": 13,
+        "target": 12,
+        "count": 24690,
+        "first": 4418503,
+        "second": 7396093
+      },
+      {
+        "slot": 0,
+        "corner": 26,
+        "target": 25,
+        "count": 24827,
+        "first": 385783,
+        "second": 1149103
+      },
+      {
+        "slot": 0,
+        "corner": 26,
+        "target": 24,
+        "count": 24820,
+        "first": 329239,
+        "second": 1856467
+      },
+      {
+        "slot": 1,
+        "corner": 0,
+        "target": 2,
+        "count": 24973,
+        "first": 3093776,
+        "second": 6366356
+      },
+      {
+        "slot": 1,
+        "corner": 0,
+        "target": 1,
+        "count": 24727,
+        "first": 12466904,
+        "second": 12897548
+      },
+      {
+        "slot": 1,
+        "corner": 13,
+        "target": 14,
+        "count": 24819,
+        "first": 11958014,
+        "second": 14370434
+      },
+      {
+        "slot": 1,
+        "corner": 13,
+        "target": 12,
+        "count": 24807,
+        "first": 4004804,
+        "second": 12132302
+      },
+      {
+        "slot": 1,
+        "corner": 26,
+        "target": 25,
+        "count": 24298,
+        "first": 2948,
+        "second": 594218
+      },
+      {
+        "slot": 1,
+        "corner": 26,
+        "target": 24,
+        "count": 24774,
+        "first": 416174,
+        "second": 1692302
+      },
+      {
+        "slot": 2,
+        "corner": 0,
+        "target": 2,
+        "count": 24853,
+        "first": 353217,
+        "second": 609789
+      },
+      {
+        "slot": 2,
+        "corner": 0,
+        "target": 1,
+        "count": 24756,
+        "first": 761679,
+        "second": 929829
+      },
+      {
+        "slot": 2,
+        "corner": 13,
+        "target": 14,
+        "count": 25173,
+        "first": 2091765,
+        "second": 2093679
+      },
+      {
+        "slot": 2,
+        "corner": 13,
+        "target": 12,
+        "count": 24997,
+        "first": 558531,
+        "second": 1203795
+      },
+      {
+        "slot": 2,
+        "corner": 26,
+        "target": 25,
+        "count": 24466,
+        "first": 1122411,
+        "second": 1403889
+      },
+      {
+        "slot": 2,
+        "corner": 26,
+        "target": 24,
+        "count": 24546,
+        "first": 2590581,
+        "second": 7637373
+      },
+      {
+        "slot": 3,
+        "corner": 0,
+        "target": 2,
+        "count": 24715,
+        "first": 4055380,
+        "second": 4968094
+      },
+      {
+        "slot": 3,
+        "corner": 0,
+        "target": 1,
+        "count": 24664,
+        "first": 2410378,
+        "second": 3406858
+      },
+      {
+        "slot": 3,
+        "corner": 13,
+        "target": 14,
+        "count": 24775,
+        "first": 64,
+        "second": 900358
+      },
+      {
+        "slot": 3,
+        "corner": 13,
+        "target": 12,
+        "count": 25039,
+        "first": 760708,
+        "second": 2038444
+      },
+      {
+        "slot": 3,
+        "corner": 26,
+        "target": 25,
+        "count": 24699,
+        "first": 915436,
+        "second": 3311554
+      },
+      {
+        "slot": 3,
+        "corner": 26,
+        "target": 24,
+        "count": 24710,
+        "first": 12752758,
+        "second": 14341324
+      },
+      {
+        "slot": 4,
+        "corner": 0,
+        "target": 2,
+        "count": 24733,
+        "first": 1017425,
+        "second": 4945439
+      },
+      {
+        "slot": 4,
+        "corner": 0,
+        "target": 1,
+        "count": 25034,
+        "first": 971507,
+        "second": 2354747
+      },
+      {
+        "slot": 4,
+        "corner": 13,
+        "target": 14,
+        "count": 24978,
+        "first": 1083011,
+        "second": 3035081
+      },
+      {
+        "slot": 4,
+        "corner": 13,
+        "target": 12,
+        "count": 24482,
+        "first": 5608949,
+        "second": 13607567
+      },
+      {
+        "slot": 4,
+        "corner": 26,
+        "target": 25,
+        "count": 24772,
+        "first": 1426763,
+        "second": 2517791
+      },
+      {
+        "slot": 4,
+        "corner": 26,
+        "target": 24,
+        "count": 24781,
+        "first": 2361035,
+        "second": 11243525
+      },
+      {
+        "slot": 5,
+        "corner": 0,
+        "target": 2,
+        "count": 25271,
+        "first": 265668,
+        "second": 759240
+      },
+      {
+        "slot": 5,
+        "corner": 0,
+        "target": 1,
+        "count": 24541,
+        "first": 3035202,
+        "second": 5499666
+      },
+      {
+        "slot": 5,
+        "corner": 13,
+        "target": 14,
+        "count": 24624,
+        "first": 918654,
+        "second": 1700190
+      },
+      {
+        "slot": 5,
+        "corner": 13,
+        "target": 12,
+        "count": 24903,
+        "first": 554610,
+        "second": 1049838
+      },
+      {
+        "slot": 5,
+        "corner": 26,
+        "target": 25,
+        "count": 24769,
+        "first": 2569230,
+        "second": 4528260
+      },
+      {
+        "slot": 5,
+        "corner": 26,
+        "target": 24,
+        "count": 24624,
+        "first": 5261544,
+        "second": 5742576
+      }
+    ]
+  }
+}

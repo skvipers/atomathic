@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite Atomathic and identify the experiment number and Git revision you used."
+type: software
+title: "Atomathic"
+abstract: "A laboratory for experimental mathematics and emergent computation using local interactions."
+authors:
+  - name: "skvipers"
+    website: "https://github.com/skvipers"
+repository-code: "https://github.com/skvipers/atomathic"
+version: "0.1.0"
+license: Apache-2.0
+keywords:
+  - cellular automata
+  - experimental mathematics
+  - emergent computation
+  - branching programs

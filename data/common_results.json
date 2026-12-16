@@ -1,0 +1,376 @@
+{
+  "worlds": 4096,
+  "triples": 64,
+  "projections": [
+    {
+      "code": "030-110",
+      "view": "0010",
+      "side": "left"
+    },
+    {
+      "code": "033-110",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-112",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-130",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-132",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-310",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-312",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-330",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "033-332",
+      "view": "0011",
+      "side": "left"
+    },
+    {
+      "code": "110-030",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-031",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-032",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-130",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-131",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-132",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-133",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-230",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-231",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-232",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-233",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-330",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-331",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-332",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "110-333",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "112-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "130-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "132-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "220-300",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-301",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-302",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-310",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-311",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-312",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-313",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-320",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-321",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-322",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-323",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-330",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-331",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-332",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "220-333",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "221-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "230-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "231-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "300-220",
+      "view": "0100",
+      "side": "right"
+    },
+    {
+      "code": "303-220",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-221",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-230",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-231",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-320",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-321",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-330",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "303-331",
+      "view": "0101",
+      "side": "right"
+    },
+    {
+      "code": "310-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "312-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "320-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "321-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "330-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "330-110",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "330-220",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "330-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "331-303",
+      "view": "0110",
+      "side": "right"
+    },
+    {
+      "code": "332-033",
+      "view": "0110",
+      "side": "left"
+    },
+    {
+      "code": "333-110",
+      "view": "0111",
+      "side": "left"
+    },
+    {
+      "code": "333-220",
+      "view": "0111",
+      "side": "right"
+    }
+  ],
+  "networks": [
+    {
+      "size": 27,
+      "edges": 39,
+      "horizontal": 13,
+      "diagonal": 26,
+      "height": 8
+    },
+    {
+      "size": 81,
+      "edges": 120,
+      "horizontal": 40,
+      "diagonal": 80,
+      "height": 16
+    },
+    {
+      "size": 243,
+      "edges": 363,
+      "horizontal": 121,
+      "diagonal": 242,
+      "height": 32
+    },
+    {
+      "size": 729,
+      "edges": 1092,
+      "horizontal": 364,
+      "diagonal": 728,
+      "height": 64
+    }
+  ]
+}

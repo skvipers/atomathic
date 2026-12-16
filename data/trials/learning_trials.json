@@ -1,0 +1,9 @@
+{
+  "cases": 16448,
+  "patterns": 8192,
+  "rounds": 13,
+  "nodes": 545860,
+  "degree": 386,
+  "sweeps": 60736,
+  "reversed": 16448
+}

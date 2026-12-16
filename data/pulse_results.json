@@ -1,0 +1,148 @@
+[
+  {
+    "m": 15,
+    "limit": 9,
+    "more": -1,
+    "states": 4952515
+  },
+  {
+    "m": 14,
+    "limit": 9,
+    "more": 5,
+    "states": 6227544,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 13,
+    "limit": 9,
+    "more": 5,
+    "states": 6227544,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 12,
+    "limit": 9,
+    "more": 5,
+    "states": 6227568,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 11,
+    "limit": 9,
+    "more": 5,
+    "states": 6228049,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 10,
+    "limit": 9,
+    "more": 5,
+    "states": 6229227,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 9,
+    "limit": 9,
+    "more": 5,
+    "states": 6232368,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 8,
+    "limit": 9,
+    "more": 5,
+    "states": 6244637,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 7,
+    "limit": 9,
+    "more": 5,
+    "states": 6318610,
+    "found_mass": null,
+    "found_sync": null,
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 6,
+    "limit": 9,
+    "more": 5,
+    "states": 6625934,
+    "found_mass": "1001001001000000000001001000001000000000001000001",
+    "found_sync": "0000100100000010000010010000000000000000000000001100000000101",
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 5,
+    "limit": 9,
+    "more": 5,
+    "states": 7502246,
+    "found_mass": "0010100101000001001000001001",
+    "found_sync": "010010001000010000010010000000001000001000001",
+    "uncertain_mass": "1000001000000000000100100100000000001000001000000000001001",
+    "uncertain_sync": null
+  },
+  {
+    "m": 4,
+    "limit": 6,
+    "more": 5,
+    "states": 221514,
+    "found_mass": "0000100101000001001",
+    "found_sync": "01000000011010010000000000000001",
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 3,
+    "limit": 5,
+    "more": 5,
+    "states": 62393,
+    "found_mass": "1001000000000001000001",
+    "found_sync": "10010000000000010010000001",
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  },
+  {
+    "m": 2,
+    "limit": 4,
+    "more": 5,
+    "states": 16670,
+    "found_mass": "1001",
+    "found_sync": "100100000000011",
+    "uncertain_mass": "0100000010001",
+    "uncertain_sync": null
+  },
+  {
+    "m": 1,
+    "limit": 2,
+    "more": 5,
+    "states": 627,
+    "found_mass": "10001",
+    "found_sync": "10001",
+    "uncertain_mass": null,
+    "uncertain_sync": null
+  }
+]

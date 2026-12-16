@@ -1,0 +1,206 @@
+[
+  {
+    "action": "pass",
+    "event": 1,
+    "trigger": 2,
+    "first": null,
+    "timed": null,
+    "law": {
+      "period": 42,
+      "bits": "101010101010",
+      "answerAt": null
+    },
+    "move": {
+      "period": 21,
+      "bits": "101010101010",
+      "answerAt": null
+    }
+  },
+  {
+    "action": "pass",
+    "event": 2,
+    "trigger": 63,
+    "first": null,
+    "timed": null,
+    "law": {
+      "period": 42,
+      "bits": "010101010101",
+      "answerAt": null
+    },
+    "move": {
+      "period": 21,
+      "bits": "010101010101",
+      "answerAt": null
+    }
+  },
+  {
+    "action": "pass",
+    "event": 3,
+    "trigger": 65,
+    "first": null,
+    "timed": null,
+    "law": {
+      "period": 42,
+      "bits": "101010101010",
+      "answerAt": null
+    },
+    "move": {
+      "period": 21,
+      "bits": "101010101010",
+      "answerAt": null
+    }
+  },
+  {
+    "action": "pass",
+    "event": 4,
+    "trigger": 126,
+    "first": null,
+    "timed": null,
+    "law": {
+      "period": 42,
+      "bits": "010101010101",
+      "answerAt": null
+    },
+    "move": {
+      "period": 21,
+      "bits": "010101010101",
+      "answerAt": null
+    }
+  },
+  {
+    "action": "hold",
+    "event": 1,
+    "trigger": 2,
+    "first": 65,
+    "timed": 58,
+    "law": {
+      "period": 42,
+      "bits": "00000000000000000000000000000000000000000000000000000000000000000",
+      "answerAt": 2019
+    },
+    "move": {
+      "period": 48754,
+      "bits": "00000000000000000000000000000000000000000000000000000000000000001",
+      "answerAt": 3698
+    }
+  },
+  {
+    "action": "hold",
+    "event": 2,
+    "trigger": 63,
+    "first": null,
+    "timed": null,
+    "law": {
+      "period": 42,
+      "bits": "101010101010",
+      "answerAt": null
+    },
+    "move": {
+      "period": 21,
+      "bits": "101010101010",
+      "answerAt": null
+    }
+  },
+  {
+    "action": "hold",
+    "event": 3,
+    "trigger": 65,
+    "first": 65,
+    "timed": 58,
+    "law": {
+      "period": 42,
+      "bits": "00000000000000000000000000000000000000000000000000000000000000000",
+      "answerAt": 2019
+    },
+    "move": {
+      "period": 48754,
+      "bits": "00000000000000000000000000000000000000000000000000000000000000001",
+      "answerAt": 3698
+    }
+  },
+  {
+    "action": "hold",
+    "event": 4,
+    "trigger": 126,
+    "first": null,
+    "timed": null,
+    "law": {
+      "period": 42,
+      "bits": "101010101010",
+      "answerAt": null
+    },
+    "move": {
+      "period": 21,
+      "bits": "101010101010",
+      "answerAt": null
+    }
+  },
+  {
+    "action": "reflect",
+    "event": 1,
+    "trigger": 2,
+    "first": 7,
+    "timed": 58,
+    "law": {
+      "period": 42,
+      "bits": "000000100000",
+      "answerAt": 61
+    },
+    "move": {
+      "period": 48754,
+      "bits": "000000000000",
+      "answerAt": 63
+    }
+  },
+  {
+    "action": "reflect",
+    "event": 2,
+    "trigger": 63,
+    "first": 4,
+    "timed": 23,
+    "law": {
+      "period": 42,
+      "bits": "000000010000",
+      "answerAt": 27
+    },
+    "move": {
+      "period": 48754,
+      "bits": "000100000000",
+      "answerAt": 26
+    }
+  },
+  {
+    "action": "reflect",
+    "event": 3,
+    "trigger": 65,
+    "first": 7,
+    "timed": 58,
+    "law": {
+      "period": 42,
+      "bits": "000000100000",
+      "answerAt": 61
+    },
+    "move": {
+      "period": 48754,
+      "bits": "000000000000",
+      "answerAt": 63
+    }
+  },
+  {
+    "action": "reflect",
+    "event": 4,
+    "trigger": 126,
+    "first": 4,
+    "timed": 23,
+    "law": {
+      "period": 42,
+      "bits": "000000010000",
+      "answerAt": 27
+    },
+    "move": {
+      "period": 48754,
+      "bits": "000100000000",
+      "answerAt": 26
+    }
+  }
+]

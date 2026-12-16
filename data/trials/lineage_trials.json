@@ -1,0 +1,120 @@
+{
+  "cases": 168192,
+  "nodes": 955786,
+  "degree": 1682,
+  "sweeps": 31536,
+  "groups": [
+    {
+      "policy": "trust",
+      "late": false,
+      "damage": false,
+      "cases": 9344,
+      "probes": 0,
+      "stale": 584
+    },
+    {
+      "policy": "trust",
+      "late": false,
+      "damage": true,
+      "cases": 18688,
+      "probes": 0,
+      "stale": 0
+    },
+    {
+      "policy": "trust",
+      "late": true,
+      "damage": false,
+      "cases": 9344,
+      "probes": 0,
+      "stale": 1752
+    },
+    {
+      "policy": "trust",
+      "late": true,
+      "damage": true,
+      "cases": 18688,
+      "probes": 0,
+      "stale": 4672
+    },
+    {
+      "policy": "origin",
+      "late": false,
+      "damage": false,
+      "cases": 9344,
+      "probes": 1168,
+      "stale": 0
+    },
+    {
+      "policy": "origin",
+      "late": false,
+      "damage": true,
+      "cases": 18688,
+      "probes": 0,
+      "stale": 0
+    },
+    {
+      "policy": "origin",
+      "late": true,
+      "damage": false,
+      "cases": 9344,
+      "probes": 1168,
+      "stale": 1168
+    },
+    {
+      "policy": "origin",
+      "late": true,
+      "damage": true,
+      "cases": 18688,
+      "probes": 0,
+      "stale": 4672
+    },
+    {
+      "policy": "always",
+      "late": false,
+      "damage": false,
+      "cases": 9344,
+      "probes": 2336,
+      "stale": 0
+    },
+    {
+      "policy": "always",
+      "late": false,
+      "damage": true,
+      "cases": 18688,
+      "probes": 4672,
+      "stale": 0
+    },
+    {
+      "policy": "always",
+      "late": true,
+      "damage": false,
+      "cases": 9344,
+      "probes": 2336,
+      "stale": 0
+    },
+    {
+      "policy": "always",
+      "late": true,
+      "damage": true,
+      "cases": 18688,
+      "probes": 4672,
+      "stale": 0
+    }
+  ],
+  "equal_budget": [
+    {
+      "late": false,
+      "blind": 2336,
+      "probes": 1168,
+      "unlabelled": 292,
+      "labelled": 0
+    },
+    {
+      "late": true,
+      "blind": 2336,
+      "probes": 1168,
+      "unlabelled": 876,
+      "labelled": 1168
+    }
+  ]
+}

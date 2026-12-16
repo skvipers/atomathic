@@ -1,0 +1,332 @@
+{
+  "direct": [
+    {
+      "width": 1,
+      "all_starts": 4,
+      "orbit_steps": 6
+    },
+    {
+      "width": 2,
+      "all_starts": 16,
+      "orbit_steps": 24
+    },
+    {
+      "width": 3,
+      "all_starts": 64,
+      "orbit_steps": 72
+    },
+    {
+      "width": 4,
+      "all_starts": 256,
+      "orbit_steps": 192
+    },
+    {
+      "width": 5,
+      "all_starts": 1024,
+      "orbit_steps": 480
+    },
+    {
+      "width": 6,
+      "all_starts": 0,
+      "orbit_steps": 1152
+    },
+    {
+      "width": 7,
+      "all_starts": 0,
+      "orbit_steps": 2688
+    },
+    {
+      "width": 8,
+      "all_starts": 0,
+      "orbit_steps": 6144
+    }
+  ],
+  "sensor": [
+    {
+      "bits": 1,
+      "checked": 4,
+      "bound": 2,
+      "minimum": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "signals": [
+        "00",
+        "01"
+      ]
+    },
+    {
+      "bits": 2,
+      "checked": 16,
+      "bound": 6,
+      "minimum": 5,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "signals": [
+        "00000",
+        "00001"
+      ]
+    },
+    {
+      "bits": 3,
+      "checked": 64,
+      "bound": 10,
+      "minimum": 8,
+      "pairs": [
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "signals": [
+        "00001010",
+        "00001011"
+      ]
+    },
+    {
+      "bits": 4,
+      "checked": 256,
+      "bound": 12,
+      "minimum": 10,
+      "pairs": [
+        [
+          2,
+          0
+        ],
+        [
+          15,
+          2
+        ]
+      ],
+      "signals": [
+        "0000010110",
+        "0000010111"
+      ]
+    },
+    {
+      "bits": 5,
+      "checked": 1024,
+      "bound": 16,
+      "minimum": 14,
+      "pairs": [
+        [
+          29,
+          9
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "signals": [
+        "00010111101000",
+        "00010111101001"
+      ]
+    },
+    {
+      "bits": 6,
+      "checked": 4096,
+      "bound": 18,
+      "minimum": 18,
+      "pairs": [
+        [
+          12,
+          2
+        ],
+        [
+          42,
+          23
+        ]
+      ],
+      "signals": [
+        "000010100000001010",
+        "000010100000001011"
+      ]
+    },
+    {
+      "bits": 7,
+      "checked": 16384,
+      "bound": 22,
+      "minimum": 20,
+      "pairs": [
+        [
+          11,
+          13
+        ],
+        [
+          84,
+          47
+        ]
+      ],
+      "signals": [
+        "00001000011000010110",
+        "00001000011000010111"
+      ]
+    },
+    {
+      "bits": 8,
+      "checked": 65536,
+      "bound": 24,
+      "minimum": 24,
+      "pairs": [
+        [
+          193,
+          93
+        ],
+        [
+          81,
+          4
+        ]
+      ],
+      "signals": [
+        "000101100110011001111010",
+        "000101100110011001111011"
+      ]
+    }
+  ],
+  "orbits": [
+    {
+      "width": 1,
+      "pairs": 4,
+      "cycles": 2,
+      "periods": {
+        "1": 1,
+        "3": 1
+      },
+      "half_checks": 0,
+      "projections": 0,
+      "same_step_differences": 0
+    },
+    {
+      "width": 2,
+      "pairs": 16,
+      "cycles": 4,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2
+      },
+      "half_checks": 12,
+      "projections": 16,
+      "same_step_differences": 12
+    },
+    {
+      "width": 3,
+      "pairs": 64,
+      "cycles": 8,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2,
+        "12": 4
+      },
+      "half_checks": 60,
+      "projections": 128,
+      "same_step_differences": 108
+    },
+    {
+      "width": 4,
+      "pairs": 256,
+      "cycles": 16,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2,
+        "12": 4,
+        "24": 8
+      },
+      "half_checks": 252,
+      "projections": 768,
+      "same_step_differences": 684
+    },
+    {
+      "width": 5,
+      "pairs": 1024,
+      "cycles": 32,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2,
+        "12": 4,
+        "24": 8,
+        "48": 16
+      },
+      "half_checks": 1020,
+      "projections": 4096,
+      "same_step_differences": 3756
+    },
+    {
+      "width": 6,
+      "pairs": 4096,
+      "cycles": 64,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2,
+        "12": 4,
+        "24": 8,
+        "48": 16,
+        "96": 32
+      },
+      "half_checks": 4092,
+      "projections": 20480,
+      "same_step_differences": 19116
+    },
+    {
+      "width": 7,
+      "pairs": 16384,
+      "cycles": 128,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2,
+        "12": 4,
+        "24": 8,
+        "48": 16,
+        "96": 32,
+        "192": 64
+      },
+      "half_checks": 16380,
+      "projections": 98304,
+      "same_step_differences": 92844
+    },
+    {
+      "width": 8,
+      "pairs": 65536,
+      "cycles": 256,
+      "periods": {
+        "1": 1,
+        "3": 1,
+        "6": 2,
+        "12": 4,
+        "24": 8,
+        "48": 16,
+        "96": 32,
+        "192": 64,
+        "384": 128
+      },
+      "half_checks": 65532,
+      "projections": 458752,
+      "same_step_differences": 436908
+    }
+  ]
+}

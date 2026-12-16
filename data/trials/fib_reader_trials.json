@@ -1,0 +1,29 @@
+[
+  {
+    "bits": 1,
+    "samples": 5,
+    "nodes": 10478,
+    "degree": 50,
+    "pulses": 17,
+    "sweeps": 1060,
+    "checked": 24
+  },
+  {
+    "bits": 2,
+    "samples": 11,
+    "nodes": 60762,
+    "degree": 506,
+    "pulses": 33,
+    "sweeps": 4664,
+    "checked": 192
+  },
+  {
+    "bits": 3,
+    "samples": 18,
+    "nodes": 348170,
+    "degree": 3434,
+    "pulses": 51,
+    "sweeps": 11448,
+    "checked": 57
+  }
+]

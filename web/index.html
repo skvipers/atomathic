@@ -1,0 +1,2099 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atomathic · Лаборатория</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236947e9'/%3E%3Cpath d='M7 25 16 6l9 19M11 18h10' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<script defer src="/experiments.js"></script>
+<script defer src="/packet.js"></script>
+<script defer src="/relay.js"></script>
+<script defer src="/assembly.js"></script>
+<script defer src="/readout.js"></script>
+<script defer src="/wake.js"></script>
+<script defer src="/replay.js"></script>
+<script defer src="/rewrite.js"></script>
+<script defer src="/branch.js"></script>
+<script defer src="/fused.js"></script>
+<script defer src="/tape.js"></script>
+<script defer src="/ripple.js"></script>
+<script defer src="/fibonacci.js"></script>
+<script defer src="/fib_reader.js"></script>
+<script defer src="/witness.js"></script>
+<script defer src="/researcher.js"></script>
+<script defer src="/inheritance.js"></script>
+<script defer src="/lineage.js"></script>
+<script defer src="/network.js"></script>
+<script defer src="/copy_bit.js"></script>
+<script defer src="/registers.js"></script>
+<script defer src="/adder.js"></script>
+<script defer src="/cascade.js"></script>
+<script defer src="/chemistry.js"></script>
+<script defer src="/formation.js"></script>
+<script defer src="/receiver.js"></script>
+<script defer src="/silence.js"></script>
+<script defer src="/interval.js"></script>
+<script defer src="/pulse.js"></script>
+<script defer src="/program.js"></script>
+<script defer src="/open-tape.js"></script>
+<script defer src="/clean.js"></script>
+<script defer src="/ring-scan.js"></script>
+<script defer src="/rings.js"></script>
+<script defer src="/selflab.js"></script>
+<script defer src="/learning.js"></script>
+<script defer src="/logic.js"></script>
+<link rel="stylesheet" href="/style.css"><script defer src="/space.js"></script><script defer src="/causal.js"></script><script defer src="/clock.js"></script><script defer src="/pair.js"></script><script defer src="/research.js"></script><script defer src="/listen.js"></script><script defer src="/chaos.js"></script><script defer src="/memory.js"></script><script defer src="/change.js"></script><script defer src="/causes.js"></script><script defer src="/active.js"></script><script defer src="/app.js"></script>
+<link rel="stylesheet" href="/selflab.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#lab"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2"><ellipse cx="20" cy="20" rx="18" ry="7" transform="rotate(45 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="7" transform="rotate(-45 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor"/><circle cx="31" cy="7" r="3" fill="currentColor"/></svg>Atomathic</a>
+<nav><a href="#lab" data-i="lab">Лаборатория</a><a href="#chemistry" data-i="chemistry">Химия</a><a href="#geometry" data-i="cube">Геометрия</a><a href="#observers" data-i="layers">Наблюдатели</a><a href="#evo" data-i="dna">Эволюция</a><a href="#atlas" data-i="grid">Атлас</a><a href="#saved" data-i="star">Избранное</a></nav>
+<div class="end"><span id="online">Локально</span><button data-i="help" class="icon" title="Как пользоваться" id="help"></button></div>
+</div></header>
+<main class="wrap">
+<section id="chemistry" hidden>
+<div class="intro"><h1>Химия столкновений</h1></div>
+<div class="layout slLab" id="slPanel" hidden>
+  <aside class="card panel">
+    <div id="slEmission" hidden>
+      <h2>Сигнал из столкновений</h2>
+      <label>Источник<select id="emKind">
+        <option value="single">42 клетки · сдвиг на 2</option>
+        <option value="move">30 клеток · сдвиг на 12</option>
+        <option value="short">18 клеток · два сдвига</option>
+        <option value="spaced">40 клеток · без соседей</option>
+      </select></label>
+      <div class="segments" id="emBit"><button>Бит 0</button><button>Бит 1</button></div>
+      <p id="emTip"></p><div id="emSeed" aria-label="Стартовый участок источника"></div>
+      <hr>
+      <label>Приёмник при u = 0<select id="emPhase">
+        <option value="0">Форма 2 · рабочая фаза</option>
+        <option value="1">Форма 21</option><option value="2">Форма 221</option>
+        <option value="3">Форма 202</option><option value="4">Форма 2121</option>
+        <option value="5">Форма 2202</option><option value="off">Убрать приёмник</option>
+      </select></label>
+      <p>Пунктир отмечает две линии измерения. Первая ловит пакет от источника, вторая — выход после встречи с M.</p>
+    </div>
+    <div id="slRhythm" hidden>
+      <h2>Деление частоты</h2>
+      <p>В двух рядах единиц расстояния между соседями отличаются на одну клетку. На стыке собирается цепочка M.</p>
+      <label>Число пар<select id="rhDepth"><option>1</option><option selected>2</option><option>3</option></select></label>
+      <label class="slRange">Расстояния <output id="rhPitch"></output></label>
+      <input id="rhD" aria-label="Интервал входа" type="range" min="4" max="160" step="6" value="22">
+      <label>Серии по <span id="rhSize"></span> единиц<select id="rhRepeats"><option>1</option><option>2</option><option>3</option></select></label>
+      <div class="slExamples"><button id="rhFit">Развести M</button><button id="rhTight">Сблизить</button></div>
+      <p id="rhTip"></p>
+    </div>
+    <div id="slSubtraction" hidden>
+      <h2>Вычитание на границе</h2>
+      <label>Шаг двух рядов<select id="sbLarge"><option value="0">9 и 10 клеток</option><option value="1">9 и 8 клеток</option></select></label>
+      <label class="slRange" for="sbA">Левый ряд · a <output id="sbAv"></output></label>
+      <input id="sbA" type="range" min="0" max="12" value="5">
+      <label class="slRange" for="sbB">Правый ряд · b <output id="sbBv"></output></label>
+      <input id="sbB" type="range" min="0" max="12" value="3">
+      <div class="slExamples"><button id="sbSwap">Поменять a и b</button><button id="sbEqual">Поровну</button></div>
+      <p id="sbTip"></p>
+      <hr><h3>Один блок под лупой</h3>
+      <p>Время u идёт вниз. Входные единицы приходят слева. Бирюзовый цвет означает 1, оранжевый — 2.</p>
+    </div>
+    <div id="slCounter" hidden>
+      <h2>Память в длине цепочки</h2>
+      <div class="segments" id="ctMode"><button>Скобки</button><button>Программа</button></div>
+      <label id="ctInitialLabel">Начальное число<select id="ctInitial"></select></label>
+      <label><span id="ctPrompt">Строка скобок</span><input id="ctText" class="mono" maxlength="32" autocomplete="off" spellcheck="false" value="(()())"></label>
+      <div class="slExamples" id="ctKeys"></div>
+      <p id="ctWarn" role="alert" hidden></p>
+      <h3>Примеры</h3><div class="slExamples" id="ctExamples"></div>
+      <label>Команды<select id="ctProtocol">
+        <option value="short">Самые короткие</option>
+        <option value="even">Сдвиг не зависит от числа</option>
+      </select></label>
+      <p id="ctTip"></p>
+      <details><summary>Исходная лента</summary><p>Все единицы расставлены до запуска. Снаружи стоят нули.</p>
+        <textarea readonly id="ctSeed" aria-label="Исходная лента"></textarea>
+        <button id="ctCopy" class="small">Скопировать</button>
+      </details>
+    </div>
+    <div id="slPhases" hidden>
+      <h2>Память в фазах</h2>
+      <p>Одна встречная частица запускает сборку цепочки. Каждый бит меняет положение одной единицы в начальной ленте.</p>
+      <label>Сообщение · до 16 битов<input id="pmText" value="101101" maxlength="16" spellcheck="false" autocomplete="off" inputmode="numeric"></label>
+      <p id="pmWarn" role="alert" hidden>Введите от 1 до 16 нулей и единиц.</p>
+      <div id="pmBits" aria-label="Нажмите на бит, чтобы изменить его"></div>
+      <div class="slExamples" id="pmExamples"><button>000000</button><button>101101</button><button>01001101</button></div>
+      <h3>Как наблюдать</h3>
+      <div class="segments" id="pmMode"><button>Сборка</button><button>Копии</button><button>Одна</button></div>
+      <p id="pmModeInfo"></p>
+      <p id="pmLimit" hidden></p>
+      <label id="pmSampleBox" hidden>Показать замер<select id="pmSample"></select></label>
+      <details><summary>Исходная лента</summary>
+        <p id="pmSeedInfo"></p><textarea id="pmSeed" readonly aria-label="Исходная лента фазовой памяти"></textarea>
+        <button id="pmCopy" class="small">Скопировать</button>
+      </details>
+    </div>
+    <div id="slDivision" hidden>
+      <h2>Что выдаёт длину</h2>
+      <p>У числа n есть одна опорная молекула и ещё n молекул. Сравните, что узнаёт наблюдатель с одного края.</p>
+      <label>Опыт<select id="dvMode">
+        <option value="divide">Деление на три</option>
+        <option value="last">Длина по последнему ответу</option>
+        <option value="first">Длина по первому ответу</option>
+        <option value="uniform_first">Первый · без исключений</option>
+        <option value="fewer">Последний · 16 импульсов</option>
+        <option value="light">Последний · 15 импульсов</option>
+        <option value="last_mark">Последний · приставка из 2 M</option>
+        <option value="first_mark">Первый · приставка из 3 M</option>
+      </select></label>
+      <label class="slRange" for="dvNumber">Число n <output id="dvValue"></output></label>
+      <input id="dvNumber" type="range" min="0" max="48" value="10">
+      <div class="slExamples" id="dvExamples"><button>9</button><button>10</button><button>11</button><button>37</button></div>
+      <hr>
+      <h3>Как прочитать ответ</h3>
+      <div id="dvDivide">
+        <p>Волна оставляет каждую третью M. Число оставшихся молекул минус одна даёт целую часть. Остаток виден по числу выходных импульсов.</p>
+        <div id="dvLegend"><span>Тишина → 0</span><span>Три → 1</span><span>Два → 2</span></div>
+        <p>При нулевом остатке молчание само по себе не раскрывает частное.</p>
+        <button id="dvTry" class="small">Измерить это число</button>
+      </div>
+      <div id="dvReadout" hidden>
+        <p id="dvRule"></p>
+        <div id="dvRays" aria-label="Ближайшие числа и время ответа"></div>
+        <p id="dvNote"></p>
+        <button id="dvJump" class="small">К моменту ответа</button>
+      </div>
+      <details><summary>Исходная лента</summary>
+        <p id="dvOrigin"></p><textarea id="dvSeed" readonly aria-label="Исходная лента деления или чтения"></textarea>
+        <button id="dvCopy" class="small">Скопировать</button>
+      </details>
+    </div>
+    <div id="slPulse" hidden>
+      <h2>Сумма на ленте</h2>
+      <p>Один импульс переносит бит из разряда в разряд. Попробуйте 255 + 1 и проследите, как меняется каждая позиция.</p>
+      <div id="paMode" class="segments" role="group" aria-label="Операция"><button>Сложение</button><button>Вычитание</button></div>
+      <div class="slExamples" id="paCases">
+        <button>9 + 7</button><button>255 + 1</button><button>3 − 7</button><button>5 + 11</button>
+      </div>
+      <div class="paOptions">
+        <label>Разряды<select id="paWidth">
+          <option>1</option><option>2</option><option>3</option><option selected>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+          <option>9</option><option>10</option><option>11</option><option>12</option>
+        </select></label>
+        <button class="small" id="paSwap">Поменять A и B</button>
+      </div>
+      <label class="paValue">Число A<input id="paA" type="number" step="1" min="0" value="9"></label>
+      <div class="paBits" id="paBitsA" role="group" aria-label="Биты A"></div>
+      <label class="paValue">Число B<input id="paB" type="number" step="1" min="0" value="7"></label>
+      <div class="paBits" id="paBitsB" role="group" aria-label="Биты B"></div>
+      <p id="paWarn" class="paWarning" role="alert" hidden></p>
+      <div id="paCarryBox">
+        <h3>Входной перенос</h3>
+        <div class="segments" id="paCarry" role="group" aria-label="Входной перенос"><button>0</button><button>1</button></div>
+      </div>
+      <h3>Что рассмотреть</h3>
+      <div class="segments" id="paView" role="group" aria-label="Режим просмотра">
+        <button>Лента</button><button>Разряд</button><button>Три точки</button>
+      </div>
+      <label id="paPick" hidden>Разряд от младшего<select id="paDigit"></select></label>
+      <details>
+        <summary>Двоичный старт</summary>
+        <p id="paCost"></p>
+        <textarea id="paSeed" class="slTape" aria-label="Начальная строка сумматора" rows="4" readonly spellcheck="false"></textarea>
+        <button class="small" id="paCopy">Копировать ленту</button>
+      </details>
+      <details>
+        <summary>Где лежит ответ</summary>
+        <p>При n разрядах первый полный ответ появляется на полутакте h = 36n + 13. Начиная с места x = h, читайте каждую 48-ю клетку. Через шесть полутактов рисунок можно прочесть снова, сдвинув начало на шесть клеток.</p>
+        <p>В режиме вычитания все биты B инвертированы и задан входной перенос 1. Старшее место показывает, хватило ли A для вычитания.</p>
+        <p>На границе ленты остаётся тишина. Внутри, помимо результата, остаются следы обоих чисел.</p>
+      </details>
+    </div>
+    <div id="slRings" hidden>
+      <h2>Кольца и память</h2>
+      <div id="rrN" class="segments" role="group" aria-label="Число клеток кольца">
+        <button>5</button><button>6</button><button>7</button><button>8</button>
+      </div>
+      <p id="rrIntro"></p>
+      <div id="rrBits" class="paBits" role="group" aria-label="Входные клетки"></div>
+      <div class="slExamples" id="rrChanges">
+        <button>Повернуть</button><button>Отразить</button><button>Сначала</button>
+      </div>
+      <div id="rrSix">
+        <h3>Два зеркальных узора</h3>
+        <div id="rrTwin" class="segments" role="group" aria-label="Ответы для 001011 и 001101">
+          <button>0 · 0</button><button>1 · 0</button><button>0 · 1</button><button>1 · 1</button>
+        </div>
+        <p>Левая цифра задаёт ответ для <b>001011</b>, правая для <b>001101</b>. Повороты получают тот же ответ.</p>
+        <div class="rrPairs" id="rrPick">
+          <button>001011</button><button>001101</button>
+        </div>
+        <details id="rrEdit">
+          <summary>Все 14 классов поворотов</summary>
+          <p>Измените ответ для одного узора. Вместе с ним меняются все его повороты.</p>
+          <div id="rrRules" role="group" aria-label="Значения правила на 14 узорах"></div>
+          <button class="small" id="rrReset">Вернуть исходное правило</button>
+        </details>
+      </div>
+      <div id="rrStats">
+        <div><strong id="rrOnce"></strong><small>За один проход</small></div>
+        <div><strong id="rrReal"></strong><small>В программе</small></div>
+      </div>
+      <p id="rrLegend"></p>
+      <details>
+        <summary>Программа и начальная строка</summary>
+        <p id="rrOrder"></p>
+        <p id="rrCost"></p>
+        <textarea id="rrSeed" class="slTape" aria-label="Двоичная строка кольца" rows="4" readonly spellcheck="false"></textarea>
+        <button id="rrCopy" class="small">Копировать ленту</button>
+      </details>
+      <p id="rrProblem" role="alert" hidden></p>
+    </div>
+    <div id="slClean" hidden>
+      <h2>Программа из пробелов</h2>
+      <div id="clMode" class="segments" role="group" aria-label="Что вычислять">
+        <button>Тройки</button><button>Таблица</button><button>Формула</button><button>Пять битов</button>
+      </div>
+      <div id="clGapPanel">
+        <p>Передвиньте пустое место в тройке. Это меняет команду для всех семи входов.</p>
+        <div id="clTriples" role="group" aria-label="Место ноля в каждой тройке"></div>
+        <div class="slExamples" id="clEdit"><button>+ Тройка</button><button>Убрать</button><button>Сброс</button></div>
+        <label>Позиции нолей от 0 до 2
+          <input id="clHoles" value="0021202" maxlength="25" inputmode="numeric" spellcheck="false">
+        </label>
+        <div class="slExamples" id="clExamples"><button>Полный круг</button><button>Слияние</button><button>Сброс в 0</button></div>
+      </div>
+      <div id="clTablePanel" hidden>
+        <p>Каждая цифра задаёт ответ для одного входа, начиная с ноля. Укажите любые семь ответов.</p>
+        <label>Команда для входов 0…6
+          <input id="clGoal" value="3444446" maxlength="7" inputmode="numeric" spellcheck="false">
+        </label>
+        <div class="slExamples" id="clGoals"><button>3444446</button><button>6444443</button><button>+1</button><button>Сброс</button></div>
+        <label>Как записать команду
+          <select id="clScheme">
+            <option value="gaps">25 троек с нолём</option>
+            <option value="compact">Две одинаковые секции</option>
+            <option value="S">18 секций · на ленте</option>
+            <option value="T">18 секций · в потоке</option>
+          </select>
+        </label>
+        <button class="small" id="clUnpack">Изменить получившиеся тройки</button>
+        <p id="clSchemeInfo"></p>
+      </div>
+      <div id="clLogicPanel" hidden>
+        <label>Логическая формула<input id="clFormula" value="(A &amp; B) | !C" spellcheck="false" maxlength="48"></label>
+        <p>Входы A–E. Знаки !, &amp;, ^, | означают отрицание, И, исключающее И и ИЛИ.</p>
+        <div id="clExpr" class="slExamples"><button>A &amp; B</button><button>A ^ B</button><button>(A | B) &amp; C</button></div>
+        <label>Как собрать программу
+          <select id="clCompiler"><option value="short">Сократить число чтений</option><option value="barrington">Метод Баррингтона</option></select>
+        </label>
+      </div>
+      <div id="clFivePanel" hidden>
+        <div id="clHard" class="slExamples"><button>Кольцо</button><button>Тип 1</button><button>Тип 2</button><button>Тип 3</button></div>
+        <div id="clRing">
+          <div id="clLoop" role="group" aria-label="Изменить клетки на кольце">
+            <svg viewBox="0 0 146 140" aria-hidden="true"></svg>
+            <strong id="clNumber"></strong>
+          </div>
+          <div><p>Клеток <b id="clActive"></b><br>Связей <b id="clLinks"></b></p>
+            <strong id="clSum"></strong>
+            <p id="clParity"></p>
+          </div>
+        </div>
+        <p id="clRule">Нажимайте на клетки. Сложите число единиц и занятых соседних пар. Если единиц хотя бы четыре, добавьте ещё 1. Ответ равен последнему двоичному разряду.</p>
+        <label>Доступная память
+          <select id="clLimit">
+            <option value="7">7 состояний</option><option value="5">5 состояний</option><option value="4">4 состояния</option>
+          </select>
+        </label>
+        <label>Таблица ответов · маска
+          <input id="clMask" value="930b51de" maxlength="8" spellcheck="false">
+        </label>
+        <div id="clTruth" role="group" aria-label="Изменить ответ по номеру входа"></div>
+        <p id="clAddr"></p>
+        <p>Измените одно значение в сетке и сравните, сколько памяти потребуется. Рамкой отмечен текущий вход.</p>
+      </div>
+      <div id="clInputs" hidden>
+        <h3 id="clEntry">Входные биты</h3>
+        <div id="clBits" class="paBits" role="group" aria-label="Значения входов"></div>
+        <p id="clWidth"></p>
+      </div>
+      <div id="clUniv">
+        <h3>Начальное состояние</h3>
+        <div id="clInit" class="segments" role="group" aria-label="Начальное состояние">
+          <button>0</button><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button>
+        </div>
+        <label>Как прочитать ответ
+          <select id="clReader">
+            <option value="fast">6 измерений · 9 шагов</option>
+            <option value="four">4 измерения · 23 шага</option>
+            <option value="three">3 измерения · 60 шагов</option>
+            <option value="adaptive">До 3 по ходу · 54 шага</option>
+            <option value="quiet">3 с малым выходом · 81 шаг</option>
+          </select>
+        </label>
+      </div>
+      <p id="clWarn" class="clError" role="alert" hidden></p>
+      <details>
+        <summary>Начальная строка</summary>
+        <p id="clCost"></p>
+        <textarea id="clSeed" rows="4" class="slTape" aria-label="Двоичная программа" readonly spellcheck="false"></textarea>
+        <button class="small" id="clCopy">Копировать ленту</button>
+      </details>
+      <details>
+        <summary>Откуда берутся семь состояний</summary>
+        <p>Ноль обозначает одиночную единицу. Остальные шесть значений — фазы одной группы M. В каждом случае расходуется один участок, и дальше движется ровно один носитель.</p>
+        <p>В опыте с тройками меняется начало блока. После него всегда стоит 00111011 и 16 пустых клеток. На каждом участке действует одно и то же слово из 25 битов.</p>
+        <p>Проверка в браузере начинает с двоичной строки и обновляет соседние пары по правилу 31128803. Промежуточный процесс виден внутри ленты. За левой границей появляется только запись ответа.</p>
+      </details>
+    </div>
+    <div id="slProgram" hidden>
+      <h2>Шесть фаз</h2>
+      <p>Один импульс несёт число от 0 до 5. Каждая команда получает его и отправляет дальше, меняя момент прихода.</p>
+      <div id="pgMode" class="segments" role="group" aria-label="Программа">
+        <button>Остаток</button><button>Сравнение</button><button>Два слоя</button><button>Своя</button>
+      </div>
+      <p id="pgTip"></p>
+      <label id="pgLeftBox"><span id="pgLeftLab">Биты числа</span>
+        <input id="pgLeft" value="101101" maxlength="12" inputmode="numeric" spellcheck="false">
+      </label>
+      <label id="pgRightBox" hidden><span id="pgRightLab">Второе число</span>
+        <input id="pgRight" value="101011" maxlength="12" inputmode="numeric" spellcheck="false">
+      </label>
+      <div class="slExamples" id="pgExamples"><button>101101</button><button>10</button><button>0111</button></div>
+      <label id="pgLinkBox" hidden><input type="checkbox" id="pgLink"> Удвоить троичный шаг при нечётной фазе</label>
+      <label id="pgTextBox" hidden>Команды через пробел
+        <textarea id="pgText" rows="3" maxlength="150" class="slTape" spellcheck="false">123450 543210</textarea>
+      </label>
+      <div class="slExamples" id="pgWords" hidden>
+        <button>+1 и разворот</button><button>Наоборот</button><button>Сброс</button>
+      </div>
+      <p id="pgWarn" class="paWarning" role="alert" hidden></p>
+      <div id="pgInitBox" hidden>
+        <h3>Начальная фаза</h3>
+        <div class="segments" id="pgInit" role="group" aria-label="Начальная фаза">
+          <button>0</button><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+        </div>
+      </div>
+      <details>
+        <summary>Двоичный старт</summary>
+        <p id="pgCost"></p>
+        <textarea id="pgSeed" class="slTape" aria-label="Начальная строка программы" rows="5" readonly spellcheck="false"></textarea>
+        <button class="small" id="pgCopy">Копировать ленту</button>
+      </details>
+      <details>
+        <summary>Почему именно шесть</summary>
+        <p>Группа M возвращается в то же состояние за шесть пустых шагов. Импульс попадает на разные участки цикла, и цепочки реагируют по-разному.</p>
+        <p>В одной команде четыре блока по 90 мест. Каждый проходит 13 полных периодов плюс разность фаз. Сайт пропускает только целые периоды тишины. Внутри каждого блока происходит прямое моделирование клеток.</p>
+        <p>Каждый запуск использует свежую ленту. Сами блоки в ходе вычисления меняются.</p>
+      </details>
+    </div>
+    <div id="slInterval" hidden>
+      <h2>Два числа за один проход</h2>
+      <p>Один участок сдвигает оба импульса. Другой растягивает паузу между ними. Приёмнику доступны только два момента прихода.</p>
+      <div id="icMode" class="segments" role="group" aria-label="Начальное состояние">
+        <button>Только M</button><button>С единицами</button>
+      </div>
+      <label class="slRange" for="icA">Первая секция · a <output id="icAv" for="icA"></output></label>
+      <input id="icA" type="range" min="0" max="24" value="3">
+      <label class="slRange" for="icB">Вторая секция · b <output id="icBv" for="icB"></output></label>
+      <input id="icB" type="range" min="0" max="24" value="5">
+      <div id="icOps" class="slExamples">
+        <button>Поменять a и b</button><button>Сохранить сумму</button>
+      </div>
+      <div class="slExamples" id="icCases"><button>0 + 0</button><button>2 + 3</button><button>3 + 2</button><button>7 + 4</button></div>
+      <h3>Как смотреть</h3>
+      <div id="icView" class="segments" role="group" aria-label="Что показать на диаграмме">
+        <button>Секции</button><button>Все клетки</button>
+      </div>
+      <p id="icTip"></p>
+      <details>
+        <summary>Двоичный старт</summary>
+        <p id="icSeedText"></p>
+        <textarea id="icSeed" aria-label="Двоичная начальная лента" readonly rows="4" spellcheck="false"></textarea>
+        <button class="small" id="icCopy">Копировать ленту</button>
+      </details>
+      <details>
+        <summary>Что означают два времени</summary>
+        <p id="icProof"></p>
+        <p>Шаг u = 0 совпадает с началом команды 00011. Её два импульса уже есть в двоичной строке. Они запускают процесс. После этого вход молчит.</p>
+        <p>Секции на диаграмме идут сверху вниз. Это срезы по диагональным координатам u и v, поэтому сигнал может пройти сразу много клеток за один шаг u.</p>
+      </details>
+    </div>
+    <div id="slSilence" hidden>
+      <h2>Сколько ждать ответа?</h2>
+      <p>Подаём один и тот же запрос цепочкам разной длины. Какие из них ещё могли дать услышанный ответ?</p>
+      <label>Запрос
+        <select id="siPreset">
+          <option value="silent">17 импульсов · вечная тишина</option>
+          <option value="single">18 импульсов · один ответ</option>
+          <option value="inside">22 импульса · сдвиг паузы</option>
+          <option value="quick">34 импульса · малое ожидание</option>
+          <option value="divide">2 импульса · остаток от деления</option>
+          <option value="first">31 импульс · по первому</option>
+          <option value="custom">Свой запрос</option>
+        </select>
+      </label>
+      <details id="siEdit"><summary>Изменить биты запроса</summary>
+        <textarea id="siWord" spellcheck="false" maxlength="160" rows="3" aria-label="Биты запроса"></textarea>
+        <p>Единица подаёт импульс, ноль пропускает шаг. До 160 шагов, затем только нули.</p>
+      </details>
+      <label>Скрытая длина, M
+        <input id="siLength" type="number" min="1" max="1000000" step="1" value="2" required>
+      </label>
+      <div class="slExamples" id="siCases"><button>1</button><button>2</button><button>3</button><button>20</button><button>10⁶</button></div>
+      <p id="siWarn" role="alert" hidden></p>
+      <div id="siTests">
+        <h3>Различимы ли все длины?</h3>
+        <div id="siChecks">
+          <div>Первый импульс<strong></strong></div>
+          <div>Последний импульс<strong></strong></div>
+          <div>Вся запись<strong></strong></div>
+          <div>За конечное время<strong></strong></div>
+        </div>
+        <p id="siHint"></p>
+        <details><summary>Как проверяем все длины</summary>
+          <p>Первые несколько цепочек разбираем по одной. Для остальных выводим формулу из правила столкновений. Ограничение в миллион M относится только к полю ввода.</p>
+          <p id="siProof"></p>
+          <p>Вся запись включает бесконечную тишину после последнего импульса. При проверке за конечное время приёмник сам должен узнать, когда уже можно остановиться.</p>
+          <a class="rxLink" href="#chemistry/division">Смотреть, как проходит волна →</a>
+        </details>
+      </div>
+    </div>
+    <div id="slReceiver" hidden>
+      <h2>С середины записи</h2>
+      <p>Пять цепочек отвечают с периодом 101. Приёмник знает ритм, но не знает длину цепочки и момент начала.</p>
+      <div class="rxExamples" id="rxExamples" role="group" aria-label="Три предельных случая">
+        <button>99 совпадений</button><button>Стереть 1</button><button>Стереть 2</button>
+      </div>
+      <h3>Скрытая длина</h3>
+      <div class="segments" id="rxSource" role="group" aria-label="Число молекул">
+        <button>1 M</button><button>2 M</button><button>3 M</button><button>4 M</button><button>5 M</button>
+      </div>
+      <label class="slRange" for="rxPhase">Начальная фаза θ <output id="rxPhaseV" for="rxPhase">92</output></label>
+      <input id="rxPhase" type="range" min="0" max="100" value="92">
+      <h3>Сколько ошибок допускаем</h3>
+      <div class="segments" id="rxErrors" role="group" aria-label="Допустимое число ошибок">
+        <button>Ни одной</button><button>Одну</button><button>Две</button>
+      </div>
+      <h3>Как выбирать шаги</h3>
+      <div id="rxHead"><span>В худшем случае</span><span>Проб</span><span>Шагов</span></div>
+      <div id="rxPlans" role="group" aria-label="Способ измерения">
+        <button>Подряд<strong></strong><span></span></button>
+        <button>По расписанию<strong></strong><span></span></button>
+        <button>Быстро<strong></strong><span></span></button>
+        <button>По ответам<strong></strong><span></span></button>
+      </div>
+      <p id="rxMethod"></p>
+      <details><summary>Как устроен опыт</summary>
+        <p>В начале скрыт один из 505 вариантов. Время t отсчитывается от включения приёмника. Нули означают тишину, единицы — импульс. Замена бита влияет только на запись. Вход и сама цепочка остаются прежними.</p>
+        <p>После каждого периода цепочка сдвигается на 9 клеток и возвращается в фазу 2121. Положение внутри периода θ нужно приёмнику только для проверки вариантов.</p>
+        <a href="#chemistry/price">Посмотреть команды и ленты →</a>
+      </details>
+    </div>
+    <div id="slPrice" hidden>
+      <h2>Цена чтения</h2>
+      <div class="segments" id="prMode"><button>Сравнение</button><button>Оценки</button><button>Возврат</button><button>Серия</button></div>
+      <div id="prSeries" hidden>
+        <label>Что нужно различить<select id="prRange">
+          <option value="5">От 1 до 5 M</option>
+          <option value="4">От 1 до 4 M</option>
+          <option value="3">От 1 до 3 M</option>
+          <option value="any">1, 2 или больше · любая длина</option>
+          <option value="code">Ошибки при чтении 1–5 M</option>
+        </select></label>
+        <div id="prSeriesOptions">
+          <h3>Цена возврата</h3>
+          <div id="prTier" aria-label="Условия возврата и минимум импульсов" role="group">
+            <button>Цепочки<strong></strong></button>
+            <button>+ фаза<strong></strong></button>
+            <button>+ сдвиг<strong></strong></button>
+          </div>
+          <p id="prTierNote"></p>
+          <label id="prLongBox" hidden><span class="slRange">Третья длина<output id="prLongValue"></output></span>
+            <input id="prLong" type="range" min="3" max="48" value="12"></label>
+          <div id="prRepeat" class="segments"><button>Один раз</button><button>Дважды подряд</button></div>
+          <button id="prExtra" aria-pressed="false"></button>
+          <div class="slExamples" id="prStopsSeries"><button>Старт</button><button>Ответ</button><button>Финиш</button></div>
+          <button id="prNoise">Внести ошибку в запись →</button>
+          <details><summary>Когда поданы импульсы</summary><p id="prSchedule"></p></details>
+        </div>
+        <div id="prCode" hidden>
+          <p>Выберите длину. Считываем отдельные биты с выхода. Можно изменить любой из них и проверить ответ.</p>
+          <h3>Исходная длина</h3>
+          <div id="prSource" class="segments"><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button></div>
+          <h3>Условия чтения</h3>
+          <div id="prDistance" class="segments"><button>Прочесть</button><button>Заметить</button><button>Исправить</button></div>
+          <label id="prVariantBox">Запрос с исправлением<select id="prVariant">
+            <option value="5">Два чтения · 9 отсчётов</option>
+            <option value="protected">Один проход · 8 отсчётов</option>
+            <option value="fused">Минимум · 6 отсчётов</option>
+          </select></label>
+          <p id="prCodeNote"></p>
+          <h3>Полученная запись</h3>
+          <div id="prReceived" role="group" aria-label="Изменить считанные биты"></div>
+          <div class="slExamples"><button id="prFlip">Одна ошибка</button><button id="prClear">Сбросить</button></div>
+          <button id="prTimeline">← К серии для пяти длин</button>
+          <a class="rxLink" href="#chemistry/receiver">Что, если начало неизвестно? →</a>
+        </div>
+      </div>
+      <div id="prPair">
+        <p id="prTask"></p>
+        <h3>Меньшая длина</h3>
+        <div class="segments" id="prSize"><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button></div>
+        <label>Условие возврата<select id="prGoal">
+          <option value="sync">Меньшая · вернуть цепочку</option>
+          <option value="mass">Меньшая · сохранить число M</option>
+          <option value="both">Обе · сохранить число M</option>
+          <option value="common">Обе · вернуть цепочки</option>
+          <option value="trio">Три длины · вернуть все</option>
+        </select></label>
+        <label id="prOtherBox">С чем сравнить<select id="prOther"></select></label>
+        <label>Запрос по шагам u<textarea id="prWord" rows="2" spellcheck="false" maxlength="160" autocomplete="off" inputmode="numeric" aria-describedby="prWarn"></textarea></label>
+        <p id="prWarn" hidden>Допустимы только 0 и 1. Пустая строка даёт тишину.</p>
+        <div id="prBits" role="group" aria-label="Переключить вход на выбранном шаге"></div>
+        <div class="slExamples"><button id="prAdd">+ пауза</button><button id="prReset">Исходный</button></div>
+        <button id="prTrio">Попробовать 4, 5 и 6 M</button>
+        <p id="prNote"></p>
+        <button id="prJump">К первому отличию</button>
+      </div>
+      <div id="prReturn" hidden>
+        <p>Задайте скрытую длину. Контроллер видит только выходные импульсы и выбирает, что подать дальше.</p>
+        <label><span class="slRange">Сколько M спрятать<output id="prAmount"></output></span>
+          <input type="range" min="1" max="48" value="12" id="prHidden"></label>
+        <div class="slExamples" id="prCases"><button>1</button><button>5</button><button>12</button><button>48</button></div>
+        <h3>Как прочитать длину</h3>
+        <div id="prWays" role="group" aria-label="Сравнить протоколы"></div>
+        <p id="prMethod"></p>
+        <div class="slExamples" id="prStops"><button>Старт</button><button>Ответ</button><button>Ввод окончен</button><button>Финиш</button></div>
+        <hr>
+        <p>Выбранная строка показывает ленту перед шагом u. Фиолетовые метки обозначают входы, оранжевые — выходы. В конце восстанавливается фаза 2121, разрешён общий сдвиг.</p>
+      </div>
+      <div id="prLarge" hidden>
+        <p>Миллион молекул можно исследовать по формулам. Для этой панели лента не строится.</p>
+        <label>Начальное число M<input type="number" id="prLength" value="4800" min="48" max="1000000" step="1"></label>
+        <p id="prSizeWarn" hidden>Введите целое число от 48 до 1 000 000.</p>
+        <div class="slExamples" id="prExamples"><button>48</button><button>4 800</button><button>1 млн</button></div>
+        <label><span class="slRange">Макс. шагов на импульс<output id="prRate"></output></span>
+          <input type="range" min="1" max="8" value="3" id="prPace"></label>
+        <p id="prBudget"></p>
+        <hr>
+        <p>Вверху видны потери при чтении одним запросом за 53 шага. Внизу мы разрешаем обратную связь и требуем возврата всех M. После последнего входа ждать можно сколько угодно.</p>
+      </div>
+    </div>
+    <div id="slFrequency" hidden>
+      <h2>Частота самосборки</h2>
+      <p>Каждое двоичное слово данной длины учитывается один раз. В успешных исходах кроме выбранных M ничего не остаётся.</p>
+      <label>Результат<select id="fqKind"><option value="3">Единица счётчика</option><option value="2">Две M</option><option value="1">Одна M</option></select></label>
+      <label>Начальное количество единиц<select id="fqWeight"><option value="">Любое</option></select></label>
+      <label>Края слова<select id="fqEdge"><option value="0">Любые</option><option value="1">Заняты обе крайние пары</option></select></label>
+      <label id="fqClock">Шаг чтения счётчика<select id="fqDelay"></select></label>
+      <div class="slExamples"><button id="fqFour">4 единицы · края</button><button id="fqReset">Сбросить</button></div>
+      <p id="fqNote"></p>
+      <hr><p>Оранжевые точки исключают слова с 11. Счётчик требует двух соседних M в форме 2121 на выбранном шаге. Длина ленты равна 2n.</p>
+    </div>
+  </aside>
+  <div class="fmMain">
+    <div class="card" id="slPlot">
+      <div class="fmLine"><strong id="slPlotTitle"></strong>
+        <div class="segments" id="ctView"><button>Цепочка</button><button>Клетки</button></div>
+        <span id="slBadge"></span>
+      </div>
+      <canvas id="slCanvas" role="img"></canvas>
+      <div class="fmLine" id="slSeek">
+        <button class="small" id="slBack" aria-label="Предыдущий шаг">←</button>
+        <input id="slTime" type="range" min="0" value="0" aria-label="Выбрать шаг">
+        <button class="small" id="slNext" aria-label="Следующий шаг">→</button>
+        <output id="slTick"></output>
+      </div>
+      <div id="paTransport" hidden>
+        <div class="slExamples" id="paStops"><button>Начало</button><button>К биту</button><button>Ответ</button><button>На шаг позже</button></div>
+        <button id="paPlay">▶ Пуск</button>
+      </div>
+      <div id="clTransport" hidden>
+        <div id="clView" class="segments" role="group" aria-label="Вид программы">
+          <button>Ход</button><button>Вся лента</button><button>Сигнал</button>
+        </div>
+        <div id="clStops" class="slExamples"><button>Начало</button><button>Дальше</button><button>Ответ</button></div>
+        <button id="clPlay" class="small" aria-pressed="false">▶ Пуск</button>
+      </div>
+      <div id="clCheck" hidden></div>
+      <div id="rrTransport" hidden>
+        <div id="rrView" class="segments" role="group" aria-label="Что изучать на кольце">
+          <button>Кольцо</button><button>Память</button><button>Вся лента</button>
+        </div>
+        <div id="rrJumps" class="slExamples"><button>Начало</button><button>К пику</button><button>Конец</button></div>
+      </div>
+      <div class="slExamples" id="pgTransport" hidden>
+        <div class="slExamples" id="pgStops"><button>Начало</button><button>Середина</button><button>Итог</button></div>
+      </div>
+      <div id="icTransport" hidden>
+        <div class="slExamples" id="icStops"><button>Начало</button><button>Первый импульс</button><button>Второй импульс</button></div>
+        <button id="icPlay">▶ Пуск</button>
+      </div>
+      <div id="siEditTime" hidden>
+        <div class="slExamples" id="siStops"><button>Начало</button><button>100 шагов</button><button>Миллион шагов</button><button>До разгадки</button></div>
+        <div class="slExamples"><button id="siPin">Закрепить</button><button id="siJump">К различию</button></div>
+      </div>
+      <div id="rxEdit" hidden>
+        <div class="slExamples" id="rxStops"><button>Начало</button><button>До ответа</button><button>Итог</button></div>
+        <div class="slExamples"><button id="rxFlip">Изменить бит</button><button id="rxClear">Убрать ошибки</button></div>
+        <p id="rxFaults"></p>
+      </div>
+      <p id="slCaption"></p>
+      <div id="fqCompare" hidden>
+        <div class="fmLine"><p>Успехи по задержкам</p><button class="small" id="fqZoom">С начала</button></div>
+        <div id="fqColumns"></div>
+      </div>
+    </div>
+    <div class="card stats" id="slReport" aria-live="polite">
+      <div><h2 id="slTitle"></h2><p id="slInfo"></p><p id="slDetail"></p></div>
+      <div id="slRead"><strong id="slResult"></strong><p id="slValue"></p></div>
+    </div>
+  </div>
+</div>
+<div class="layout" id="fmPanel" hidden>
+  <aside class="card panel">
+    <h2>Сборка из единиц</h2>
+    <p>Передвиньте одну частицу с позиции 5 на 9. У приёмника изменится фаза.</p>
+    <div id="fmPicks"><button>Старт A · 5</button><button>Старт Б · 9</button>
+      <button>Две M</button><button>Случайный</button></div>
+    <h3>Начальные клетки</h3>
+    <div id="fmCells" role="group" aria-label="Изменить клетку"></div>
+    <p>Слева направо, от 0 до 17. Нажмите на клетку, чтобы поменять её значение.</p>
+    <h3>Собрать M из двух единиц</h3>
+    <div id="fmPhases" role="group" aria-label="Форма M при u = 45"></div>
+    <p>Выберите форму при u = 45. Двигается только вторая единица.</p>
+    <hr>
+    <label for="fmValue">Число на входе <output id="fmNumber">5</output></label>
+    <input id="fmValue" type="range" min="0" max="7" value="5">
+    <p>После сборки посылаем один и тот же протокол в момент u = 45. Для опыта нужна одна M в форме 2 или 2121 без других частиц.</p>
+  </aside>
+  <div class="fmMain">
+    <div class="card" id="fmPlot">
+      <div class="fmLine"><strong>Столкновения до подачи числа</strong><span>Полутакт <b id="fmTick">32</b></span></div>
+      <canvas id="fmCanvas" role="img" aria-label="Столкновения на ленте, время идёт сверху вниз"></canvas>
+      <div class="fmLine"><span>0</span><input id="fmTime" type="range" min="0" max="32" value="32" aria-label="Полутакт"><span>32</span></div>
+    </div>
+    <div class="card stats" id="fmReport" aria-live="polite">
+      <div><h2 id="fmTitle"></h2><p id="fmFree"></p><p id="fmWait"></p></div>
+      <div id="fmRead"><strong id="fmResult"></strong><p id="fmBits"></p></div>
+    </div>
+  </div>
+</div>
+<div class="layout" id="adPanel" hidden>
+  <aside class="card panel">
+    <h2>Сложение на ленте</h2>
+    <label>Схема<select id="adMode">
+      <option value="compare">Совпадения · две цепочки</option>
+      <option value="mixed">Цепочка · собрать число</option>
+      <option value="order">Порядок · +1 и ×2</option>
+      <option value="triple">Три M · два приёмника</option>
+      <option value="pair">Две M · сумма и +1</option>
+      <option value="serial">Одна M · по времени</option>
+      <option value="packed">Каскад · блоками</option>
+      <option value="classic">Каскад · по символу</option>
+    </select></label>
+    <div id="adCompare">
+      <label>Контрольный опыт<select id="adExample">
+        <option value="same">Одна функция · разные метки</option>
+        <option value="zero">Совпадают только на нуле</option>
+        <option value="short">До и после сокращения</option>
+        <option value="manual" disabled>Своя расстановка</option>
+      </select></label>
+      <div class="adBuildLine">
+        <button id="adProbe0">Вход 0</button><button id="adProbe1">Вход 1</button>
+      </div>
+    </div>
+    <div id="adBuilder">
+      <label for="adTarget">Число из нуля · 0–255</label>
+      <div class="adBuildLine">
+        <input id="adTarget" type="number" min="0" max="255" step="1" required value="13">
+        <button id="adBuild" class="primary">Собрать</button>
+      </div>
+      <div class="adBuildLine">
+        <button id="adAppend" title="Добавить прибавление">+1</button>
+        <button id="adDouble" title="Добавить удвоение">×2</button>
+        <button id="adUndo">Убрать шаг</button>
+      </div>
+    </div>
+    <label>Число разрядов · <span id="adBits">1</span>
+      <input id="adWidth" type="range" min="1" max="5" value="1" aria-label="Число разрядов">
+    </label>
+    <label>Слагаемое A · <span id="adFirst">0</span>
+      <input id="adA" type="range" min="0" max="1" value="0" aria-label="Слагаемое A">
+    </label>
+    <label>Слагаемое B · <span id="adSecond">0</span>
+      <input id="adB" type="range" min="0" max="1" value="0" aria-label="Слагаемое B">
+    </label>
+    <label class="chCheck"><input type="checkbox" id="adCin">Входящий перенос +1</label>
+    <div id="adOrder">
+      <div class="adOps">
+        <label>M₂<select id="adLeft"><option value="1">+1</option><option value="0">×2</option></select></label>
+        <button id="adSwap" aria-label="Поменять операции местами" title="Поменять операции местами">⇄</button>
+        <label>M₃<select id="adRight"><option value="0">×2</option><option value="1">+1</option></select></label>
+      </div>
+    </div>
+    <label class="chCheck" id="adPlusLabel"><input type="checkbox" id="adPlus" checked>Прибавить 1 на второй M</label>
+    <label class="chCheck" id="adThirdLabel"><input type="checkbox" id="adThird" checked>Прибавить 1 на третьей M</label>
+    <label id="adCutLabel">Передача между M<select id="adCut"></select></label>
+    <button class="subtle full" id="adChain">Перенос через все разряды</button>
+    <p id="adHint"></p>
+    <div id="adCost"></div>
+  </aside>
+  <div class="card" id="adView">
+    <h2 id="adTitle" aria-live="polite"></h2>
+    <div id="adDigits"></div>
+    <div id="adTable"></div>
+    <div id="adDetail"></div>
+  </div>
+</div>
+<div class="layout" id="rgPanel" hidden>
+  <aside class="card panel">
+    <h2>Операции с памятью</h2>
+    <label>Первая команда<select id="rgOp"></select></label>
+    <label>Затем<select id="rgThen"><option value="">Остановиться</option></select></label>
+    <label class="chCheck"><input type="checkbox" id="rgCut">Разорвать связь A → B</label>
+    <p id="rgHint"></p>
+    <label>Пройдено шагов · <span id="rgCount"></span>
+      <input id="rgTime" type="range" min="0" max="203" value="203" aria-label="Шаг программы">
+    </label>
+    <div id="rgStops" class="segments"></div>
+    <p>Выберите строку таблицы, чтобы проследить её сигналы. Прочерк в состоянии означает, что ячейка временно не образует бит.</p>
+  </aside>
+  <div class="card">
+    <h2 id="rgTitle" aria-live="polite"></h2>
+    <div id="rgGrid"></div>
+    <div id="rgStage"></div>
+    <div id="rgNote"></div>
+  </div>
+</div>
+<div class="layout" id="cpPanel" hidden>
+  <aside class="card panel">
+    <h2>Две ячейки памяти</h2>
+    <label>Опыт<select id="cpMode">
+      <option value="auto">Один вход на всю ленту</option>
+      <option value="support">Ранний или поздний ответ с опорой</option>
+      <option value="bare">Только ответ без опоры</option>
+    </select></label>
+    <label class="chCheck"><input type="checkbox" id="cpCut">Разорвать связь между ячейками</label>
+    <label id="cpReadLabel">После копирования<select id="cpReads">
+      <option value="0">Остановиться</option>
+      <option value="1">Прочитать с дальнего конца</option>
+      <option value="2">Прочитать дважды</option>
+    </select></label>
+    <p id="cpHint"></p>
+    <label>Пройдено шагов · <span id="cpCount"></span>
+      <input id="cpTime" type="range" min="0" max="90" value="90" aria-label="Шаг копирования">
+    </label>
+    <div id="cpStops" class="segments"></div>
+    <p>Одна строка опыта для каждого исходного бита. Цветные клетки показывают состояния 1 и 2. Под ними указана позиция начала слова по диагонали.</p>
+  </aside>
+  <div class="card" id="cpView">
+    <h2 id="cpTitle" aria-live="polite"></h2>
+    <div id="cpStage"></div>
+    <div id="cpNote"></div>
+  </div>
+</div>
+<div class="layout" id="coPanel" hidden>
+  <aside class="card panel">
+    <h2>Две молекулы M</h2>
+    <label>Опыт<select id="coCase">
+      <option value="repeat">Чтение без стирания</option>
+      <option value="align">Чтение при неизвестной фазе</option>
+      <option value="memory">Чтение со сбросом</option>
+      <option value="sync">Передача без потери групп</option>
+    </select></label>
+    <label id="coRepeat">Число чтений · <span id="coTimes">3</span>
+      <input id="coReads" type="range" min="1" max="6" value="3" aria-label="Число чтений">
+    </label>
+    <label id="coRotation" hidden>Начальная фаза · <span id="coOffset">0</span>
+      <input id="coPhase" type="range" min="0" max="5" value="0" aria-label="Начальная фаза">
+    </label>
+    <label id="coDelay">Полных периодов ожидания · <span id="coCycles">0</span>
+      <input id="coWait" type="range" min="0" max="10" value="0" aria-label="Периоды ожидания">
+    </label>
+    <p id="coHint"></p>
+    <label>Пройдено шагов · <span id="coCount"></span>
+      <input id="coTime" type="range" min="0" max="51" value="24" aria-label="Пройдено шагов">
+    </label>
+    <div id="coStops" class="segments"></div>
+    <p>Шаги по диагонали считаем с нуля. Белая черта отмечает следующий шаг. Бледные клетки показывают будущий вход.</p>
+  </aside>
+  <div class="card" id="coView">
+    <h2 id="coTitle" aria-live="polite"></h2>
+    <div id="coQueries" hidden></div>
+    <div id="coStage"></div>
+    <div id="coNote"></div>
+  </div>
+</div>
+<div class="layout" id="boundPanel" hidden>
+  <aside class="card panel">
+    <h2 data-i="chemistry">Одна молекула M</h2>
+    <label>Опыт<select id="rbCase">
+      <option value="same">Три импульса на выходе</option>
+      <option value="sharp">Потеря одной группы</option>
+      <option value="lost">Молекула исчезает</option>
+      <option value="other">Другой остаток</option>
+      <option value="custom">Свой пакет</option>
+    </select></label>
+    <label>Фаза перед шагом 0<select id="rbPhase">
+      <option>2</option><option>21</option><option>221</option><option>202</option><option selected>2121</option><option>2202</option>
+    </select></label>
+    <label>Пакет до 32 шагов<input id="rbBits" class="mono" maxlength="32" value="10010000001" autocomplete="off" spellcheck="false"></label>
+    <p>Единица — импульс, ноль — пауза. Щёлкните по входной клетке на схеме, чтобы изменить её.</p>
+    <button id="rbNext" class="primary full" disabled>Передать следующей M</button>
+    <p>Сохраняем временные позиции выхода и выбранную начальную фазу. Следующая M начинает в свободном цикле.</p>
+  </aside>
+  <div class="card" id="rbView">
+    <h2 id="rbStatus" aria-live="polite"></h2>
+    <div id="rbWaves"></div>
+    <div id="rbNote"></div>
+    <div id="rbLaw"><b>Почему группы важнее числа единиц</b>
+      <p>Группа — это одна или несколько единиц подряд. Если непустой пакет проходит через M и она возвращается в свободный цикл, на выходе всегда хотя бы на одну группу меньше.</p>
+      <p>На ленте это доказано для любого конечного пакета из нулей и единиц. Ограничение в 32 шага относится к этому редактору.</p>
+    </div>
+  </div>
+</div>
+<div class="layout" id="cascadePanel" hidden>
+  <aside class="card panel">
+    <h2 data-i="chemistry">Вход цепочки</h2>
+    <div class="segments" id="mcPorts" aria-label="Входной порт"><button>A</button><button>B</button><button>C</button><button>Пусто</button></div>
+    <label class="chCheck"><input type="checkbox" id="mcHit">Метка встречи у первой M</label>
+    <label>Молекул на ленте <b id="mcSize"></b>
+      <input type="range" id="mcCount" min="2" max="8" value="4" step="1">
+    </label>
+    <hr>
+    <h3>Операции после первой M</h3>
+    <div id="mcControls"></div>
+    <p>Поворот вперёд даёт A → B → C → A. Обратный идёт в другую сторону. «Сохранить» передаёт значение без изменения.</p>
+    <p>Смена операций или длины заново готовит ленту. Выбор входа и метки сохраняет всю опорную серию.</p>
+  </aside>
+  <div class="card" id="mcView">
+    <div id="mcStatus" aria-live="polite"></div>
+    <div id="mcChart"></div>
+    <div id="mcCost"></div>
+    <details><summary>Все восемь проверок</summary><div id="mcChecks"></div></details>
+  </div>
+</div>
+<div class="layout" id="netPanel" hidden>
+  <aside class="card panel">
+    <h2 data-i="chemistry">Девять молекул M</h2>
+    <label>Расстановка<select id="ntLayout">
+      <option value="ring">Кольцо · три тройки</option>
+      <option value="line">Разрезать кольцо</option>
+      <option value="grouped">Собрать длинные шаги рядом</option>
+      <option value="uniform">Кольцо · равные шаги</option>
+      <option value="straight">Прямая · равные шаги</option>
+    </select></label>
+    <label>Когда есть связь<select id="ntMetric">
+      <option value="memory">Различимы A, B и C</option>
+      <option value="partial">Есть хотя бы два исхода</option>
+      <option value="strict">Точный ответ по времени</option>
+      <option value="alone">Точный ответ без посредников</option>
+    </select></label>
+    <p id="ntDescription"></p>
+    <hr>
+    <h3>Путь по ленте</h3>
+    <div id="ntRoute"></div>
+    <p>Меняйте расстояние в клетках после каждого узла. На ленте сигнал идёт влево.</p>
+    <button class="small" id="ntReset">Вернуть расстановку</button>
+    <hr>
+    <p>Каждый источник проверяем отдельно. При сравнении со старым графом убираем стрелки и сохраняем одну и ту же нумерацию.</p>
+  </aside>
+  <div class="card" id="ntView">
+    <div id="ntHead"><h2>Карта связей</h2>
+      <div class="segments" id="ntShape"><button class="active" aria-pressed="true">Треугольник</button><button aria-pressed="false">По ленте</button></div>
+    </div>
+    <div id="ntStage">
+      <div id="ntGraph"></div>
+      <div id="ntStats" aria-live="polite"></div>
+    </div>
+    <div id="ntDetails"></div>
+  </div>
+</div>
+<div class="layout" id="chWorkspace">
+<aside class="card panel">
+<h2 data-i="chemistry">Условия встречи</h2>
+<div id="chJunction" hidden>
+<label>Схема опыта<select id="chCircuit">
+<option value="chain">Узел и память</option>
+<option value="node">Только узел</option>
+<option value="empty">Узел без входного сигнала</option>
+<option value="hold">Запись без чтения</option>
+<option value="no_node">Убрать узел</option>
+<option value="no_memory">Убрать память</option>
+</select></label>
+<h3>Входной порт</h3>
+<div id="chPorts" class="chChoices"><button>A</button><button>B</button><button>C</button></div>
+<label class="chCheck"><input type="checkbox" id="chHit">Добавить метку встречи</label>
+<p>Порт задаётся временем прихода. Метка — ещё одна единица в стартовой строке.</p>
+<div id="chSpacingPanel">
+<div class="row"><label for="chSpan">Расстояние между M</label><b id="chSpanVal"></b></div>
+<input id="chSpan" type="range" min="56" max="80" step="2" value="56">
+<div class="row"><label for="chWait">Пауза в полутактах</label><b id="chWaitVal"></b></div>
+<input id="chWait" type="range" min="0" max="16" value="2">
+</div>
+<div id="chVerdict" aria-live="polite"></div>
+<div id="chStore"></div>
+</div>
+<div id="chLinkPanel" hidden>
+<label>Опыт<select id="chGate">
+<option value="short">И · два бита</option>
+<option value="coded">И · с восстановлением</option>
+<option value="repeat">Два И подряд</option>
+<option value="not">НЕ · одна M</option>
+<option value="nand">И-НЕ · три M</option>
+<option value="twice">Два И-НЕ подряд</option>
+</select></label>
+<p id="chDescription"></p>
+<div id="chSingle" hidden>
+<h3>Вход НЕ</h3><div id="chInput" class="chChoices"></div>
+<label>Опорные импульсы<select id="chRefs"><option value="4">Все четыре</option><option value="2">Первые два</option><option value="0">Без опоры</option></select></label>
+</div>
+<div id="chPairs">
+<h3>Первая пара</h3><div id="chFirst" class="chChoices"></div>
+<div id="chAgain" hidden><h3>Вторая пара</h3><div id="chSecond" class="chChoices"></div></div>
+<label class="chCheck"><input type="checkbox" id="chNoReceiver"><span id="chRemove">Убрать приёмник</span></label>
+</div>
+<div id="chAnswer" aria-live="polite"></div>
+<p id="chEncoding"></p>
+<div id="chWord"></div>
+</div>
+<div id="chStream" hidden>
+<label>Опыт<select id="chKind">
+<option value="bits">Передача сообщения</option>
+<option value="seven">Семь входов, один выход</option>
+<option value="absorb">Поглощение</option>
+</select></label>
+<div id="chMessage">
+<div class="row"><label for="chBits">Входные биты</label><span>1–8 бит</span></div>
+<input type="text" inputmode="numeric" id="chBits" value="1011" maxlength="8" autocomplete="off">
+<div id="chSwitches" aria-label="Изменить биты"></div>
+<p>Каждый бит задают две единицы. Их начальные позиции внутри блока равны 3 и 11 для единицы, 9 и 13 для нуля.</p>
+</div>
+<div id="chTrain" hidden>
+<div class="row"><label for="chCount">Число входов</label><b id="chAmount"></b></div>
+<input id="chCount" type="range" min="1" max="21" value="14">
+<p id="chRhythm"></p>
+</div>
+<label class="chCheck"><input type="checkbox" id="chControl">Контроль без M</label>
+<div id="chRead" aria-live="polite"></div>
+</div>
+<div id="chThree">
+<p>Две единицы летят навстречу. Из них собирается связанная группа M. Ещё одна единица летит к ней справа.</p>
+<label class="chCheck"><input type="checkbox" id="chThird" checked>Третья единица</label>
+<div id="chSpacing">
+<div class="row"><label for="chN">Добавить пар нулей</label><b id="chVal"></b></div>
+<input type="range" min="0" max="17" value="0" id="chN">
+<div id="chPicks" aria-label="Выбор расстояния"></div>
+<p id="chDistance"></p></div></div>
+<div id="chTwo" hidden>
+<p>42 встречные пары в 34 мирах. Начальный ноль в записи частицы задаёт чётность её положения.</p>
+<label>Мир и входы<select id="chPair"></select></label>
+<label>Сдвиг правого рисунка<select id="chGap"><option>12</option><option>14</option><option>16</option><option>18</option></select></label>
+</div>
+<hr><h3>Правило</h3><div id="chCode"></div><h3>Стартовая строка</h3><div id="chSeed"></div>
+<a class="button subtle full" id="chLink" data-i="arrow">В лабораторию</a>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><div class="legend"><span><i class="dot one"></i>Единица</span><span id="chLegend"><i class="dot two"></i>Двойка</span><span id="chSignal" hidden><i class="dot"></i>Выход</span></div><button id="chZoom" class="small" hidden>Приблизить НЕ</button><span>Полутакты ↓</span></div>
+<div class="screen"><canvas id="chCanvas" aria-label="История столкновения. Время идёт сверху вниз."></canvas></div>
+<div class="transport">
+<button id="chBack" class="icon" data-i="reset" title="К началу"></button>
+<button id="chPrev" class="icon" data-i="prev" title="Предыдущий полутакт"></button>
+<button id="chPlay" class="primary icon" data-i="play" title="Воспроизвести"></button>
+<button id="chNext" class="icon" data-i="next" title="Следующий полутакт"></button>
+<input id="chTime" type="range" min="0" aria-label="Полутакт"><span id="chFrame"></span>
+</div></article>
+<article class="card report" aria-live="polite"><h2 id="chResult"></h2><p id="chNote"></p><div id="chEvents"></div></article>
+</div></div></section>
+<section id="lab">
+<div class="intro"><div class="picker"><button id="title" aria-haspopup="true"><span>Троичный каскад</span><i data-i="down"></i></button><div id="presets" hidden></div></div>
+<div class="actions"><button id="share" data-i="link" class="icon" title="Скопировать ссылку"></button><button id="random" data-i="dice">Случайный мир</button><button class="primary" data-i="star" id="save">Сохранить</button></div></div>
+<div class="layout">
+<aside class="card panel">
+<div class="row"><h2 data-i="sliders">Параметры мира</h2><button class="icon" data-i="reset" id="reset" title="Вернуть исходный мир"></button></div>
+<label>Код правила<div class="field"><input spellcheck="false" id="code" maxlength="17" autocomplete="off"><button data-i="copy" id="copy" class="icon" title="Копировать код"></button></div></label>
+<label>Начальное состояние<input id="seed" inputmode="numeric" maxlength="48" autocomplete="off"></label>
+<div class="chips" id="seeds"></div>
+<div class="row"><label for="ticks">Число тактов</label><input id="tickText" type="number" min="1" max="256"></div>
+<input id="ticks" type="range" min="1" max="256" aria-label="Число тактов">
+<div id="validation" role="alert"></div>
+<hr><div class="row"><h3>Правила взаимодействия</h3><button data-i="help" class="icon" id="explain" title="Как устроены пары"></button></div>
+<div class="segments"><button class="active" id="first">1-й полутакт</button><button id="second">2-й полутакт</button></div>
+<div id="rules"></div>
+<button class="subtle full" data-i="dna" id="branch">Исследовать эволюцию</button>
+</aside>
+<div class="view">
+<article class="card visual" id="visual">
+<div class="canvasHead"><div class="legend"><span><i class="dot one"></i>Частица 1</span><span><i class="dot two"></i>Частица 2</span></div>
+<div class="actions"><button class="icon" data-i="grid" id="grid" title="Сетка" aria-pressed="true"></button><button class="icon" id="png" data-i="download" title="Скачать PNG"></button><button class="icon" id="expand" data-i="expand" title="На весь экран"></button></div></div>
+<div class="screen"><canvas id="canvas" aria-label="Пространство по горизонтали, время сверху вниз"></canvas><div id="tip" hidden></div></div>
+<div class="transport"><button class="icon" data-i="reset" id="rewind" title="К началу"></button><button class="icon" data-i="prev" id="prev" title="Шаг назад"></button><button class="primary icon" data-i="play" id="play" title="Воспроизвести"></button><button class="icon" data-i="next" id="next" title="Шаг вперёд"></button>
+<input type="range" min="0" id="frame" aria-label="Текущий такт"><span id="time"></span><select id="speed" aria-label="Скорость"><option>0.5×</option><option selected>1×</option><option>2×</option><option>4×</option></select></div>
+</article>
+<article class="card stats"><div class="row"><h2 data-i="chart">Активность</h2><button data-i="download" id="csv" class="small" title="Скачать данные по тактам">CSV</button></div>
+<div class="metrics"><div><span>Частиц на такте</span><b id="population"></b></div><div><span>Пик частиц</span><b id="peak"></b></div><div><span>Всего за период</span><b id="total"></b></div><canvas id="graph" aria-label="Сумма частиц по тактам"></canvas></div></article>
+<article class="card report"><div class="row"><h2 data-i="layers">Доказательство</h2><button class="small subtle" id="prove">Найти блоки</button></div>
+<div id="proofResult"><p>Поиск замкнутых таблиц и законов роста на степенях двойки.</p></div></article>
+<article class="card report"><div class="row"><h2 data-i="lab">Гипотезы</h2><button class="small" id="probe">Проверить до 4096</button></div>
+<p id="finding">Поиск линейного роста на тактах, которые являются степенями 2 или 3.</p><div id="points"></div></article>
+</div></div></section>
+<section id="geometry" hidden>
+<div class="intro"><h1>Геометрия взаимодействий</h1>
+</div>
+<div id="logicLab" hidden>
+<p id="logicStatus" role="status">Загружаем схему…</p>
+<div class="layout" id="logicBody" hidden>
+<aside class="card panel">
+<div id="sumSettings">
+<h2>Сумматор из импульсов</h2>
+<label>Сколько разрядов<select id="sumWidth"><option value="2">Два · от 0 до 3</option><option value="1">Один · 0 или 1</option></select></label>
+<div id="sumOperands"></div><hr>
+<p>Нажмите на число. При том же расположении импульсов изменятся направления их входа.</p>
+<p id="sumCost"></p>
+</div>
+<div id="chainSettings" hidden>
+<h2>Передача сигнала</h2>
+<label>Опыт<select id="chainKind"><option>Один источник</option><option>Два источника · ИЛИ</option><option>Два источника · ИЛИ-НЕ</option></select></label>
+<div id="chainInputs"></div>
+<label id="chainCutLabel">Исключить влияние на первом обходе<select id="chainCut"><option>Все связи сохранены</option><option>A → B</option><option>B → C</option><option>C → D</option><option>D → E</option><option>E → F</option><option>A → C напрямую</option></select></label>
+<p id="chainHelp"></p>
+</div>
+<div id="syncSettings" hidden><h2>Три одинаковые фазы</h2>
+<p>Здесь другой старт. Изолированная A служит эталоном. Тройки B и C начинают на циклах без тиков.</p>
+<p>Сравните 31-й, 32-й и 33-й обходы. Число показывает положение тройки в одном и том же цикле из 9 912 ходов. Прочерк означает другой цикл.</p></div>
+<div id="assemblySettings" hidden>
+<h2>Вычисление в движении</h2>
+<label>Опыт<select id="asmMode"><option>Свободная орбита</option><option>Все восемь слов</option><option>Ошибки без условия</option><option>Два импульса</option></select></label>
+<label id="asmLabel">Момент наблюдения<select id="asmCase"></select></label>
+<label class="asmCheck"><input id="asmSolo" type="checkbox"> Отключить встречи с этого момента</label>
+<p id="asmHelp"></p><hr>
+<div id="asmQueue"></div>
+<p>Входы по порядку очереди. Первым ходит импульс слева.</p>
+</div>
+<div id="readSettings" hidden>
+<h2>Когда готов ответ?</h2>
+<label>Режим<select id="readMode"><option>Встречи при входе</option><option>Направления прихода</option><option>Два зонда</option><option>Память импульса</option></select></label>
+<label>Входы в узел 5<select id="readWord"></select></label>
+<label id="readControl">Контроль после 36-го хода<select id="readCut"><option>Все встречи</option><option>Убрать влияние в узле 2</option><option>Убрать влияние в узле 3</option><option>Поменять B и C местами</option></select></label>
+<p id="readHelp"></p>
+</div>
+<div id="wakeSettings" hidden>
+<h2>Сигнал и ожидание</h2>
+<label>Схема<select id="wakeMode"><option>Три кольца</option><option>Чтение за пять ходов</option></select></label>
+<label>Вход<select id="wakeWord"></select></label>
+<div id="wakeRings">
+<div class="logicLabel">Фаза каждого зонда</div>
+<div id="wakePhases"></div>
+<label class="asmCheck"><input id="wakeSolo" type="checkbox"> Отключить встречи</label>
+<button id="wakeEcho" class="small">Показать ложный запуск</button>
+</div>
+<label id="wakeSwap">Порядок после ответа<select id="wakeOrder"></select></label>
+<p id="wakeHelp"></p>
+</div>
+<div id="replaySettings" hidden>
+<h2>Два слова подряд</h2>
+<label>Программа<select id="replayMode"><option>Оба слова с начала</option><option>Дописать после ответа</option></select></label>
+<label>Первое слово<select id="replayFirst"></select></label>
+<label>Второе слово<select id="replaySecond"></select></label>
+<label id="replayDelay">Записать после обхода <b id="replayGapValue"></b>
+<input type="range" id="replayGap" min="19" max="59" value="30"></label>
+<div class="logicLabel">Начальные фазы зондов</div>
+<div id="replayPhases"></div>
+<div class="actions"><button class="small" id="replayTwice">Один зонд дважды</button>
+<button class="small" id="replayFault">Сбой на 65-м</button></div>
+<p>Первая цифра задаёт образец. Ответ равен числу следующих цифр, которые от него отличаются.</p>
+</div>
+<div id="rewriteSettings" hidden>
+<h2>Программа из двух слов</h2>
+<label>Выполняется первым<select id="rewriteFirst"></select></label>
+<label>Ждёт записи<select id="rewriteSecond"></select></label>
+<div class="logicLabel">Начальные фазы зондов</div>
+<div id="rewritePhases"></div>
+<label class="asmCheck"><input type="checkbox" id="rewriteMute"> Отключить запись зондом</label>
+<div class="actions"><button class="small" id="rewriteDemo">Смена операции</button>
+<button class="small" id="rewriteA">Опыт А</button><button class="small" id="rewriteB">Опыт Б</button></div>
+<p>Первая цифра 0 означает «сосчитать единицы», 1 — «сосчитать нули». Считаем только две оставшиеся цифры.</p>
+</div>
+<div id="branchSettings" hidden>
+<h2>Выбор инструкции</h2>
+<label>Схема<select id="branchMode"><option>Переход при нуле</option><option>Переход с учётом фазы</option></select></label>
+<div id="branchWords"></div>
+<div class="logicLabel">Начальные фазы зондов</div>
+<div id="branchPhases"></div>
+<label class="asmCheck"><input type="checkbox" id="branchMute"> Отключить перестановку</label>
+<div class="actions"><button class="small" id="branchTrap">Пропустить B</button><button class="small" id="branchRescue">Вернуть B</button><button class="small" id="branchEqual">Одинаковые слова</button></div>
+<p>Ответ равен числу отличий двух последних цифр от первой. Ноль получается на словах 000 и 111.</p>
+</div>
+<div id="fusedSettings" hidden>
+<h2>Выбор и запись</h2>
+<label>Когда выбирать дальнее слово<select id="fusedMode"><option>При нуле</option><option>При нуле в фазе 2</option></select></label>
+<div id="fusedWords"></div>
+<div class="logicLabel">Начальные фазы зондов</div>
+<div id="fusedPhases"></div>
+<label class="asmCheck"><input type="checkbox" id="fusedSkip"> Отключить перестановку</label>
+<label class="asmCheck"><input type="checkbox" id="fusedLock"> Отключить запись</label>
+<div class="actions"><button class="small" id="fusedDemo">Возвращение B</button><button class="small" id="fusedShort">Опыт А</button><button class="small" id="fusedLong">Опыт Б</button></div>
+<p>Первая цифра задаёт образец. Ответ равен числу отличий от него среди двух остальных цифр.</p>
+</div>
+<div id="tapeSettings" hidden>
+<h2>Память на кольце</h2>
+<label>Правило движения<select id="tapeMode"><option value="free">На единице развернуться</option><option value="absolute">На единице идти влево</option><option value="joint">Связать с программой</option><option value="counter">Двоичный счётчик</option></select></label>
+<label hidden id="tapeCounter">Разрядов<select id="tapeWidth"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+<div id="tapeStart"><div class="row"><label>Ячеек<select id="tapeSize"></select></label><label>Старт<select id="tapePos"></select></label></div>
+<label>Начальное направление<select id="tapeDir"><option value="0">→ Вправо</option><option value="1">← Влево</option></select></label>
+<div class="logicLabel">Изменить начальные биты</div><div id="tapeBits"></div>
+<div class="actions"><button class="small" id="tapeClear">Все нули</button><button class="small" id="tapeExample">Одна единица</button></div>
+</div><div id="tapeLinks" hidden>
+<label><input id="tapeSteer" type="checkbox" checked> Ответ 2 разворачивает указатель</label>
+<label><input id="tapeFeedback" type="checkbox" checked> Единица меняет слово</label>
+</div>
+<p id="tapeHint"></p></div>
+<div id="rippleSettings" hidden>
+<h2>Два сложения подряд</h2>
+<label>Разрядов у каждого числа<select id="rippleBits"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<div class="row"><label>Число A<input id="rippleA" type="number" min="0" max="7" value="5"></label><label>Число B<input id="rippleB" type="number" min="0" max="7" value="7"></label></div>
+<div class="actions"><button id="rippleDemo" class="small">5 и 7</button><button id="rippleCarry" class="small">Длинный перенос</button></div>
+<label class="rippleToggle"><input id="rippleCut" type="checkbox"> Отключить чтение суммы S</label>
+<p>Сначала указатель складывает A и B. Затем читает сумму S и снова прибавляет B.</p>
+<p>Остановитесь на втором результате и отключите чтение S. Сама запись S останется на ленте.</p>
+</div>
+<div id="fibSettings" hidden>
+<h2>Фибоначчи на ленте</h2>
+<label>Разрядов на дорожке<select id="fibBits"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<div class="row"><label>Начало A<input id="fibA" type="number" min="0" max="31" value="1"></label><label>Начало B<input id="fibB" type="number" min="0" max="31" value="1"></label></div>
+<div class="actions"><button id="fibDemo" class="small">1 и 1</button><button id="fibEven" class="small">2 и 2</button><button id="fibLong" class="small">8 бит</button></div>
+<label>Сколько младших битов видно<select id="fibObserver"></select></label>
+<label>Шаг просмотра<select id="fibScale"><option value="sum">Одно сложение</option><option value="head">Один ход указателя</option></select></label>
+<p>Новые значения пары — прежнее B и сумма A + B. При переполнении на ленте остаются младшие биты.</p>
+<p>Меняйте точность наблюдателя, чтобы сравнить ритмы одной и той же ленты.</p>
+</div>
+<div id="readerSettings" hidden>
+<h2>Ошибка наблюдателя</h2>
+<label>Опыт<select id="readerMode"><option value="reader">Внутренний наблюдатель</option><option value="flip">Неверный бит</option><option value="known">Пропуск с отметкой</option><option value="delete">Пропуск без отметки</option></select></label>
+<label>Битов на дорожке<select id="readerBits"></select></label>
+<div class="row"><label>Число A<input id="readerA" type="number" min="0" value="3"></label><label>Число B<input id="readerB" type="number" min="0" value="1"></label></div>
+<label>Место ошибки<select id="readerFault"></select></label>
+<label class="rippleToggle" hidden><input id="readerShort" type="checkbox"> Убрать последний отсчёт</label>
+<label class="rippleToggle" hidden><input id="readerHint" type="checkbox"> Сообщить половину записи</label>
+<p id="readerHelp"></p>
+<div class="actions"><button id="readerGraph" class="small">Граф</button><button id="readerLimit" class="small">33 или 34</button><button id="readerGap" class="small">Сдвиг</button></div>
+</div>
+<div id="witSettings" hidden>
+<h2>Показания свидетелей</h2>
+<label>Кто наблюдает<select id="witMode"><option value="joint">Два датчика и общий граф</option><option value="solo">Один старший бит</option><option value="same">Два одинаковых датчика</option><option value="mixed">Два соседних разряда</option></select></label>
+<label>Битов на дорожке<select id="witBits"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<div class="row"><label>Число A<input id="witA" type="number" min="0" value="0"></label><label>Число B<input id="witB" type="number" min="0" value="0"></label></div>
+<label>Событие<select id="witEvent"></select></label>
+<label>Отсчёт сбоя<select id="witPos"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option></select></label>
+<div class="actions"><button id="witJoint" class="small">Кто ошибся</button><button id="witLaw" class="small">Закон или бит</button><button id="witCommon" class="small">Общий сбой</button><button id="witSlow" class="small">Один датчик</button><button id="witProbe" class="small">Проверить закон</button></div>
+<p id="witHelp"></p>
+</div>
+<div id="expSettings" hidden>
+<h2>Исследователь</h2>
+<label>Скрытый закон<select id="expLaw"><option value="minus">Вычитание B − A</option><option value="plus">Сложение A + B</option></select></label>
+<div class="row"><label>Число A<select id="expA"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>Число B<select id="expB"><option>0</option><option>1</option><option>2</option><option>3</option></select></label></div>
+<label>Ошибка датчика<select id="expFault"><option value="">Без ошибки</option><option value="high">Старший бит B</option><option value="low">Младший бит B</option></select></label>
+<label hidden>Номер отсчёта<select id="expPos"></select></label>
+<div class="actions"><button id="expActive" class="small">Тихая лента</button><button id="expPassive" class="small">Без вмешательства</button><button id="expEarly" class="small">Сбой до решения</button><button id="expLate" class="small">Сбой во время опыта</button></div>
+<p>Граф получает только два бита B за шаг. Старт и закон задаются для ленты. Прогноз без опыта показан для сравнения и недоступен графу.</p>
+</div>
+<div id="inheritSettings" hidden>
+<h2>Наследование</h2>
+<div class="actions">
+<button class="small" id="ihTrust">Скрытая смена</button><button class="small" id="ihTest">Перепроверка</button>
+<button class="small" id="ihVisible">Видимая смена</button><button class="small" id="ihBroken">Потерянный ответ</button>
+</div>
+<label>Закон у первого<select id="ihLaw"><option value="plus">Сложение A + B</option><option value="minus">Вычитание B − A</option></select></label>
+<div class="row"><label>Число A<select id="ihA"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>Число B<select id="ihB"><option>0</option><option>1</option><option>2</option><option>3</option></select></label></div>
+<label>Перед шагом 19<select id="ihChange"><option value="yes">Сменить закон</option><option value="no">Оставить прежний</option></select></label>
+<label>Если данных мало<select id="ihAudit"><option value="no">Доверять ответу</option><option value="yes">Провести опыт</option></select></label>
+<label>Передача закона<select id="ihDamage"><option value="">Без ошибки</option><option value="0">Инверсия первого бита</option><option value="1">Инверсия второго бита</option></select></label>
+<label>Ошибка чтения<select id="ihFault"><option value="">Без ошибки</option><option value="high">Старший бит B</option><option value="low">Младший бит B у первого</option></select></label>
+<label hidden>Номер отсчёта<select id="ihPos"></select></label>
+<p>Первый наблюдатель видит оба бита B. Второй получает сообщение и читает только старший бит B. Повреждённому коду он не доверяет в обоих режимах.</p>
+</div>
+<div id="lineSettings" hidden>
+<h2>Цепочка знаний</h2>
+<div class="actions">
+<button class="small" id="lnRescue">Старая ошибка</button>
+<button class="small" id="lnExpired">Поздняя смена</button>
+<button class="small" id="lnBroken">Повреждение</button>
+<button class="small" id="lnRead">Без опытов</button>
+</div>
+<label>Начальный закон<select id="lnLaw"><option value="plus">Сложение A + B</option><option value="minus">Вычитание B − A</option></select></label>
+<div class="row"><label>Число A<select id="lnA"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>Число B<select id="lnB"><option>0</option><option>1</option><option>2</option><option>3</option></select></label></div>
+<label>Момент смены закона<select id="lnChange"><option value="early">Перед II</option><option value="late">Перед III</option><option value="both">Перед II и III</option><option value="none">Не менять</option></select></label>
+<label>II при нехватке данных<select id="lnAudit"><option value="no">Принять ответ I</option><option value="yes">Провести опыт</option></select></label>
+<label>III при нехватке данных<select id="lnPolicy"><option value="origin">Учитывать пометку</option><option value="trust">Принять ответ II</option><option value="always">Всегда проводить опыт</option></select></label>
+<label>Код закона от I к II<select id="lnDamage"><option value="">Без ошибки</option><option value="0">Инверсия бита 1</option><option value="1">Инверсия бита 2</option></select></label>
+<label>Сбой чтения<select id="lnFault"><option value="">Без ошибки</option><option value="high">Старший бит B</option><option value="low">Младший бит B у I</option></select></label>
+<label hidden>Номер отсчёта<select id="lnPos"></select></label>
+<p>Каждый наблюдатель работает 18 шагов. Только первый видит оба бита B. Дальше доступны старший бит и сообщение предшественника.</p>
+</div>
+<div id="learnSettings" hidden>
+<h2>Обучение</h2>
+<div class="actions">
+<button class="small" id="lrTrap">Ловушка доверия</button><button class="small" id="lrRise">Рост риска</button>
+<button class="small" id="lrDrop">Падение риска</button><button class="small" id="lrStable">Постоянный риск</button>
+</div>
+<label>Число раундов<select id="lrCount"><option>13</option><option>64</option><option>128</option><option>256</option></select></label>
+<p>Вероятность смены после личной проверки, %</p>
+<div class="row"><label>До<input id="lrBefore" type="number" min="0" max="100" value="0"></label>
+<label>После<input id="lrAfter" type="number" min="0" max="100" value="100"></label></div>
+<label>Сколько раундов до смены риска<input id="lrSplit" type="number" min="0" value="3"></label>
+<label>Номер серии<input id="lrSeed" type="number" min="0" max="999999" value="1"></label>
+<button class="small" id="lrNext">Следующая серия</button>
+<p>В каждой паре один личный вывод и один пересказ. На них выделен один опыт. Пересказ ошибочен в среднем в половине раундов. Наблюдателю неизвестны риск личного вывода и момент его изменения.</p>
+</div>
+<hr><button class="small" id="logicSave">Скачать опыт JSON</button>
+</aside>
+<div class="view">
+<article class="card report">
+<h2 id="logicTitle"></h2>
+<div class="packetStage">
+<div class="packetCaptions"><span id="logicTime"></span><span id="logicState"></span></div>
+<div id="sumMaps"></div><div id="logicGroups" hidden></div>
+<div id="readScene" hidden></div>
+<div id="wakeScene" hidden></div>
+<div id="replayScene" hidden></div>
+<div id="rewriteScene" hidden></div>
+<div id="branchScene" hidden></div>
+<div id="fusedScene" hidden></div>
+<div id="tapeScene" hidden></div>
+<div id="rippleScene" hidden></div>
+<div id="fibScene" hidden></div>
+<div id="readerScene" hidden></div>
+<div id="witScene" hidden></div>
+<div id="expScene" hidden></div>
+<div id="inheritScene" hidden></div>
+<div id="lineScene" hidden></div>
+<div id="learnScene" hidden></div>
+<div id="asmScene" hidden>
+<svg viewBox="0 0 360 303" id="asmMap" role="img" aria-label="Девять узлов, положения импульсов и два датчика"></svg>
+<div id="asmRead"></div>
+</div>
+<div id="logicLegend"></div>
+<div class="transport">
+<button id="logicPlay" class="primary icon" data-i="play" aria-label="Воспроизвести"></button>
+<input type="range" id="logicFrame" min="0" aria-label="Положение в опыте">
+<button class="small" id="logicPrev" aria-label="Назад">−</button><button class="small" id="logicNext" aria-label="Вперёд">+</button>
+</div></div>
+<div id="logicStops" class="actions"></div>
+<p id="logicFinding" role="status"></p><p id="logicExplain"></p>
+</article>
+<article class="card report"><h2 id="logicSubtitle"></h2><div id="logicDetails"></div></article>
+</div></div></div>
+<div id="activeLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Один эксперимент</h2>
+<p>Узел № 1 получает одинаковые сигналы в двух мирах. Что он узнает, если один раз вмешается?</p>
+<form id="actForm">
+<label>Что сделать с импульсом<select id="actAction"><option value="reflect">Отправить обратно</option><option value="hold">Пропустить его ход</option><option value="pass">Оставить как есть</option></select></label>
+<label>Когда вмешаться<select id="actEvent"><option value="2">Первая встреча</option><option value="1">Первый одиночный выход</option><option value="4">Вторая встреча</option><option value="3">Второй одиночный выход</option></select></label>
+<button class="primary full" id="actRun" data-i="play">Проверить</button>
+</form>
+<p>Слева отключили повороты. Справа перенесли A из № 15 в № 13. Выбранное действие одинаково в обоих мирах.</p>
+<hr><button id="actSave" class="small" data-i="download" disabled>Скачать опыт JSON</button>
+<button class="small subtle" id="relayJump" disabled>Часы запускают часы ↓</button>
+<p><a href="#geometry/causes">Почему пассивное наблюдение бессильно →</a></p>
+<button class="small subtle" id="actJump">Задача про P и NP ↓</button>
+<button class="small" id="horizonJump" disabled>Обходы без сброса ↓</button>
+<button class="small subtle" id="phaseJump" disabled>Время из одной точки ↓</button>
+<button class="small" id="packetJump" disabled>Часы из импульсов ↓</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong>Опыт в узле № 1</strong><span id="actStep"></span></div>
+<div id="actStatus" role="status">Идёт расчёт…</div>
+<div id="actReplay" hidden>
+<div class="chaosPair"><b>Смена закона</b><b>Перенос</b></div>
+<canvas id="actMap" aria-label="Два мира с одним действием узла № 1"></canvas>
+<div class="chaosPair" id="actMoves"></div>
+<div id="actKey"></div>
+<div class="transport">
+<button id="actPlay" class="primary icon" data-i="play" title="Воспроизвести"></button>
+<input type="range" min="0" max="0" value="0" id="actFrame" aria-label="Ход очереди">
+<button class="small" id="actTrigger">К действию</button>
+<button class="small" id="actNext">Шаг</button>
+<button class="small" id="actAnswer">К ответу</button>
+</div></div></article>
+<article id="actReport" class="card report" hidden>
+<h2 data-i="layers"><span id="actTitle"></span></h2>
+<p id="actFinding"></p><div id="actBits"></div>
+<p id="actClock"></p>
+<details><summary>Как проверили все моменты вмешательства</summary>
+<p>Пока узел ничего не делает, оба мира возвращаются к своим состояниям через 126 ходов. В этом общем периоде узел получает право хода четыре раза. Мы проверили каждое из этих четырёх событий для обоих действий.</p>
+<p>При задержке импульс сохраняет позицию и вход до своей следующей очереди. При возврате он уходит по тому ребру, откуда пришёл. Начиная со следующего хода действует обычное правило. Бит самого вмешательства в ответ не входит.</p>
+<p id="actPeriod"></p></details>
+</article>
+<article class="card report" id="horizonLab" hidden>
+<h2 data-i="chart">Может ли наблюдатель потерять ответ?</h2>
+<p>В сети из 27 узлов очередь повторяется без сброса. Каждый узел записывает 1 при встрече и 0 при одиночном выходе. Прочитаем журналы один раз в конце опыта.</p>
+<label>Начальные условия<select id="hzCase"><option value="solo">Один импульс · два маршрута</option><option value="corner">Три импульса · шесть стартов</option></select></label>
+<div id="hzSteps" role="group" aria-label="После какого обхода прочитать журналы"></div>
+<label id="hzChoice" hidden>Какие узлы читаем<select id="hzView"><option value="outer">Снаружи · узлы 4 и 7</option><option value="inside">Внутри · узел 2</option><option value="best">Минимальный набор</option></select></label>
+<label class="coverMode"><input type="checkbox" id="hzMark">Отметить начало последнего обхода</label>
+<p id="hzKey"></p>
+<div id="hzGrid"></div>
+<p id="hzResult" role="status"></p><p id="hzHint"></p>
+<details><summary>Посмотреть, что происходило в сети</summary><p id="hzExplanation"></p>
+<p>Датчик узнаёт только своё слово. Чтобы добавить черту, ему нужен внешний сигнал в начале последнего обхода. Номера ходов и маршруты остаются скрыты.</p>
+</details>
+</article>
+<article class="card report" id="relayLab" hidden>
+<h2 data-i="link">Часы запускают часы</h2>
+<p>В одной сети движутся шесть импульсов. Первые три помечены A, остальные B. Цвет нужен только нам. Тик группы — три её перехода подряд из угла по одному ребру.</p>
+<div class="packetChoices">
+<label>Сеть<select id="relaySize"><option value="27">27 узлов · запуск</option><option value="9">9 узлов · обмен ролями</option></select></label>
+<label>Взаимодействие<select id="relayMode">
+<option value="together">Вместе</option><option value="apart">Без связи с начала</option>
+<option value="skip">Пропустить встречу</option><option value="split">Разделить позже</option>
+</select></label>
+</div>
+<div class="packetStage">
+<div class="packetCaptions"><span id="relayTime"></span><span id="relayState"></span></div>
+<div class="relayView"><svg id="relayMap" viewBox="0 0 400 352" role="img" aria-label="Импульсы перед выбранным ходом"></svg>
+<div class="relayInfo"><div id="relayQueue"></div><div id="relayAction"></div><div id="relayLink"></div></div></div>
+<div class="transport">
+<button class="primary icon" id="relayPlay" data-i="play" aria-label="Воспроизвести"></button>
+<input type="range" min="1" value="4" max="66" id="relayFrame" aria-label="Номер хода">
+<button class="small" id="relayPrev" aria-label="Предыдущий ход">−</button><button class="small" id="relayNext" aria-label="Следующий ход">+</button>
+</div></div>
+<div class="actions" id="relaySteps"></div>
+<div id="relayReader" hidden>
+<b>Узел 1 видит только встречи</b>
+<div id="relayBits"></div><span id="relayMatch"></span>
+<p>После выбранного хода показаны последние десять выходов из узла 1. Единица означает, что там оставался ещё кто-то. В начале берём историю с конца цикла. Сравните второй выход в каждой серии.</p>
+<div class="actions"><button class="small" data-move="2">A · 2</button><button class="small" data-move="15235">Смешанная · 15 235</button><button class="small" data-move="20483">B · 20 483</button></div>
+</div>
+<p id="relayResult" role="status"></p><p id="relayNote"></p>
+<details><summary>Что проверяет контроль</summary>
+<p>На карте показаны положения перед ходом. Стрелка показывает следующий переход. В карточках указан вход каждого импульса от предыдущего узла к текущему. По очереди ходят A1, A2, A3, B1, B2 и B3. В обычном режиме любой другой импульс в узле меняет выбор поворота. В углу оба поворота ведут к одному соседу. При раздельном движении учитываются только свои.</p>
+<p>Переключите режим на том же ходу. Начальные входы и порядок ходов сохраняются. Отключение связи и пропуск встречи — вмешательства экспериментатора. На девяти узлах длинные участки при воспроизведении ускорены.</p>
+<p>Серия из импульсов обоих цветов отмечена как смешанная. Если убрать цвета и просто считать тройные переходы, промежутки между ними могут быть разными.</p>
+</details>
+</article>
+<article class="card report" id="packetLab" hidden>
+<h2 data-i="chart">Часы из импульсов</h2>
+<p>Три импульса приходят в угол с одной стороны и уходят по одному ребру три хода подряд. Первый из этих ходов считаем тиком. Выберите 81 узел и «Из тройки», затем нажимайте «Следующий тик».</p>
+<div class="packetChoices">
+<label>Сеть<select id="packetSize"><option>27</option><option>81</option><option>243</option></select></label>
+<label>Одиночный поворот после угла<select id="packetSign"><option value="1">Внутрь тройки</option><option value="-1">Из тройки</option></select></label>
+</div>
+<div class="packetStage">
+<div class="packetCaptions"><span id="packetAt"></span><span id="packetMove"></span></div>
+<div class="packetImages"><svg id="packetMap" viewBox="0 0 320 278" role="img" aria-label="Сеть и положения импульсов"></svg>
+<svg id="packetZoom" viewBox="0 0 320 278" role="img" aria-label="Три узла у выбранного угла"></svg></div>
+<div id="packetEvent"></div>
+<div class="transport">
+<button id="packetPlay" class="primary icon" data-i="play" aria-label="Проиграть фрагмент"></button>
+<input id="packetFrame" type="range" min="0" max="17" value="6" aria-label="Ход около тика">
+<button class="small" id="packetStep">Ход</button><button class="small" id="packetNext">Следующий тик</button>
+</div></div>
+<div class="actions"><button type="button" class="small subtle" id="packetSpread">Из трёх углов · 27 узлов</button>
+<button type="button" class="small" id="packetFocus">К началу сигнала</button></div>
+<p id="packetOrigin" hidden>Один импульс в каждом углу. Из 48 таких стартов 12 дают этот сигнал. Показан один из трёх самых быстрых. При воспроизведении начало ускорено, последние ходы видны по одному.</p>
+<p id="packetGap" role="status"></p><p id="packetPattern"></p>
+<details><summary>Как проверить это без часов</summary>
+<p>Каждая бирюзовая точка справа — один импульс. Угол сверху, узел входа слева, узел выхода справа. Стрелка показывает следующий переход внутри тройки. Фрагмент начинается за шесть ходов до сигнала. «Следующий тик» пропускает промежуток между фрагментами.</p>
+<p>От угла ведут два ребра. У одного соседнего узла одиночный импульс из угла повернул бы обратно внутрь маленького треугольника, у другого вышел бы наружу. Этим различаем направления, даже если номера узлов поменять.</p>
+<p>На 27 узлах в режиме «Внутрь тройки» последовательность встреч 100011 отмечает второй ход тройки. Попробуйте увеличить сеть и сравнить число совпадений с числом тиков. Местный рисунок может дать ложную отметку.</p>
+<p>Для каждого размера и направления выбран цикл, содержащий такой сигнал. В сети из 27 узлов для выбранного направления он встречается в трёх циклах из 3 836. У каждого угла срабатывает одно и то же условие.</p>
+</details>
+</article>
+<article class="card report" id="phaseLab" hidden>
+<h2 data-i="chart">Время из одной точки</h2>
+<h3>Часы без подсказки</h3>
+<p>Узел 2 слышит только 0 и 1. После каждого выхода он ищет самый короткий повтор в своей записи. Две полные копии дают первый тик. Если догадка перестаёт подходить, узел меняет период.</p>
+<label>С какой траектории слушать<select id="beatOrbit"><option value="0">Орбита А · старты 0, 2, 3, 4</option><option value="1">Орбита Б · старты 1, 5</option></select></label>
+<div class="phaseControls"><input type="range" min="1" value="2" id="beatStep" aria-label="Число услышанных выходов"><button class="small" id="beatPlus" aria-label="Ещё один выход">+</button></div>
+<div id="beatStats" role="status"></div>
+<div class="actions"><button class="small" id="beatReset">С начала</button><button class="small" id="beatNext">К тику</button><button class="small subtle" id="beatStable">К устойчивому ритму</button></div>
+<p id="beatAudit"></p>
+<h3>Прогноз следующего выхода</h3>
+<p>Узел 2 включился посреди движения. Он слышит только собственные выходы. Встреча даёт 1, одиночный выход даёт 0. Сколько ходов сети пройдёт до следующего выхода?</p>
+<label>Сравнить наблюдения<select id="phaseCase">
+<option value="0">Длинная серия нулей · случай А</option>
+<option value="1">Длинная серия нулей · случай Б</option>
+<option value="pair">Два других цикла · одинаковые журналы</option>
+</select></label>
+<label for="phaseDepth">Последних выходов в памяти <output id="phaseCount"></output></label>
+<div class="phaseControls"><button class="small" id="phaseLess" aria-label="На один выход меньше">−</button>
+<input type="range" min="1" value="93" max="94" id="phaseDepth">
+<button class="small" id="phaseMore" aria-label="На один выход больше">+</button></div>
+<div id="phaseBits" aria-label="От старых событий к новым"></div>
+<p id="phaseResult" role="status"></p><p id="phaseWhy"></p>
+<details><summary>Как получен прогноз</summary>
+<p>Для первых двух случаев берём оба полных цикла шести стартов. В третьем проверяем другую пару циклов. Ищем все позиции, где последние биты совпали, и собираем интервалы до следующего выхода. Паузы известны только при построении таблицы. В момент прогноза узел читает биты.</p></details>
+<h3>Если начало известно</h3>
+<p>Теперь узел 2 наблюдает с самого запуска и пытается узнать, какой из шести стартов выбран. Общих часов у узлов нет.</p>
+<label>Режим наблюдения<select id="signalMode">
+<option value="assisted">Один бит от узла 3 · ответ по готовности</option>
+<option value="alone">Только узел 2 · ответ по готовности</option>
+<option value="snapshot">Чтение после шести обходов · первый бит соседа</option>
+</select></label>
+<div id="signalTable"></div><p id="signalResult"></p>
+<p>Для передачи добавлен отдельный однобитный канал вдоль ребра 3 → 2. Доставка занимает один ход. Узел использует только значение бита. Номера ходов видны нам для проверки.</p>
+</article>
+<article class="card report" id="coverLab" hidden>
+<h2 data-i="grid">Где поставить наблюдателей?</h2>
+<p>Выберите как можно меньше узлов, чтобы за один обход различить все старты. Нажимайте на номера столбцов. Строка 0 — контроль.</p>
+<label>Сеть и изменения относительно контроля<select id="coverCase">
+<option value="original">Тройки · до трёх входов</option>
+<option value="single">Тройки · один вход</option>
+<option value="cascade">Каскад · один вход</option>
+<option value="double">Тройки · два входа</option>
+<option value="switch">Перенаправление · один вход</option>
+</select></label>
+<p id="coverHint"></p>
+<label class="coverMode"><input type="checkbox" id="coverDelta">Показать отличия от строки 0</label>
+<div id="coverTable"></div>
+<p id="coverResult" role="status"></p>
+<div class="actions"><button id="coverReset" class="small">Очистить</button><button id="coverSolve" class="small subtle">Показать минимум</button></div>
+<details><summary>Почему эта задача связана с P и NP?</summary>
+<p>Каждая строка получена симуляцией. Показаны все узлы, где бит зависит от старта. Чтобы проверить готовый выбор, достаточно сравнить строки по выбранным столбцам.</p>
+<p id="coverWhy"></p>
+<p>В рекурсивной сети с одним изменённым входом на старт минимум можно вычислить за полиномиальное время. При двух изменениях задача о достаточности k узлов NP-полна. Если разрешить произвольную сеть, для NP-полноты хватает одного изменения.</p>
+<p>Эти выводы относятся к растущим сетям при общей очереди, фиксированных позициях и явном списке стартов. В маленьких примерах минимум найден точным поиском. Вопрос P = NP остаётся открытым.</p></details>
+</article></div></div>
+<div id="causesLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Разные причины</h2>
+<p>Можно ли понять, что изменилось в мире, если видишь только встречи в одном узле?</p>
+<form id="whyForm">
+<label>Опыт<select id="whyCase"><option value="move">Закон или перенос</option><option value="queue">Закон или очередь</option><option value="trial">Обычный старт</option></select></label>
+<div id="whySettings" hidden>
+<label>Размер сети<select id="whySize"><option>27</option><option>81</option></select></label>
+<label>Исходный закон<select id="whyRule"><option value="turn">С поворотами</option><option value="free">Насквозь</option></select></label>
+<label>Исходная очередь<select id="whyOrder"><option value="forward">Прямая</option><option value="reverse">Обратная</option></select></label>
+<label>Сравнить смену закона с<select id="whyOther"><option value="move">Переносом частицы</option><option value="queue">Обращением очереди</option><option value="input">Заменой входа</option></select></label>
+</div>
+<label>Наблюдатель в узле №<input type="number" id="whyNode" min="1" max="27" required value="1"></label>
+<button class="primary full" id="whyRun" data-i="play">Сравнить причины</button>
+</form>
+<button class="subtle full" id="whySwap">Перейти к узлу № 2</button>
+<a href="#geometry/active" class="button full">Вмешаться в узле № 1 →</a>
+<hr><p id="whyStart"></p>
+<button id="whySave" class="small" data-i="download" disabled>Скачать опыт JSON</button>
+<p><a href="#geometry/change">Как узел замечает перемену →</a></p>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="whyHeading">Два продолжения одного мира</strong><span id="whyStep"></span></div>
+<div id="whyStatus" role="status">Идёт сравнение…</div>
+<div id="whyReplay" hidden>
+<div class="chaosPair"><b>Смена закона</b><b id="whyRight"></b></div>
+<canvas id="whyMap" aria-label="Сеть после двух разных вмешательств. Наблюдатель отмечен белым кольцом"></canvas>
+<div class="chaosPair" id="whyMoves"></div>
+<div id="whyKey">○ Наблюдатель　<span>● Импульс</span>　<b>● Встреча</b></div>
+<div class="transport">
+<button class="icon" id="whyReset" data-i="reset" title="В начало"></button>
+<button class="primary icon" id="whyPlay" data-i="play" title="Воспроизвести"></button>
+<input type="range" min="0" max="0" value="0" id="whyFrame" aria-label="Передача в обоих мирах">
+<button class="small" id="whyNext">Шаг</button><button class="small" id="whyLocal">У узла</button>
+</div></div></article>
+<article class="card report" id="whyReport" hidden>
+<h2 data-i="layers" id="whyResult"><span></span></h2>
+<p id="whyProof"></p>
+<div id="whyWords"></div>
+<p id="whyClue"></p>
+<details id="whyDetail"><summary>Что проверено за общий период</summary><p id="whyTraffic"></p><div id="whyLog"></div></details>
+</article>
+<article class="card report" id="whyAll" hidden>
+<h2 data-i="grid">Какие причины ещё подходят?</h2>
+<p>Представим, что наблюдатель знает пять возможных продолжений и момент вмешательства. Выберите полученную запись и её длину. Совпадающие варианты останутся выделены.</p>
+<div class="row"><label>Запись<select id="whySource"><option value="law">Смена закона</option><option value="queue">Очередь</option><option value="move">Перенос</option><option value="input">Вход</option><option value="control">Без изменений</option></select></label>
+<label>Сколько битов<select id="whyLength"><option>1</option><option>4</option><option selected>16</option><option>64</option><option>256</option></select></label></div>
+<div id="whyList"></div><p id="whyMatch"></p>
+<details><summary>А если начальное состояние неизвестно?</summary>
+<p>Если доступны только биты после вмешательства и возможен любой старт, перенос и обращение очереди допускают одни и те же продолжения. Любое состояние можно получить обеими операциями из подходящих разных стартов.</p>
+<p>Даже разные законы иногда дают одну запись. На 27 узлах с тремя импульсами у узла № 1 в обоих законах возможны повторения 01, 001 и 000000001 со всеми сдвигами. Это полный список общих непостоянных записей для этого узла.</p></details>
+<details><summary>Чем отличаются пять миров</summary>
+<p>Контроль продолжает движение без вмешательства. В других мирах меняем что-то одно. Переключаем повороты при встрече, обращаем очередь, сдвигаем первый импульс по обычному пути на одно ребро или оставляем его на месте и меняем вход на следующий по кругу.</p>
+<p>На схеме показано состояние перед передачей. Фиолетовым отмечен вход, белым — выход. Ниже сравниваются местные события. Паузы между ними в битовую запись не входят.</p></details>
+</article></div></div>
+<div id="changeLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Смена закона</h2>
+<p>Два наблюдателя предсказывают встречи. Только мы знаем, когда изменится правило.</p>
+<form id="shiftForm">
+<label>Что произойдёт при встрече<select id="shiftLaw"><option value="on">Включить повороты</option><option value="off">Убрать повороты</option></select></label>
+<div class="row"><label>Сеть<select id="shiftSize"><option>27</option><option>81</option></select></label><label>Узел №<input id="shiftNode" type="number" min="1" max="27" required value="6"></label></div>
+<label>Очередь<select id="shiftOrder"><option value="forward">Прямая</option><option value="reverse">Обратная</option></select></label>
+<label>Обходов до смены<select id="shiftRounds"><option value="8192">8 192</option><option value="16384" selected>16 384</option><option value="32768">32 768</option></select></label>
+<button class="primary full" id="shiftRun" data-i="play">Провести опыт</button>
+</form>
+<button class="subtle full" id="shiftMiss">Пример пропуска</button>
+<a href="#geometry/causes" class="button full">Как различить причины →</a>
+<hr><p>Два импульса на тройку. В момент смены они продолжают путь из тех же узлов. После смены проходит ещё 16 384 обхода.</p>
+<button id="shiftSave" class="small" data-i="download" disabled>Скачать прогнозы JSON</button>
+<p><a href="#geometry/memory">Как узел выбирает память →</a></p>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong>Ошибки за последние 128 событий</strong><span id="shiftCaption"></span></div>
+<div id="shiftStatus" role="status">Идёт опыт…</div>
+<div id="shiftReplay" hidden>
+<div id="shiftModes"><button aria-pressed="true">Со сменой</button><button aria-pressed="false">Без смены</button></div>
+<canvas id="shiftPlot" aria-label="Доля ошибок двух наблюдателей по номерам местных событий"></canvas>
+<div id="shiftLegend"><span>● Вся история</span><span>● Окно 1 024</span><span>◆ Тревога</span></div>
+<div id="shiftEvent"></div>
+<div class="transport">
+<button class="small" id="shiftZoom">Вся запись</button>
+<input type="range" min="1" max="1" value="1" id="shiftFrame" aria-label="Местное событие">
+<button class="small" id="shiftCut">К смене</button>
+<button class="small" id="shiftAlarm">К тревоге</button>
+</div></div>
+</article>
+<article class="card report" id="shiftReport" hidden>
+<h2 data-i="chart">Когда узел заметил перемену?</h2>
+<p id="shiftIntro"></p>
+<div id="shiftScores"></div>
+<p id="shiftFinding"></p>
+<p id="shiftRecovery"></p>
+<details><summary>Все тревоги в двух мирах</summary><div id="shiftAlerts"></div></details>
+</article>
+<article class="card report"><h2 data-i="layers">Что считается обнаружением</h2>
+<p>Узел видит только свои выходы. Единица означает встречу, ноль — одиночный выход. Оба наблюдателя выбирают глубину от 0 до 12 битов. Первый учитывает всю историю, второй хранит последние 1 024 примера и оценки.</p>
+<p>После 1 024 событий каждые 16 выходов сравниваем долю ошибок за последние 128 и за предыдущие 512. Скачок на 20 процентных пунктов в любую сторону вызывает тревогу. Следующая возможна после снижения разницы ниже 10 пунктов.</p>
+<p>Засчитываем первую тревогу с момента расхождения записей до 2 048-го события после смены. Пик сдвига — самая большая разница долей ошибок на проверках в первые 2 048 событий после смены. Последняя ошибка относится только к видимой записи. В контрольном мире закон прежний, там любая тревога ложная. Тревога не сбрасывает обучение.</p>
+<details><summary>Как измеряем перестройку</summary>
+<p>Отдельный наблюдатель начинает с чистой памятью в момент смены. По последним 2 048 выходам оцениваем его точность. Ищем до них три блока подряд по 256 событий, где каждый раз точность отстаёт от ориентира максимум на 5 процентных пунктов. Показываем конец третьего блока. Если не хватает данных, это отмечено отдельно.</p>
+</details>
+</article>
+</div></div>
+<div id="memoryLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Память узла</h2>
+<p>Узел слышит только свои выходы. Единица означает встречу, ноль — одиночный выход. Сколько прошлых битов стоит помнить?</p>
+<form id="memForm">
+<div class="row"><label>Сеть<select id="memSize"><option>27</option><option>81</option></select></label>
+<label>Узел №<input id="memNode" type="number" min="1" max="27" value="6" required></label></div>
+<label>Старт импульсов<select id="memStart"><option value="abc">A, B и C из узла № 6</option><option value="1">Один на тройку</option><option value="2" selected>Два на тройку</option><option value="3">По одному на узел</option></select></label>
+<label>При встрече<select id="memRule"><option value="turn">Повернуть</option><option value="free">Пройти насквозь</option></select></label>
+<label>Очередь<select id="memOrder"><option value="forward">Прямая</option><option value="reverse">Обратная</option></select></label>
+<label>Обходы до проверки и в проверке<select id="memCheck"><option value="4096">8 192 + 4 096</option><option value="16384">32 768 + 16 384</option><option value="65536" selected>131 072 + 65 536</option><option value="extension">196 608 + 65 536 · продолжение</option></select></label>
+<button id="memRun" class="primary full" data-i="play">Запустить опыт</button>
+</form>
+<button id="memControl" class="subtle full">Опыт с точным ответом</button>
+<a href="#geometry/change" class="button full">Изменить закон →</a>
+<hr><button id="memSave" class="small" data-i="download" disabled>Скачать прогнозы JSON</button>
+<p><a href="#geometry/chaos">Как движутся импульсы →</a></p>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong>Как менялась глубина памяти</strong><span id="memCaption"></span></div>
+<div id="memStatus" role="status">Наблюдатель учится…</div>
+<div id="memReplay" hidden>
+<canvas id="memPlot" aria-label="Глубина памяти от 0 до 12 битов по ходу записи"></canvas>
+<div id="memPosition"></div>
+<div id="memDecision"></div>
+<div id="memEvent"><div>Последние биты<b id="memPast"></b></div><div>Прогноз<b id="memGuess"></b></div><div>Событие<b id="memFact"></b></div></div>
+<div class="transport">
+<button id="memFirst" class="icon" data-i="reset" title="Первый прогноз"></button>
+<button id="memPrev" class="icon" data-i="prev" title="Предыдущий прогноз"></button>
+<input id="memFrame" type="range" min="0" max="0" value="0" aria-label="Номер события">
+<button id="memNext" class="icon" data-i="next" title="Следующий прогноз"></button>
+<button id="memChange" class="small">Смена глубины</button>
+<button id="memTest" class="small subtle">К проверке</button>
+</div></div>
+</article>
+<article id="memReport" class="card report" hidden>
+<h2 data-i="chart">На новых событиях</h2>
+<p id="memSplit"></p>
+<div class="pairStats"><div>Верных прогнозов<b id="memRate"></b></div><div>Смен глубины<b id="memSwitches"></b></div><div>К глубине 0<b id="memDelta"></b></div></div>
+<p id="memFinding"></p>
+<h3>Если менять глубину реже</h3>
+<p id="memMargin"></p>
+<h3>Если выбрать глубину один раз</h3>
+<div id="memScores"></div>
+<p id="memBest"></p>
+<details id="memProof" hidden><summary>Можно ли доказать минимум?</summary><p id="memProofText"></p><div id="memRules"></div></details>
+</article>
+<article class="card report"><h2 data-i="layers">Как узел учится</h2>
+<p>Узел пробует все глубины от 0 до 12. Для каждой цепочки он считает, что за ней чаще следовало. Глубина 0 учитывает только общую частоту встреч.</p>
+<p>Каждые 256 событий узел выбирает глубину с наибольшим числом попаданий с начала записи. При равенстве берёт меньшую. Все варианты сначала дают прогноз, затем видят ответ и обновляют счётчики.</p>
+<p>Глубина показывает длину цепочки для одного прогноза. На хранение всех таблиц требуется больше памяти. Сам механизм обучения задан в программе.</p>
+</article>
+</div></div>
+<div id="chaosLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Столкновения</h2>
+<p>Может ли узел предсказать следующую встречу, если помнит только прошлые встречи?</p>
+<form id="chaosForm">
+<label>Размер сети<select id="chaosSize"><option>27</option><option>81</option></select></label>
+<label>Старт импульсов<select id="chaosStart"><option value="abc">A, B и C из узла № 6</option><option value="1">Один на тройку</option><option selected value="2">Два на тройку</option><option value="3">По одному на узел</option></select></label>
+<label>Узел наблюдения<input type="number" id="chaosNode" min="1" max="27" required value="6"></label>
+<label>Обходы очереди<select id="chaosRounds"><option value="4096">4 096</option><option value="16384">16 384</option><option selected value="65536">65 536</option><option value="131072">65 536 + 65 536 · продолжение</option></select></label>
+<button class="primary full" data-i="play">Сравнить миры</button>
+</form>
+<button id="chaosABC" class="subtle full">Повторить опыт A, B, C</button>
+<a href="#geometry/memory" class="button full">Как узел выбирает память →</a>
+<hr><p>Импульсы ходят по очереди. Каждый выходит через следующий разъём по кругу. В правом мире при встрече он поворачивает в обратную сторону по кругу. Случайного выбора нет.</p>
+<button id="chaosSave" class="small" data-i="download" disabled>Скачать журналы JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="chaosHeading">Два мира</strong><span id="chaosStep"></span></div>
+<div class="chaosPair"><b>Насквозь</b><b>С поворотом</b></div>
+<canvas id="chaosMap" aria-label="Два графа на одной передаче. Кольцо отмечает наблюдателя"></canvas>
+<div class="chaosPair" id="chaosMoves"></div>
+<div id="chaosKey">○ Наблюдатель　<span>● Импульс</span>　<b>● Встреча</b></div>
+<div class="transport"><button class="icon" id="chaosReset" data-i="reset" title="В начало"></button>
+<button class="primary icon" id="chaosPlay" data-i="play" title="Воспроизвести"></button>
+<input type="range" min="0" max="511" value="0" id="chaosFrame" aria-label="Передача в начале опыта">
+<button class="small" id="chaosNext">Шаг</button><button class="small" id="chaosHit">До встречи</button></div>
+</article>
+<article class="card report">
+<h2 data-i="layers">Что слышит наблюдатель</h2>
+<p>При каждом выходе из выбранного узла записываем один бит. Если в нём остался ещё хотя бы один импульс, это встреча. Две записи читаются независимо, слева направо по строкам.</p>
+<div id="chaosStreams"></div>
+<p id="chaosCycles"></p>
+</article>
+<article class="card report">
+<h2 data-i="dice">Можно ли угадать следующий бит?</h2>
+<p id="chaosSplit"></p>
+<div id="chaosScores"></div>
+<p id="chaosResult" aria-live="polite"></p>
+<details><summary>Как устроен прогноз</summary>
+<p>Базовый прогноз всегда выбирает самый частый бит первой половины. Для каждой комбинации последних битов запоминаем, что за ней чаще следовало. При равенстве или незнакомой комбинации используем базовый прогноз. Поиск повтора выбирает сдвиг до 128 бит на обучающей части. На проверке правила зафиксированы, доступно только прошлое.</p>
+<p id="chaosRule"></p></details>
+<details><summary>Откуда берётся частота встреч</summary><p id="chaosTheory"></p></details>
+</article>
+</div></div>
+<div id="listenLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Одна точка</h2>
+<p>Наблюдатель остаётся в узле № 6. Что он узнает о мире по возвращениям импульсов?</p>
+<form id="listenForm">
+<label>Сеть для проверки<select id="listenSize"><option>27</option><option selected>81</option><option>243</option><option>729</option></select></label>
+<label>Порядок передач A, B, C<select id="listenOrder"><option value="random">Равные шансы</option><option value="queue">Строго по очереди</option></select></label>
+<label>Число для повтора<input type="number" id="listenSeed" min="0" max="2147483647" value="7" required></label>
+<label>Длительность опыта с зондом X<select id="listenBeats"><option value="1024">1 024 удара B</option><option value="16384" selected>16 384 удара B</option><option value="131072">131 072 удара B</option></select></label>
+<button id="listenRun" class="primary full" data-i="play">Провести опыты</button>
+<button id="listenOther" class="subtle full" data-i="dice" type="button">Другая запись</button>
+</form>
+<hr><p>Схема, номера узлов и передачи между чужими узлами доступны только нам. Оценки используют лишь полученные символы.</p>
+<button id="listenSave" class="small" data-i="download" disabled>Скачать журналы JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="listenHeading">Три контура</strong><span id="listenTally"></span></div>
+<div id="listenModes"><button class="active">Канал C</button><button>Все контуры</button><button>Волна</button></div>
+<canvas id="listenMap" aria-label="Маршруты из узла № 6 и распространение волны"></canvas>
+<div id="listenCaption"></div>
+<div class="transport"><button class="icon" id="listenReset" data-i="reset" title="В начало"></button>
+<button class="primary icon" id="listenPlay" data-i="play" title="Воспроизвести"></button>
+<input type="range" min="0" value="0" id="listenFrame" aria-label="Номер передачи или слой волны">
+<button id="listenNext" class="small">Следующий шаг C</button></div>
+</article>
+<article class="card report">
+<h2 data-i="layers">Когда движется C?</h2>
+<p id="listenGaps"></p><div id="listenRibbon"></div>
+<p id="listenRoute"></p><p id="listenCompare"></p><p id="listenLaw"></p>
+<details><summary>Что слышит узел № 6</summary><p>Каждая буква означает полный возврат. Наблюдатель не видит пауз между отдельными передачами.</p><div class="listenWord" id="listenWord"></div></details>
+</article>
+<article class="card report"><h2 data-i="dice">Монета из двух контуров</h2>
+<p>Отдельные гонки до 12 передач. A делает два круга, C один. Победитель ждёт второго, и оба стартуют заново. Исход определяем по тому, кто первым завершил маршрут.</p>
+<div id="listenBits" aria-label="Первые 128 исходов гонки"></div>
+<p id="listenCoin"></p><p>В случайном режиме симметрия даёт обоим равные шансы. В строгой очереди всегда начинает A. Фиксированное число для повтора воспроизводит запись. Источник случайности здесь программный.</p>
+</article>
+<article class="card report"><h2 data-i="chart">Можно ли посчитать узлы?</h2>
+<div class="pairStats"><div>Оценка по X<b id="listenEstimate"></b></div><div>По ответам волны<b id="listenTotal"></b></div><div>Дальность в связях<b id="listenRadius"></b></div></div>
+<p id="listenWalk"></p>
+<p>Зонд X выбирает один из трёх разъёмов наугад. При пустом разъёме остаётся на месте. Этот опыт всегда использует равные шансы X и часов B. При долгом наблюдении доля посещений каждого узла стремится к 1/N. Одна запись может сильно ошибаться даже после тысяч возвратов.</p>
+<div class="row"><h3>Число узлов по слоям</h3><button class="small subtle" id="listenWave">Показать волну</button></div>
+<div id="listenBars"></div><p id="listenGrowth"></p>
+<details><summary>Что изменили для точного подсчёта</summary>
+<p>В этом опыте у узлов есть память. Каждый впервые найденный узел отвечает знаком «+». После обработки всего слоя приходит разделитель. По числу ответов и разделителей восстанавливаются объёмы и расстояния от наблюдателя.</p>
+<div class="listenWord" id="listenEcho"></div></details>
+</article>
+<article class="card report"><h2 data-i="help">Какая связь останется невидимой?</h2>
+<p>К сети из 27 узлов добавили развилку и два конца. В одном мире концы соединены, в другом связь отсутствует.</p>
+<div id="listenForks"></div>
+<p>Для зонда X вероятность вернуться с любого конца на развилку равна ⅓ в обоих мирах. Иначе он остаётся среди концов. Все три способа наблюдения дают одинаковые журналы при согласованном выборе разъёмов. Восстановить эту связь по ним невозможно.</p></article>
+</div></div>
+<div id="motionLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Часы в пути</h2>
+<p>Двое стартуют из узла № 6 с одинаковыми часами. Один остаётся дома. Второй после каждого обхода сверяется с ним.</p>
+<form id="motionForm">
+<label>Маршрут<select id="motionChannel"><option value="2">C · 12 связей</option><option value="0">A · 6 связей</option><option value="1">B · 3 связи</option></select></label>
+<label>Направление<select id="motionReverse"><option value="0">По контуру</option><option value="1">Обратно</option></select></label>
+<label>Шанс шага между ударами<select id="motionProb"><option value="10">10 %</option><option value="25">25 %</option><option value="50">50 %</option><option value="75" selected>75 %</option><option value="90">90 %</option></select></label>
+<div class="row"><label>Кругов<select id="motionLaps"><option>8</option><option selected>64</option><option>256</option></select></label>
+<label>Для повтора<input type="number" id="motionSeed" min="0" max="2147483647" value="7" required></label></div>
+<button id="motionRun" class="primary full" data-i="play">Запустить три опыта</button>
+</form>
+<hr><p>На ходу наблюдатель переносит счёт. Каждый удар требует обхода местного треугольника. Шаг разрешён только после возвращения импульса.</p>
+<button class="small" id="motionSave" data-i="download" disabled>Скачать опыт JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong>Первый круг</strong><span id="moveStatus"></span></div>
+<div class="researchScene">
+<canvas id="moveMap" aria-label="Маршрут и два часовых импульса"></canvas>
+<div class="clockReadout"><div class="clockCaption">Дома · удары</div><b id="homeTicks"></b><div class="clockCaption">У наблюдателя · удары</div><b id="awayTicks"></b>
+<div id="moveStep"></div></div></div>
+<div class="transport"><select id="moveMode" aria-label="Запись опыта"><option value="shared">Общая очередь</option><option value="separate">Раздельно</option><option value="dummy">На месте</option></select>
+<button class="primary icon" id="movePlay" data-i="play" title="Воспроизвести"></button><input id="moveFrame" type="range" min="0" value="0" aria-label="Событие первого круга"></div>
+</article>
+<article class="card report">
+<h2 data-i="chart">Сверка при встрече</h2>
+<p id="moveHeadline"></p>
+<div class="table"><table><thead><tr><th>Условия</th><th>Дома</th><th>С собой</th><th>Отношение</th></tr></thead><tbody id="moveResults"></tbody></table></div>
+<p id="moveResult"></p>
+<details><summary>Как устроены три опыта</summary>
+<p>В общей очереди у домашних часов и путешественника равные шансы получить передачу. Между ударами путешественник выбирает шаг или запуск нового импульса. Пока импульс в пути, он должен завершить оборот.</p>
+<p>При раздельном обслуживании оба часовых импульса всегда имеют одинаковый вес. Движение получает отдельную возможность. В контроле на месте вместо шага выполняется пустое действие в общей очереди. Во всех трёх опытах решения путешественника совпадают.</p>
+<p>Каждый удар требует трёх передач. Отношение показаний путешественника к домашним часам в общей очереди стремится к 3(1−p) / (3−2p), где p — вероятность выбрать шаг. Это свойство распределения работы. Секунды и физическая скорость здесь не заданы.</p></details>
+</article>
+<article class="card report"><h2 data-i="chart">Ход часов при разной частоте шагов</h2>
+<p>По 64 запуска на точку, 64 круга C. Для каждого режима сложены все показания в пути и разделены на сумму домашних.</p>
+<div class="row motionKey"><span>Общая очередь</span><span>Раздельно</span></div><div id="moveSeries"></div></article>
+</div></div>
+<div id="raceLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Узел № 6</h2>
+<p>Три импульса возвращаются по разным контурам. Узел выбирает часы по первым возвратам и сохраняет свой выбор.</p>
+<form id="raceForm">
+<div class="row"><label>Порог<input type="number" id="raceK" value="4" min="1" max="64" required></label>
+<label>Для повтора<input type="number" id="raceSeed" min="0" max="2147483647" value="7" required></label></div>
+<label>Вес победителя после выбора<select id="raceWeight"><option value="1">×1 · равные шансы</option><option value="2">×2 · двойной приоритет</option><option value="3">×3 · тройной приоритет</option></select></label>
+<button id="raceRun" class="primary full" data-i="play">Повторить выбор</button>
+<button id="raceClassic" type="button" class="subtle full">Пример ошибки</button>
+<button id="raceLate" type="button" class="subtle full">Ошибка при пороге 16</button>
+<button id="raceBalance" type="button" class="subtle full">Уравнять частоты</button>
+</form>
+<hr><p>Критерий ошибки — выбор контура длиннее трёх связей при равных шансах. Приоритет включается после выбора.</p>
+<button class="small" id="raceSave" data-i="download" disabled>Скачать опыт JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong>Кто лидирует?</strong><span id="raceStatus"></span></div>
+<div class="raceLegend"><span>A · 6 связей</span><span>B · 3 связи</span><span>C · 12 связей</span></div>
+<canvas id="racePlot" aria-label="Накопленные возвраты A, B и C в порядке наблюдения"></canvas>
+<div id="raceTape"></div>
+<div class="transport"><button class="icon" data-i="prev" id="raceBack" title="Назад"></button>
+<input id="raceFrame" type="range" min="1" max="40" value="8" aria-label="Номер возврата">
+<button class="icon" data-i="next" id="raceNext" title="Вперёд"></button>
+<button class="small" id="raceChosen">К выбору</button></div>
+</article>
+<article class="card report">
+<h2 data-i="layers">Решение и его последствия</h2>
+<p id="raceChoice"></p><div class="chips" id="raceThresholds"></div>
+<p id="raceRisk"></p><p id="raceFate"></p>
+<div id="raceCounts"></div><p>Считаем оба ритма за одни и те же 128 полных оборотов C после выбора. C служит общей меркой даже при смене ролей.</p>
+<details><summary>Как оценён риск</summary><p>На каждом шаге один из трёх импульсов с равной вероятностью проходит одну связь. Узел ждёт хотя бы одного возврата каждого и достижения порога любым из них. Ничья разрешается по алфавиту. Для порогов 1–16 подсчитано число последовательностей из 336 передач с каждым исходом. Доля ещё не завершивших выбор меньше 5 × 10⁻⁴³.</p></details>
+</article>
+<article class="card report"><h2 data-i="chart">Что выдаёт шум часов?</h2>
+<p>Отдельная серия для числа 7 и порога 4. При двойном весе A оба ритма почти равны. Попробуем восстановить длины по разбросу и совместным колебаниям.</p>
+<div class="row"><label>Оборотов C в блоке<select id="noiseBlock"><option>1</option><option>4</option><option selected>8</option><option>16</option><option>32</option></select></label></div>
+<div class="table"><table><thead><tr><th>Вес A</th><th>Средние A / B</th><th>Оценка длин A / B / C</th></tr></thead><tbody id="noiseRows"></tbody></table></div>
+<p id="noiseResult"></p>
+<details><summary>Что доступно наблюдателю</summary><p>За интервалы от одного возврата C до другого мы записываем только число A и B. Длинный интервал даёт обоим больше шансов на возврат. Эта общая часть колебаний помогает оценить длину C. Остаточный разброс каждого канала позволяет оценить A и B.</p>
+<p>Здесь нужны независимые случайные доставки с постоянными весами и одинаковая цена перехода. В малых блоках сильнее влияет незаконченный оборот, в больших остаётся меньше данных для оценки разброса. Для строки использовано 131 072 оборота C.</p></details>
+</article></div></div>
+<div id="pairLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Сверка часов</h2>
+<p>А посылает своё показание. B сразу отвечает своим. Оба считают обороты независимо.</p>
+<form id="pairForm">
+<div class="row"><label>Частиц<select id="pairSize"><option>27</option><option selected>81</option><option>243</option><option>729</option></select></label>
+<label>Порог<select id="pairThreshold"><option>4</option><option selected>16</option><option>64</option></select></label></div>
+<div class="row"><label>Узел A<input id="nodeA" type="number" min="1" max="81" value="1" required></label>
+<label>Узел B<input id="nodeB" type="number" min="1" max="81" value="81" required></label></div>
+<label>Порядок доставки<select id="pairMode"><option value="fair">Равные шансы</option><option value="boost">Часы B вдвое чаще</option><option value="queue">Строго по очереди</option><option value="out">Запрос в 4 раза медленнее</option><option value="back">Ответ в 4 раза медленнее</option></select></label>
+<label>Обменов на обучение и проверку<select id="pairRounds"><option value="8">8 + 8</option><option selected value="32">32 + 32</option><option value="128">128 + 128</option></select></label>
+<div class="row"><label>Старт B<input id="pairOffset" type="number" min="-1000" max="1000" value="0" required></label>
+<label>Для повтора<input type="number" id="pairSeed" min="0" max="2147483647" value="42" required></label></div>
+<button id="pairRun" class="primary full" data-i="play">Запустить</button>
+<button id="pairNatural" type="button" class="subtle full">Разные ритмы</button>
+<button id="pairTwins" type="button" class="subtle full">Одинаковая переписка</button>
+</form>
+<hr><button class="small" id="pairSave" data-i="download" disabled>Скачать опыт JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="pairTitle">Два наблюдателя</strong><span id="pairDistance"></span></div>
+<div class="pairScene">
+<canvas id="pairMap" aria-label="Маршрут между A и B. Узлы можно выбрать в форме."></canvas>
+<div class="clockReadout"><div class="clockCaption">Длины контуров</div><strong id="pairLoops"></strong>
+<div class="clockCaption">Обмен · <span id="pairRound"></span></div><strong id="pairFlow"></strong>
+<div class="clockCaption">Метки отправки, ответа и получения</div></div>
+</div>
+<div class="transport"><select id="pairPick" aria-label="Какой узел выбрать на схеме"><option value="nodeB">Выбрать B</option><option value="nodeA">Выбрать A</option></select>
+<input id="pairFrame" type="range" min="0" value="0" aria-label="Номер обмена"></div>
+</article>
+<article class="card report">
+<h2 data-i="chart">Сколько ударов B приходится на удар A?</h2>
+<div class="pairStats"><div>По переписке<b id="pairRate"></b></div><div>По устройству модели<b id="pairExpected"></b></div><div>Ошибка после сверки, уд. A<b id="pairMean"></b></div></div>
+<p id="twinNote" hidden>Два опыта дали 64 одинаковые тройки меток. В первом задержан запрос, B начинает с 0. Во втором задержан ответ, B начинает с 15. Передвиньте ползунок и сравните скрытые показания A.</p>
+<p id="pairLocal"></p>
+<div class="row pairKey"><span>Без поправки</span><span>После сверки</span><span id="pairScale"></span></div>
+<div class="plotWrap"><canvas id="pairPlot" aria-label="Ошибка оценки в ударах A. Слева обучение, справа проверка."></canvas><i id="pairMarker"></i></div>
+<p id="pairReport" aria-live="polite"></p>
+<details><summary>Как проверить показания</summary><p id="pairDetails"></p>
+<p>По своим импульсам каждый узел выбирает самый частый канал, как в «Местных часах». Первое сообщение может дождаться выбора часов B. Между ответом и следующим запросом A отсчитывает четыре удара.</p>
+<p>A сопоставляет метку B с серединой интервала между отправкой и получением. По первой половине журнала A оценивает отношение частот и сдвиг, затем передаёт их B. Во второй половине B прогнозирует показание A при ответе. Сдвиг обновляется по предыдущей завершённой переписке.</p>
+<p>Оценка опирается на симметрию пути. Внешняя проверка видит показание A в момент ответа B. Узлы его не получают. На графике ноль посередине, фон слева отмечает обучение.</p></details>
+</article></div></div>
+<div id="sharedLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="layers">Один граф</h2>
+<p>У 68 из 4 096 правил нашёлся способ читать пары клеток, при котором видимый слой точно следует XOR.</p>
+<label>Мир<select id="sharedCode"><option>033-130</option></select></label>
+<label>Что показать<select id="sharedLayer"><option value="all">Все связи сети</option><option value="tree">Только между строками</option><option value="delta">Различия 033-130 и 033-132</option><option value="pascal">Нечётные числа Паскаля</option><option value="raw">Исходные пары автомата</option></select></label>
+<div class="row"><label>Узлов<select id="sharedSize"><option>27</option><option>81</option><option selected>243</option><option>729</option></select></label>
+<label>Узел №<input id="sharedNode" type="number" value="6" min="1" max="243" required></label></div>
+<hr><p id="sharedRead"></p>
+<a id="toPair" class="button small subtle" href="#geometry/pair">Поставить здесь наблюдателя A</a>
+</aside><div class="view">
+<article class="card visual"><div class="canvasHead"><strong id="sharedAddress"></strong><span id="sharedLegend"></span></div>
+<canvas id="sharedMap" aria-label="Соответствие узлов сети и чисел Паскаля"></canvas></article>
+<article class="card report"><h2 data-i="cube">Три способа получить узел</h2>
+<p id="sharedCell"></p><p id="sharedCheck"></p>
+<button id="sharedDelta" class="small subtle">Найти связи по различиям двух миров</button>
+<p id="sharedProof" hidden></p>
+<p>Выберите точку. Каждая цифра её троичного адреса задаёт по одному биту строки и столбца. Вариантов три — 00, 10 и 11. Вариант 01 дал бы чётное число Паскаля.</p>
+<details><summary>Почему у совпадения есть границы</summary>
+<p>Один полный шаг автомата зависит от трёх соседних пар. Для каждого правила проверены все 64 окружения, семь непустых способов выделить единицу при 00 → 0 и два направления XOR. Поэтому закон верен при любом входе. Рисунок Паскаля получается из одной видимой единицы.</p>
+<p>Для восстановления сети соединим ближайшие нечётные числа по горизонтали и диагонали. Если оставить только диагонали, останется дерево. Горизонтальные связи замыкают контуры часов. В самом автомате клетки одной строки друг другу сигналов не посылают.</p></details>
+</article></div></div>
+<div id="clockLab" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Часы из импульсов</h2>
+<p>Частица посылает по импульсу в каждую связь. Видит только возвращения. Сможет ли она выбрать свой ритм?</p>
+<form id="clockForm">
+<div class="row"><label>Частиц<select id="clockSize"><option>27</option><option>81</option><option selected>243</option><option>729</option></select></label>
+<label>Узел №<input id="clockNode" type="number" min="1" max="243" value="1" required></label></div>
+<label>Когда выбирать часы<select id="clockThreshold"><option value="4">После 4 возвратов лидера</option><option value="16">После 16 возвратов лидера</option><option value="64">После 64 возвратов лидера</option></select></label>
+<label>Порядок доставки<select id="clockMode"><option value="random">Равные шансы</option><option value="queue">Строго по очереди</option><option value="fast">Часы вдвое чаще</option><option value="slow">Зонд вдвое чаще</option></select></label>
+<div class="row"><label>Измерений<select id="clockSamples"><option>8</option><option selected>32</option><option>128</option></select></label>
+<label>Для повтора<input type="number" id="clockSeed" min="0" max="2147483647" value="42" required></label></div>
+<button id="clockRun" class="primary full" data-i="play">Запустить</button>
+<button id="clockShuffle" type="button" class="subtle full" data-i="dice">Другая последовательность</button>
+</form>
+<hr><p>Выберите другую точку на схеме. Внутри треугольника у наблюдателя появляется третий контур.</p>
+<button id="clockCorner" class="small">Вернуться на вершину</button>
+<button id="clockSave" class="small" data-i="download" disabled>JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="clockTitle">Первое измерение</strong><span id="clockPhase"></span></div>
+<div class="clockScene">
+<canvas id="clockMap" aria-label="Контуры импульсов. Наблюдателя также можно выбрать по номеру."></canvas>
+<div class="clockReadout"><div class="clockCaption">Местный счётчик</div><b id="clockBeats">—</b>
+<div id="clockPorts"></div><div class="clockCaption">Последние возвращения</div><div id="clockTape"></div></div>
+</div>
+<div class="transport"><button id="clockReset" class="icon" data-i="reset" title="К запуску импульсов"></button><button id="clockPlay" class="primary icon" data-i="play" title="Воспроизвести"></button>
+<input type="range" min="0" value="0" id="clockFrame" aria-label="Порядок передач в записи первого измерения">
+<button class="small" id="clockStepC" hidden>Шаг C</button><button class="small" id="clockStart">К замеру</button><button id="clockEnd" class="icon" data-i="next" title="К результату"></button></div>
+</article>
+<article class="card report">
+<h2 data-i="chart">Сколько ударов между возвращениями зонда?</h2>
+<div id="clockStats"></div>
+<div id="clockBars" role="img" aria-label="Число ударов в каждом измерении"></div>
+<p id="clockResult" aria-live="polite"></p>
+<div class="row" id="clockExample"><p id="clockHint">Всегда ли наблюдатель выбирает самый короткий контур?</p>
+<button id="clockMistake" class="small subtle">Пример ошибки</button></div>
+<a href="#geometry/race" class="button small subtle" id="clockExplore">Исследовать выбор на узле № 6</a>
+<a href="#geometry/listen" class="button small subtle" id="clockListen">Разобрать шаги C</a>
+<details><summary>Что знает наблюдатель</summary>
+<p>Узлы уже собраны. Каждый передаёт импульс в следующий занятый разъём по кругу. Наблюдатель различает свои разъёмы и умеет считать. Он ждёт хотя бы одного возврата на каждом и заданного числа на любом из них. Самый частый канал становится часами, самый редкий из остальных — зондом. При равенстве выбирается первый по порядку.</p>
+<p>Ближайшее возвращение зонда начинает отсчёт. Каждое следующее завершает один замер и начинает другой. Приоритет вдвое повышает шанс передачи выбранного импульса относительно каждого другого после выбора часов.</p>
+<p>Схема и ползунок воспроизводят журнал до конца первого замера. Раскладка сети, длины маршрутов и порядок всех передач доступны только экспериментатору. Скорость воспроизведения на результат не влияет.</p>
+</details>
+</article>
+</div></div>
+<div id="timeless" hidden>
+<div class="layout">
+<aside class="card panel">
+<h2 data-i="layers">Местные события</h2>
+<p>Общего такта нет. Группы делятся независимо, а готовые соседи уже могут передавать сигнал.</p>
+<form id="causalForm">
+<label>Запас частиц<select id="causalSize"><option>27</option><option>81</option><option>243</option><option selected>729</option></select></label>
+<label>Когда пустить сигнал<select id="causalMode"><option value="live">Во время сборки</option><option value="assembled">По готовой сети</option><option value="control">По перемешанной сети</option></select></label>
+<label>Как выбирать готовое событие<select id="causalOrder"><option value="random">Случайно</option><option value="queue">Сначала самое старое</option><option value="stack">Сначала самое новое</option></select></label>
+<label>Число для повтора<input type="number" id="causalSeed" min="0" max="2147483647" value="42" required></label>
+<button id="causalRun" class="primary full" data-i="play">Запустить</button>
+<button id="anotherOrder" type="button" class="subtle full" data-i="dice">Другой порядок</button>
+</form>
+<hr>
+<p id="assemblyInfo"></p>
+<button class="small" id="saveCausal" data-i="download" disabled>Скачать опыт JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="causalTitle">Два способа передачи</strong><span id="causalSource"></span></div>
+<div class="graphs"><div><canvas id="pulseGraph" aria-label="Дерево первых передач"></canvas><div>Первый сигнал <b id="pulseCount"></b></div></div>
+<div><canvas id="pathGraph" aria-label="Исправленные маршруты"></canvas><div>Кратчайший путь <b id="pathCount"></b></div></div></div>
+<div class="canvasHead"><span id="routeInfo"></span><button class="small" id="longChain">Самый большой обход</button></div>
+<div id="causalTransport" class="row"><button id="causalPlay" class="small" data-i="play">Показать</button><input id="causalDepth" type="range" min="0" max="100" value="24" aria-label="Глубина цепочки"><b id="depthValue"></b></div>
+</article>
+<article class="card report">
+<h2 data-i="chart">Что можно восстановить</h2>
+<p>Выберите точку, чтобы сравнить цепочки передач. Ползунок показывает глубину уже после опыта. Это число связей от источника, а не секунды или номер операции в программе.</p>
+<div class="table"><table><thead><tr><th>Измерение</th><th>Первый сигнал</th><th>С исправлениями</th></tr></thead><tbody id="causalStats"></tbody></table></div>
+<p id="arrivalInfo"></p>
+<p id="causalResult"></p><p id="causalExplanation"></p>
+<details><summary>Как устроен опыт</summary>
+<p>Группа с запасом частиц делится на три связанные группы и распределяет запас поровну. Деление заканчивается, когда в группе одна частица. Обмен начинается на готовых связях.</p>
+<p>Слева частица запоминает, от кого впервые пришёл сигнал. Счётчик в сообщении отсутствует. Справа отдельный канал принимает более короткие маршруты, пока улучшения возможны. Оба канала используют одну сеть.</p>
+<p>Зелёные точки уложились в выбранную глубину. Оранжевый путь ведёт к выбранной частице. Положение узлов на обеих схемах фиксировано. Для перемешанной сети сохранены прежние места точек, а связи изменены.</p>
+</details>
+</article>
+</div></div>
+<article class="card report" id="phaseStudy">
+<div class="row"><h2 data-i="layers">033-130 и 033-132 · что видит наблюдатель</h2></div>
+<p>Отдельный опыт с двумя синхронными автоматами. Попробуйте поменять 111 на 1 или скрыть нечётные клетки.</p>
+<form id="phaseForm" class="filters">
+<input id="phaseSeed" aria-label="Начальная строка" pattern="[01]{1,32}" maxlength="32" value="111" required>
+<select id="phaseTime" aria-label="Наблюдаемые такты"><option value="all">Все такты</option><option value="even">Чётные такты</option><option value="odd">Нечётные такты</option></select>
+<select id="phaseSpace" aria-label="Наблюдаемые позиции"><option value="all">Все позиции</option><option value="even">Чётные позиции</option><option value="odd">Нечётные позиции</option></select>
+<button class="subtle">Сравнить</button></form>
+<p id="phaseResult"></p>
+<div class="table"><table><thead><tr><th>Такт</th><th>033-130</th><th>033-132</th></tr></thead><tbody id="phaseRows"></tbody></table></div>
+<p>Показаны первые восемь выбранных строк без бесконечного хвоста нулей. Отличия выделены цветом. Нумерация с нуля.</p>
+</article>
+</div>
+<div id="origin" class="layout" hidden>
+<aside class="card panel">
+<h2 data-i="sliders">Сборка сети</h2>
+<p>Стартует одна активная частица. Остальные свободны. Ни у одной нет координат.</p>
+<form id="spaceForm">
+<label>Частиц в новой группе<select id="arity"><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+<label>Вероятность роста, %<input id="chance" type="number" min="1" max="100" required value="100"></label>
+<div class="row"><label>Тактов<input type="number" min="1" max="6" required value="6" id="rounds"></label><label>Число для повтора<input type="number" min="0" max="2147483647" value="42" required id="spaceSeed"></label></div>
+<button id="generate" class="primary full" data-i="play">Собрать</button>
+<button id="stochastic" type="button" class="subtle full" data-i="dice">Случайный рост · 70%</button>
+</form>
+<hr><h3>Как растёт сеть</h3>
+<p>Частица присоединяет свободных участников. Все в группе связываются друг с другом, а прежние связи распределяются по одной на участника. Первый шаг обязателен.</p>
+<p>В контроле связи перемешаны. Число соседей каждой частицы сохраняется.</p>
+<button id="spaceExport" class="small" data-i="download" disabled>Скачать опыт JSON</button>
+</aside>
+<div class="view">
+<article class="card visual">
+<div class="canvasHead"><strong id="spaceSize">Сборка…</strong><span id="spaceAgent"></span></div>
+<div id="mapModes" hidden><button id="toCells" aria-pressed="true">Клетки 033-130</button><button id="toGraph" aria-pressed="false">Свободная проекция</button></div>
+<div class="graphs"><div><canvas id="grown" aria-label="Сеть после роста"></canvas><div>Рост <b id="grownCount"></b></div></div>
+<div><canvas id="control" aria-label="Сеть с перемешанными связями"></canvas><div>Контроль <b id="controlCount"></b></div></div></div>
+<div class="canvasHead"><div class="legend"><span><i class="dot one"></i>Сеть</span><span><i class="dot two"></i>Сигнал</span></div><span id="spaceDegree"></span></div>
+<div id="spaceTransport"><div class="row"><button id="growPlay" class="small" data-i="play">Рост</button><input id="epoch" aria-label="Такт сборки" type="range" min="0" max="6" value="6"><b id="epochText"></b></div>
+<div class="row"><button id="wavePlay" class="small" data-i="play">Сигнал</button><input id="wave" aria-label="Радиус сигнала" type="range" min="0" max="63" value="8"><b id="waveText"></b></div></div>
+</article>
+<article class="card report" id="spaceMatch" hidden>
+<div class="row"><h2 data-i="layers">Связь с миром 033-130</h2><button class="small subtle" id="anchorWave">От вершины</button></div>
+<p id="matchSummary"></p><p id="matchNode" class="mono"></p>
+<p id="shellReadout"></p>
+<p>Слева переключается способ рисования. В режиме клеток показаны позиции занятых чётных ячеек автомата со стартом 1. Связи между точками взяты из сети. Сигнал движется по ним в обоих режимах.</p>
+<details><summary>Как восстанавливаются адреса</summary>
+<p>Берём три частицы с двумя соседями. Для каждого узла вычисляем расстояния до них, затем вычитаем эти расстояния из диаметра. Получаем три числа a, b, c. Их двоичные единицы не перекрываются. Узлу соответствует клетка x = 2c на такте t = b + c.</p>
+<p>Точный адрес зависит от порядка трёх опор. Множество занятых клеток от перестановки не меняется. Равенство проверяется отдельным запуском автомата.</p></details>
+</article>
+<article class="card report">
+<h2 data-i="chart">Расстояния в шагах</h2>
+<p>Выберите частицу на любой схеме. За один шаг сигнал проходит одну связь. Положение точек рассчитано после сборки и на результат не влияет.</p>
+<div class="table"><table><thead><tr><th>Измерение</th><th>Рост</th><th>Контроль</th></tr></thead><tbody id="spaceTable"></tbody></table></div>
+<p id="spaceClaim"></p><p id="spaceDetails"></p>
+</article>
+</div></div>
+<div class="layout" id="pattern">
+<aside class="card panel"><h2 data-i="sliders">Наблюдатель</h2>
+<label>Мир<select id="geoWorld"><option>Левая грань</option><option>Наклон</option><option>Правая грань</option><option>Текущий из лаборатории</option></select></label>
+<p class="mono" id="geoCode"></p>
+<div class="chips" id="geoStarts"><button>1</button><button>121</button></div>
+<label>Вид<select id="geoMode"><option>Исходная лента</option><option>После замены клетки</option><option>Только различия</option></select></label>
+<label>Какую клетку заменить<select id="geoCell"></select></label>
+<p class="mono" id="geoSeeds"></p>
+<hr><div class="row"><label for="velocity">Сдвиг за такт</label><b id="vLabel"></b></div>
+<input type="range" min="-2" max="2" step="0.05" id="velocity" value="0">
+<div class="chips"><button id="still">Без сдвига</button><button id="align">По центру</button></div>
+<label>Фильтр состояний<select id="geoFilter"><option value="0">Оба вида частиц</option><option value="1">Только 1</option><option value="2">Только 2</option></select></label>
+<label>Направляющая<select id="guide"><option>Нет</option><option>Ребро левой грани</option><option>Центр наклона</option><option>Ребро правой грани</option></select></label>
+<button id="geoLab" class="full subtle">Открыть в лаборатории</button></aside>
+<div class="view">
+<div class="card visual"><div class="canvasHead"><span id="geoLegend"></span><button class="icon" data-i="download" id="geoPNG" title="Скачать диаграмму"></button></div>
+<div class="screen"><canvas id="geoCanvas" aria-label="Диаграмма ленты со сдвигом"></canvas></div>
+<div class="transport"><span>Такт</span><input id="geoTime" type="range" min="0" max="255" value="95"><b id="geoTick"></b></div></div>
+<article class="card report"><div class="row"><h2 data-i="sliders">Масштаб</h2><button class="small" id="geoReset">Сбросить вид</button></div>
+<div class="row"><label>Пространство · <span id="sxLabel"></span><input id="sx" type="range" min="0.5" max="4" step="0.05" value="1"></label>
+<label>Время · <span id="syLabel"></span><input id="sy" type="range" min="0.5" max="4" step="0.05" value="1"></label></div>
+<p>Перетаскивайте диаграмму для перемещения. Масштаб, скорость и фильтр меняют только вид.</p></article>
+<article class="card report"><h2 data-i="chart">След одной клетки</h2><p id="geoStats"></p><p id="geoNote"></p>
+<details><summary>Как растёт число занятых клеток во времени</summary><p>Для первых N строк суммируем число занятых клеток M. Показатель роста равен log₂(M(N) / M(N/2)). Он относится ко всему рисунку вместе со временем.</p>
+<div class="table"><table><thead><tr><th>N</th><th>M</th><th>Отличий</th><th>Показатель</th></tr></thead><tbody id="scales"></tbody></table></div></details></article>
+</div></div>
+<div id="network" class="layout" hidden>
+<aside class="card panel"><h2 data-i="cube">Пути между узлами</h2>
+<label>Доступные шаги<select id="channels"><option value="1">±1</option><option value="2">±1, ±L</option><option value="3" selected>±1, ±L, ±L²</option></select></label>
+<label>Длина скачка L<select id="stride"><option>4</option><option>8</option><option>16</option><option selected>32</option><option>64</option></select></label>
+<label>Радиус R<select id="radius"><option>2</option><option>4</option><option>8</option><option selected>16</option><option>32</option><option>64</option></select></label>
+<p>Узлы пронумерованы целыми числами. Расстояние измеряем числом шагов по разрешённым связям. Стартуем в нуле.</p></aside>
+<div class="view"><div class="card report"><h2 data-i="chart">Эффективная размерность</h2>
+<div class="metrics" id="netMetrics"></div>
+<canvas id="volumeChart" aria-label="Показатель роста по радиусам от двух до 64"></canvas>
+<p>По горизонтали — радиус. По вертикали — log₂(V(R) / V(R/2)), где V считает все достижимые узлы, включая ноль.</p></div>
+<div class="card report"><h2>Почему размерность меняется?</h2>
+<p>При малом радиусе разные длины скачка ведут себя как независимые направления. При большом радиусе пути совпадают. Например, L коротких шагов дают один длинный.</p>
+<p>При фиксированном L на достаточно больших масштабах рост всегда линейный. Дальние связи здесь заданы вручную. Этот опыт отделён от локальных правил пирамид.</p></div>
+</div></div>
+</section>
+<section id="observers" hidden>
+<div class="intro"><h1>Один мир · три наблюдателя</h1><div class="mono">c = (a + b) mod 6</div></div>
+<div class="layout">
+<aside class="card panel"><h2 data-i="sliders">Общая лента</h2>
+<form id="unified"><label>Начальное состояние<input id="sixSeed" required maxlength="48" pattern="[0-5]{1,48}" value="1"></label>
+<div class="chips" id="starts"></div><label>Закон<select id="coupling"><option>Независимые слои</option><option>Контакт областей</option></select></label><button type="button" class="small full" id="contact">Столкнуть две области</button>
+<label>Число тактов<input id="sixTicks" type="number" required min="1" max="256" value="64"></label>
+<button class="primary full" data-i="play">Построить</button></form>
+<hr><h3>Выбранная клетка</h3><p id="coord"></p><div id="readings"></div>
+<button class="subtle full" id="findFour">Найти состояние 4</button><p>Нажмите на любую клетку диаграммы. Координаты сохраняются при смене наблюдателя.</p></aside>
+<div class="view">
+<div class="card visual"><div id="modes"><button data-mode="6">Все состояния</button><button data-mode="2">По модулю 2</button><button data-mode="3">По модулю 3</button></div>
+<div class="screen"><canvas id="sixMap" aria-label="Общая лента в выбранной проекции"></canvas></div>
+<div class="canvasHead"><div id="palette" class="legend"></div><span id="seen"></span></div></div>
+<div class="card report"><div class="row"><h2 data-i="layers">Какие законы видны?</h2></div>
+<div id="quotients"></div>
+<details><summary>Как получить 033-130</summary>
+<p>Для старта 1 на ленте mod 6 возьмите двоичную проекцию на такте n + 1. Читайте блоки от позиции 1 − 2(n + 1). Замените 1111 на 1110 и оставьте 0000 без изменений. С позиции 0 получится мир 033-130 со стартом 111 на такте 2n.</p>
+<p>Проверены все восемь окружений. Слева, в центре и справа по одному блоку. Первая колонка кодирует их активность. За один такт слева и два справа оба перехода дают XOR левого и центрального битов.</p>
+<div id="bridge"></div></details>
+<hr><h3>Поиск блоков XOR</h3><p>Для двоичного правила проверим все непустые четвёрки, две фазы и один или два такта. Вторая метка всегда 0000.</p>
+<form class="row" id="blockForm"><input required aria-label="Двоичное правило" pattern="[0-3]{3}-[0-3]{3}" maxlength="7" value="033-130" id="blockCode"><button>Найти</button></form>
+<div id="matches"></div>
+<p>Фаза — чётность начала блока. Сдвиг задаёт движение начала за указанный интервал. Совпадение требует, чтобы новый бит всегда равнялся XOR левого и текущего битов.</p>
+</div></div></div></section>
+<section id="evo" hidden>
+<div class="intro"><h1>Эволюция</h1><button id="refresh" data-i="reset">Обновить</button></div>
+<div class="layout"><aside class="card panel"><h2 data-i="dna">Новый поиск</h2>
+<form id="config">
+<label>Родительское правило<input name="code" required pattern="[0-8]{8}-[0-8]{8}"></label>
+<label>Начальное состояние<input name="seed" required pattern="[012]{1,48}"></label>
+<label>Цель отбора<select name="goal"><option value="balance">Баланс признаков</option><option value="surprise">Неожиданность</option><option value="memory">Память</option><option value="structure">Структуры</option></select></label>
+<p id="goalInfo"></p>
+<div class="row"><label>Популяция<input required name="population" type="number" min="8" max="128" value="64"></label><label>Поколения<input required name="generations" type="number" min="1" max="200" value="40"></label></div>
+<label>Мутация, % на цифру<input required name="mutation" type="number" min="1" max="100" value="12"></label>
+<label>Число для повтора<div class="field"><input name="rng_seed" type="number" min="0" max="2147483647" required value="42"><button type="button" class="icon" data-i="dice" id="reroll" title="Сменить число"></button></div></label>
+<button class="primary full" data-i="play">Запустить поиск</button></form></aside>
+<div class="view"><div class="card report">
+<div class="row"><h2>Запуски</h2><button id="repeat" data-i="copy" class="small">Взять настройки</button></div>
+<select id="runs" aria-label="История запусков"></select><div id="progress"></div></div>
+<div class="tileGrid" id="leaders"></div>
+</div></div></section>
+<section id="atlas" hidden><div class="intro"><h1>Атлас миров</h1><a class="button" href="/worlds.csv" download data-i="download">Скачать CSV</a></div>
+<div id="collection" class="tileGrid"></div>
+<h2>Двоичные миры · кольцо из 10 клеток</h2>
+<div class="filters"><input id="search" placeholder="Поиск по коду" aria-label="Поиск по коду"><select id="filter" aria-label="Фильтр"><option value="all">Все миры</option><option value="rev">Обратимые</option><option value="sub">Модуль разности</option><option value="rep">Копии 111</option><option value="cycle">Период 60</option></select><span id="found"></span></div>
+<div class="card table"><table><thead><tr><th>Правило</th><th>Макс. период</th><th>Неподвижных без нуля</th><th>Обратимость</th><th>Лента</th></tr></thead><tbody id="results"></tbody></table></div>
+<div class="row pager"><button id="before">Назад</button><span id="page"></span><button id="after">Дальше</button></div></section>
+<section id="saved" hidden><div class="intro"><h1>Избранное</h1></div><div id="favorites" class="tileGrid"></div></section>
+</main>
+<dialog id="dialog"><form method="dialog"><div class="row"><h2 id="modalTitle"></h2><button value="close" class="icon" data-i="close" title="Закрыть" formnovalidate></button></div><div id="modalBody"></div></form></dialog>
+<div id="toast" role="status" hidden></div></body></html>

@@ -1,0 +1,36 @@
+name: Checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Check documentation and the web application
+        run: |
+          python -m unittest tests.test_layout
+          for script in web/*.js; do node --check "$script"; done
+          python -m experiments.models.gallery
+          git diff --exit-code -- assets/worlds.svg
+      - name: Test the experiment picker
+        run: |
+          npm install --no-save --ignore-scripts playwright-core@1.62.1
+          npx --no-install playwright-core install --only-shell chromium
+          python lab.py > "$RUNNER_TEMP/lab.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry 10 --retry-connrefused http://127.0.0.1:8765/ -o /dev/null
+          node tests/menu.cjs
+      - name: Run the Python suite
+        run: python -m unittest discover

@@ -1,0 +1,694 @@
+[
+  {
+    "node": 1,
+    "states": 474552,
+    "results": [
+      {
+        "before": false,
+        "triple": 0,
+        "pairs": [
+          {
+            "pair": [
+              "control",
+              "law"
+            ],
+            "same": 66239,
+            "active": 23255,
+            "mixed": 90,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "queue"
+            ],
+            "same": 446934,
+            "active": 289470,
+            "mixed": 12570,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "move"
+            ],
+            "same": 454037,
+            "active": 296573,
+            "mixed": 15752,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "input"
+            ],
+            "same": 318348,
+            "active": 219204,
+            "mixed": 4488,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "queue"
+            ],
+            "same": 64598,
+            "active": 21614,
+            "mixed": 42,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "move"
+            ],
+            "same": 65127,
+            "active": 22143,
+            "mixed": 46,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "input"
+            ],
+            "same": 44464,
+            "active": 18741,
+            "mixed": 26,
+            "distinct": 21,
+            "example": [
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "queue",
+              "move"
+            ],
+            "same": 436288,
+            "active": 278824,
+            "mixed": 4864,
+            "distinct": 952,
+            "example": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "queue",
+              "input"
+            ],
+            "same": 312720,
+            "active": 213576,
+            "mixed": 2244,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "move",
+              "input"
+            ],
+            "same": 317892,
+            "active": 218748,
+            "mixed": 4488,
+            "distinct": 0,
+            "example": null
+          }
+        ]
+      },
+      {
+        "before": true,
+        "triple": 0,
+        "pairs": [
+          {
+            "pair": [
+              "control",
+              "law"
+            ],
+            "same": 66239,
+            "active": 23255,
+            "mixed": 90,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "queue"
+            ],
+            "same": 59432,
+            "active": 23438,
+            "mixed": 6121,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "move"
+            ],
+            "same": 57265,
+            "active": 19215,
+            "mixed": 951,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "input"
+            ],
+            "same": 15718,
+            "active": 5268,
+            "mixed": 2198,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "queue"
+            ],
+            "same": 64598,
+            "active": 21614,
+            "mixed": 42,
+            "distinct": 28,
+            "example": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                8,
+                6
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "law",
+              "move"
+            ],
+            "same": 65129,
+            "active": 22145,
+            "mixed": 44,
+            "distinct": 35,
+            "example": [
+              [
+                3,
+                1
+              ],
+              [
+                13,
+                14
+              ],
+              [
+                13,
+                14
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "law",
+              "input"
+            ],
+            "same": 44440,
+            "active": 18715,
+            "mixed": 5,
+            "distinct": 5,
+            "example": [
+              [
+                4,
+                3
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                12,
+                13
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "queue",
+              "move"
+            ],
+            "same": 50270,
+            "active": 16525,
+            "mixed": 273,
+            "distinct": 265,
+            "example": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "queue",
+              "input"
+            ],
+            "same": 12881,
+            "active": 3241,
+            "mixed": 357,
+            "distinct": 251,
+            "example": [
+              [
+                0,
+                1
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                17,
+                15
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "move",
+              "input"
+            ],
+            "same": 15036,
+            "active": 4618,
+            "mixed": 1556,
+            "distinct": 1552,
+            "example": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                7,
+                5
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "mixedCounts": [
+      121,
+      10251
+    ],
+    "commonWords": [
+      "000000001",
+      "000000010",
+      "000000100",
+      "000001000",
+      "000010000",
+      "000100000",
+      "001",
+      "001000000",
+      "01",
+      "010",
+      "010000000",
+      "10",
+      "100",
+      "100000000"
+    ]
+  },
+  {
+    "node": 6,
+    "states": 474552,
+    "results": [
+      {
+        "before": false,
+        "triple": 0,
+        "pairs": [
+          {
+            "pair": [
+              "control",
+              "law"
+            ],
+            "same": 65157,
+            "active": 34695,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "queue"
+            ],
+            "same": 440820,
+            "active": 255627,
+            "mixed": 15930,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "move"
+            ],
+            "same": 449164,
+            "active": 263971,
+            "mixed": 19333,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "input"
+            ],
+            "same": 331821,
+            "active": 195363,
+            "mixed": 7158,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "queue"
+            ],
+            "same": 63093,
+            "active": 32631,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "move"
+            ],
+            "same": 63775,
+            "active": 33313,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "input"
+            ],
+            "same": 49443,
+            "active": 27336,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "queue",
+              "move"
+            ],
+            "same": 425428,
+            "active": 240235,
+            "mixed": 5782,
+            "distinct": 890,
+            "example": [
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "queue",
+              "input"
+            ],
+            "same": 323838,
+            "active": 187380,
+            "mixed": 3756,
+            "distinct": 120,
+            "example": [
+              [
+                9,
+                4
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "move",
+              "input"
+            ],
+            "same": 330506,
+            "active": 194048,
+            "mixed": 6804,
+            "distinct": 0,
+            "example": null
+          }
+        ]
+      },
+      {
+        "before": true,
+        "triple": 0,
+        "pairs": [
+          {
+            "pair": [
+              "control",
+              "law"
+            ],
+            "same": 65157,
+            "active": 34695,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "queue"
+            ],
+            "same": 59550,
+            "active": 34544,
+            "mixed": 6263,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "move"
+            ],
+            "same": 57393,
+            "active": 31106,
+            "mixed": 1283,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "control",
+              "input"
+            ],
+            "same": 12318,
+            "active": 8434,
+            "mixed": 1232,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "queue"
+            ],
+            "same": 63093,
+            "active": 32631,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "move"
+            ],
+            "same": 63787,
+            "active": 33325,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "law",
+              "input"
+            ],
+            "same": 49446,
+            "active": 27363,
+            "mixed": 0,
+            "distinct": 0,
+            "example": null
+          },
+          {
+            "pair": [
+              "queue",
+              "move"
+            ],
+            "same": 50536,
+            "active": 26684,
+            "mixed": 534,
+            "distinct": 525,
+            "example": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                22,
+                23
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "queue",
+              "input"
+            ],
+            "same": 10664,
+            "active": 7037,
+            "mixed": 281,
+            "distinct": 235,
+            "example": [
+              [
+                2,
+                1
+              ],
+              [
+                17,
+                22
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "move",
+              "input"
+            ],
+            "same": 12200,
+            "active": 8316,
+            "mixed": 1132,
+            "distinct": 1124,
+            "example": [
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                18,
+                8
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "mixedCounts": [
+      125,
+      15625
+    ],
+    "commonWords": [
+      "000000001",
+      "000000010",
+      "0000001",
+      "000000100",
+      "0000010",
+      "000001000",
+      "00001",
+      "0000100",
+      "000010000",
+      "00010",
+      "0001000",
+      "000100000",
+      "00100",
+      "0010000",
+      "001000000",
+      "01000",
+      "0100000",
+      "010000000",
+      "10000",
+      "1000000",
+      "100000000"
+    ]
+  }
+]

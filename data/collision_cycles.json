@@ -1,0 +1,115 @@
+{
+  "states": 474552,
+  "cycles": 11496,
+  "abc": {
+    "period": 48754,
+    "departures": 5503,
+    "hits": 494
+  },
+  "byPeriod": [
+    {
+      "period": 3,
+      "cycles": 5184,
+      "states": 15552,
+      "departures": 1728,
+      "hits": 0,
+      "silentCycles": 3528
+    },
+    {
+      "period": 6,
+      "cycles": 4896,
+      "states": 29376,
+      "departures": 4137,
+      "hits": 0,
+      "silentCycles": 1914
+    },
+    {
+      "period": 12,
+      "cycles": 882,
+      "states": 10584,
+      "departures": 1641,
+      "hits": 0,
+      "silentCycles": 0
+    },
+    {
+      "period": 18,
+      "cycles": 36,
+      "states": 648,
+      "departures": 90,
+      "hits": 12,
+      "silentCycles": 18
+    },
+    {
+      "period": 21,
+      "cycles": 405,
+      "states": 8505,
+      "departures": 99,
+      "hits": 0,
+      "silentCycles": 372
+    },
+    {
+      "period": 24,
+      "cycles": 54,
+      "states": 1296,
+      "departures": 180,
+      "hits": 18,
+      "silentCycles": 12
+    },
+    {
+      "period": 30,
+      "cycles": 18,
+      "states": 540,
+      "departures": 78,
+      "hits": 6,
+      "silentCycles": 0
+    },
+    {
+      "period": 84,
+      "cycles": 6,
+      "states": 504,
+      "departures": 24,
+      "hits": 0,
+      "silentCycles": 0
+    },
+    {
+      "period": 623,
+      "cycles": 3,
+      "states": 1869,
+      "departures": 321,
+      "hits": 30,
+      "silentCycles": 0
+    },
+    {
+      "period": 5980,
+      "cycles": 3,
+      "states": 17940,
+      "departures": 2034,
+      "hits": 129,
+      "silentCycles": 0
+    },
+    {
+      "period": 6340,
+      "cycles": 3,
+      "states": 19020,
+      "departures": 2124,
+      "hits": 150,
+      "silentCycles": 0
+    },
+    {
+      "period": 48754,
+      "cycles": 3,
+      "states": 146262,
+      "departures": 16509,
+      "hits": 1482,
+      "silentCycles": 0
+    },
+    {
+      "period": 74152,
+      "cycles": 3,
+      "states": 222456,
+      "departures": 25791,
+      "hits": 2304,
+      "silentCycles": 0
+    }
+  ]
+}

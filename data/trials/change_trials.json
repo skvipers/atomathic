@@ -1,0 +1,1043 @@
+{
+  "rounds": 16384,
+  "afterRounds": 16384,
+  "window": 1024,
+  "horizon": 2048,
+  "tail": 2048,
+  "depth": 12,
+  "block": 256,
+  "results": [
+    {
+      "size": 27,
+      "node": 1,
+      "reverse": false,
+      "before": false,
+      "cut": 10922,
+      "post": 7672,
+      "controlPost": 10921,
+      "firstDifference": 4,
+      "target": 1336,
+      "full": {
+        "delay": 70,
+        "recovery": 5120,
+        "peak512": 283,
+        "lastError": 7670,
+        "hits": 4430,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 0,
+            "recent": 29
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 70,
+        "recovery": 1536,
+        "peak512": 283,
+        "lastError": 7670,
+        "hits": 4760,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 0,
+            "recent": 29
+          },
+          {
+            "event": 11728,
+            "past": 272,
+            "recent": 40
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 6,
+      "reverse": false,
+      "before": false,
+      "cut": 10922,
+      "post": 11246,
+      "controlPost": 10923,
+      "firstDifference": 1,
+      "target": 1071,
+      "full": {
+        "delay": 70,
+        "recovery": 1536,
+        "peak512": 276,
+        "lastError": 11246,
+        "hits": 5767,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 0,
+            "recent": 37
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 70,
+        "recovery": 768,
+        "peak512": 276,
+        "lastError": 11246,
+        "hits": 5699,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 0,
+            "recent": 37
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 7,
+      "reverse": false,
+      "before": false,
+      "cut": 10921,
+      "post": 11231,
+      "controlPost": 10922,
+      "firstDifference": 1,
+      "target": 1090,
+      "full": {
+        "delay": 55,
+        "recovery": 3840,
+        "peak512": 242,
+        "lastError": 11230,
+        "hits": 5657,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 18,
+            "recent": 31
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 71,
+        "recovery": 1536,
+        "peak512": 240,
+        "lastError": 11230,
+        "hits": 5795,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 37,
+            "recent": 41
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 1,
+      "reverse": true,
+      "before": false,
+      "cut": 10922,
+      "post": 7556,
+      "controlPost": 10921,
+      "firstDifference": 5,
+      "target": 1310,
+      "full": {
+        "delay": 86,
+        "recovery": 1280,
+        "peak512": 214,
+        "lastError": 7554,
+        "hits": 4534,
+        "alerts": [
+          {
+            "event": 11008,
+            "past": 0,
+            "recent": 32
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 86,
+        "recovery": 768,
+        "peak512": 190,
+        "lastError": 7554,
+        "hits": 4784,
+        "alerts": [
+          {
+            "event": 11008,
+            "past": 0,
+            "recent": 32
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 6,
+      "reverse": true,
+      "before": false,
+      "cut": 10922,
+      "post": 11357,
+      "controlPost": 10923,
+      "firstDifference": 2,
+      "target": 1109,
+      "full": {
+        "delay": 54,
+        "recovery": 6656,
+        "peak512": 269,
+        "lastError": 11354,
+        "hits": 5760,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 0,
+            "recent": 26
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 54,
+        "recovery": 2304,
+        "peak512": 261,
+        "lastError": 11357,
+        "hits": 5787,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 0,
+            "recent": 26
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 7,
+      "reverse": true,
+      "before": false,
+      "cut": 10921,
+      "post": 11222,
+      "controlPost": 10922,
+      "firstDifference": 1,
+      "target": 1062,
+      "full": {
+        "delay": 55,
+        "recovery": 768,
+        "peak512": 287,
+        "lastError": 11220,
+        "hits": 5785,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 19,
+            "recent": 34
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 55,
+        "recovery": 768,
+        "peak512": 287,
+        "lastError": 11221,
+        "hits": 5736,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 19,
+            "recent": 34
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 1,
+      "reverse": false,
+      "before": false,
+      "cut": 10922,
+      "post": 7173,
+      "controlPost": 10921,
+      "firstDifference": 6,
+      "target": 1318,
+      "full": {
+        "delay": 70,
+        "recovery": null,
+        "peak512": 269,
+        "lastError": 7169,
+        "hits": 3977,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 17,
+            "recent": 40
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 70,
+        "recovery": 1536,
+        "peak512": 269,
+        "lastError": 7169,
+        "hits": 4475,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 17,
+            "recent": 40
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 6,
+      "reverse": false,
+      "before": false,
+      "cut": 10922,
+      "post": 10782,
+      "controlPost": 10923,
+      "firstDifference": 1,
+      "target": 1119,
+      "full": {
+        "delay": 70,
+        "recovery": 2560,
+        "peak512": 258,
+        "lastError": 10781,
+        "hits": 5684,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 0,
+            "recent": 28
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 70,
+        "recovery": 2048,
+        "peak512": 258,
+        "lastError": 10781,
+        "hits": 5661,
+        "alerts": [
+          {
+            "event": 10992,
+            "past": 0,
+            "recent": 28
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 7,
+      "reverse": false,
+      "before": false,
+      "cut": 10921,
+      "post": 11030,
+      "controlPost": 10922,
+      "firstDifference": 1,
+      "target": 1031,
+      "full": {
+        "delay": 55,
+        "recovery": 1280,
+        "peak512": 234,
+        "lastError": 11030,
+        "hits": 5515,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 17,
+            "recent": 35
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 55,
+        "recovery": 1280,
+        "peak512": 234,
+        "lastError": 11030,
+        "hits": 5609,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 17,
+            "recent": 35
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 1,
+      "reverse": true,
+      "before": false,
+      "cut": 10922,
+      "post": 7241,
+      "controlPost": 10921,
+      "firstDifference": 5,
+      "target": 1313,
+      "full": {
+        "delay": 86,
+        "recovery": 768,
+        "peak512": 177,
+        "lastError": 7240,
+        "hits": 4265,
+        "alerts": [
+          {
+            "event": 11008,
+            "past": 17,
+            "recent": 31
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 86,
+        "recovery": 768,
+        "peak512": 177,
+        "lastError": 7240,
+        "hits": 4559,
+        "alerts": [
+          {
+            "event": 11008,
+            "past": 17,
+            "recent": 31
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 6,
+      "reverse": true,
+      "before": false,
+      "cut": 10922,
+      "post": 11014,
+      "controlPost": 10923,
+      "firstDifference": 2,
+      "target": 1066,
+      "full": {
+        "delay": 54,
+        "recovery": 768,
+        "peak512": 248,
+        "lastError": 11014,
+        "hits": 5675,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 0,
+            "recent": 28
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 54,
+        "recovery": 768,
+        "peak512": 248,
+        "lastError": 11014,
+        "hits": 5611,
+        "alerts": [
+          {
+            "event": 10976,
+            "past": 0,
+            "recent": 28
+          },
+          {
+            "event": 19088,
+            "past": 278,
+            "recent": 42
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 7,
+      "reverse": true,
+      "before": false,
+      "cut": 10921,
+      "post": 11202,
+      "controlPost": 10922,
+      "firstDifference": 1,
+      "target": 1097,
+      "full": {
+        "delay": 103,
+        "recovery": 1280,
+        "peak512": 210,
+        "lastError": 11201,
+        "hits": 5606,
+        "alerts": [
+          {
+            "event": 11024,
+            "past": 59,
+            "recent": 49
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 87,
+        "recovery": 1280,
+        "peak512": 229,
+        "lastError": 11201,
+        "hits": 5626,
+        "alerts": [
+          {
+            "event": 11008,
+            "past": 33,
+            "recent": 41
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 1,
+      "reverse": false,
+      "before": true,
+      "cut": 7788,
+      "post": 3902,
+      "controlPost": 7508,
+      "firstDifference": 4,
+      "target": 2048,
+      "full": {
+        "delay": null,
+        "recovery": 1792,
+        "peak512": 102,
+        "lastError": 914,
+        "hits": 3719,
+        "alerts": [],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 180,
+        "recovery": 1024,
+        "peak512": 173,
+        "lastError": 144,
+        "hits": 3873,
+        "alerts": [
+          {
+            "event": 7968,
+            "past": 189,
+            "recent": 19
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 6,
+      "reverse": false,
+      "before": true,
+      "cut": 11451,
+      "post": 9557,
+      "controlPost": 11304,
+      "firstDifference": 5,
+      "target": 2048,
+      "full": {
+        "delay": 389,
+        "recovery": 1792,
+        "peak512": 120,
+        "lastError": 1089,
+        "hits": 9361,
+        "alerts": [
+          {
+            "event": 11840,
+            "past": 193,
+            "recent": 21
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 149,
+        "recovery": 1024,
+        "peak512": 256,
+        "lastError": 69,
+        "hits": 9517,
+        "alerts": [
+          {
+            "event": 11600,
+            "past": 247,
+            "recent": 28
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 7,
+      "reverse": false,
+      "before": true,
+      "cut": 11436,
+      "post": 9363,
+      "controlPost": 11340,
+      "firstDifference": 4,
+      "target": 2048,
+      "full": {
+        "delay": 388,
+        "recovery": 1280,
+        "peak512": 182,
+        "lastError": 413,
+        "hits": 9229,
+        "alerts": [
+          {
+            "event": 11824,
+            "past": 223,
+            "recent": 30
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 148,
+        "recovery": 1024,
+        "peak512": 225,
+        "lastError": 83,
+        "hits": 9326,
+        "alerts": [
+          {
+            "event": 11584,
+            "past": 229,
+            "recent": 27
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 1,
+      "reverse": true,
+      "before": true,
+      "cut": 7565,
+      "post": 11703,
+      "controlPost": 7495,
+      "firstDifference": 4,
+      "target": 2048,
+      "full": {
+        "delay": 1491,
+        "recovery": 2304,
+        "peak512": 136,
+        "lastError": 1392,
+        "hits": 11331,
+        "alerts": [
+          {
+            "event": 9056,
+            "past": 137,
+            "recent": 8
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 467,
+        "recovery": 1280,
+        "peak512": 144,
+        "lastError": 367,
+        "hits": 11604,
+        "alerts": [
+          {
+            "event": 8032,
+            "past": 147,
+            "recent": 8
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 6,
+      "reverse": true,
+      "before": true,
+      "cut": 11113,
+      "post": 9557,
+      "controlPost": 11326,
+      "firstDifference": 4,
+      "target": 2048,
+      "full": {
+        "delay": 87,
+        "recovery": 1536,
+        "peak512": 149,
+        "lastError": 662,
+        "hits": 9441,
+        "alerts": [
+          {
+            "event": 11200,
+            "past": 266,
+            "recent": 37
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 71,
+        "recovery": 1024,
+        "peak512": 205,
+        "lastError": 151,
+        "hits": 9530,
+        "alerts": [
+          {
+            "event": 11184,
+            "past": 266,
+            "recent": 39
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 27,
+      "node": 7,
+      "reverse": true,
+      "before": true,
+      "cut": 11271,
+      "post": 14435,
+      "controlPost": 11312,
+      "firstDifference": 3,
+      "target": 2048,
+      "full": {
+        "delay": 553,
+        "recovery": 1280,
+        "peak512": 245,
+        "lastError": 1497,
+        "hits": 14154,
+        "alerts": [
+          {
+            "event": 11824,
+            "past": 263,
+            "recent": 38
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 297,
+        "recovery": 1024,
+        "peak512": 242,
+        "lastError": 247,
+        "hits": 14321,
+        "alerts": [
+          {
+            "event": 11568,
+            "past": 254,
+            "recent": 32
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 1,
+      "reverse": false,
+      "before": true,
+      "cut": 7714,
+      "post": 4370,
+      "controlPost": 7287,
+      "firstDifference": 3,
+      "target": 2048,
+      "full": {
+        "delay": 814,
+        "recovery": 1536,
+        "peak512": 170,
+        "lastError": 733,
+        "hits": 4125,
+        "alerts": [
+          {
+            "event": 8528,
+            "past": 170,
+            "recent": 16
+          }
+        ],
+        "controlAlerts": [
+          {
+            "event": 12080,
+            "past": 209,
+            "recent": 24
+          }
+        ]
+      },
+      "window": {
+        "delay": 302,
+        "recovery": 1024,
+        "peak512": 181,
+        "lastError": 220,
+        "hits": 4295,
+        "alerts": [
+          {
+            "event": 8016,
+            "past": 181,
+            "recent": 16
+          }
+        ],
+        "controlAlerts": [
+          {
+            "event": 12080,
+            "past": 207,
+            "recent": 24
+          }
+        ]
+      }
+    },
+    {
+      "size": 81,
+      "node": 6,
+      "reverse": false,
+      "before": true,
+      "cut": 11599,
+      "post": 1365,
+      "controlPost": 10746,
+      "firstDifference": 1,
+      "target": null,
+      "full": {
+        "delay": 49,
+        "recovery": null,
+        "peak512": 231,
+        "lastError": 3,
+        "hits": 1364,
+        "alerts": [
+          {
+            "event": 11648,
+            "past": 246,
+            "recent": 35
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 49,
+        "recovery": null,
+        "peak512": 244,
+        "lastError": 1,
+        "hits": 1364,
+        "alerts": [
+          {
+            "event": 11648,
+            "past": 256,
+            "recent": 33
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 7,
+      "reverse": false,
+      "before": true,
+      "cut": 11457,
+      "post": 9831,
+      "controlPost": 10818,
+      "firstDifference": 1,
+      "target": 2048,
+      "full": {
+        "delay": 559,
+        "recovery": 2048,
+        "peak512": 106,
+        "lastError": 1335,
+        "hits": 9499,
+        "alerts": [
+          {
+            "event": 12016,
+            "past": 228,
+            "recent": 31
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 111,
+        "recovery": 1024,
+        "peak512": 261,
+        "lastError": 61,
+        "hits": 9801,
+        "alerts": [
+          {
+            "event": 11568,
+            "past": 263,
+            "recent": 39
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 1,
+      "reverse": true,
+      "before": true,
+      "cut": 7507,
+      "post": 10560,
+      "controlPost": 7391,
+      "firstDifference": 3,
+      "target": 2048,
+      "full": {
+        "delay": null,
+        "recovery": 2304,
+        "peak512": 71,
+        "lastError": 1441,
+        "hits": 10229,
+        "alerts": [
+          {
+            "event": 2256,
+            "past": 169,
+            "recent": 68
+          },
+          {
+            "event": 7008,
+            "past": 177,
+            "recent": 70
+          }
+        ],
+        "controlAlerts": [
+          {
+            "event": 2256,
+            "past": 169,
+            "recent": 68
+          },
+          {
+            "event": 7008,
+            "past": 177,
+            "recent": 70
+          },
+          {
+            "event": 10736,
+            "past": 220,
+            "recent": 29
+          }
+        ]
+      },
+      "window": {
+        "delay": 253,
+        "recovery": 1024,
+        "peak512": 174,
+        "lastError": 173,
+        "hits": 10500,
+        "alerts": [
+          {
+            "event": 2256,
+            "past": 169,
+            "recent": 68
+          },
+          {
+            "event": 7760,
+            "past": 176,
+            "recent": 16
+          }
+        ],
+        "controlAlerts": [
+          {
+            "event": 2256,
+            "past": 169,
+            "recent": 68
+          }
+        ]
+      }
+    },
+    {
+      "size": 81,
+      "node": 6,
+      "reverse": true,
+      "before": true,
+      "cut": 11122,
+      "post": 8193,
+      "controlPost": 11079,
+      "firstDifference": 2,
+      "target": 2048,
+      "full": {
+        "delay": 110,
+        "recovery": 1024,
+        "peak512": 240,
+        "lastError": 26,
+        "hits": 8175,
+        "alerts": [
+          {
+            "event": 11232,
+            "past": 236,
+            "recent": 28
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 62,
+        "recovery": 768,
+        "peak512": 262,
+        "lastError": 11,
+        "hits": 8187,
+        "alerts": [
+          {
+            "event": 11184,
+            "past": 264,
+            "recent": 39
+          }
+        ],
+        "controlAlerts": []
+      }
+    },
+    {
+      "size": 81,
+      "node": 7,
+      "reverse": true,
+      "before": true,
+      "cut": 11188,
+      "post": 10557,
+      "controlPost": 11066,
+      "firstDifference": 4,
+      "target": 2048,
+      "full": {
+        "delay": 652,
+        "recovery": 1536,
+        "peak512": 230,
+        "lastError": 3133,
+        "hits": 10166,
+        "alerts": [
+          {
+            "event": 11840,
+            "past": 263,
+            "recent": 35
+          }
+        ],
+        "controlAlerts": []
+      },
+      "window": {
+        "delay": 172,
+        "recovery": 1024,
+        "peak512": 206,
+        "lastError": 565,
+        "hits": 10482,
+        "alerts": [
+          {
+            "event": 11360,
+            "past": 251,
+            "recent": 37
+          }
+        ],
+        "controlAlerts": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "prefilled": {
+    "width": 2,
+    "cases": 256,
+    "copies": 64
+  },
+  "exhaustive": [
+    {
+      "bits": 1,
+      "cases": 4,
+      "changed": 3,
+      "max_output": 3,
+      "nodes": 10764,
+      "pulses": 16,
+      "stride": 138
+    },
+    {
+      "bits": 2,
+      "cases": 16,
+      "changed": 15,
+      "max_output": 9,
+      "nodes": 14352,
+      "pulses": 21,
+      "stride": 138
+    },
+    {
+      "bits": 3,
+      "cases": 64,
+      "changed": 63,
+      "max_output": 21,
+      "nodes": 17940,
+      "pulses": 26,
+      "stride": 138
+    },
+    {
+      "bits": 4,
+      "cases": 256,
+      "changed": 255,
+      "max_output": 45,
+      "nodes": 21528,
+      "pulses": 31,
+      "stride": 138
+    }
+  ],
+  "examples": {
+    "bits": 8,
+    "cases": 8,
+    "changed": 7,
+    "max_output": 765,
+    "nodes": 35880,
+    "pulses": 51,
+    "stride": 138
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "judge": {
+    "cases": 208,
+    "nodes": 55712,
+    "pulses": 24,
+    "sweeps": 2928,
+    "degree": 578
+  },
+  "sources": 192,
+  "diagnostic": [
+    {
+      "mixed": false,
+      "cases": 384,
+      "ambiguous": 24
+    },
+    {
+      "mixed": true,
+      "cases": 384,
+      "ambiguous": 8
+    }
+  ]
+}

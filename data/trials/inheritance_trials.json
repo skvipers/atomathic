@@ -1,0 +1,123 @@
+{
+  "cases": 21120,
+  "reversed": 21120,
+  "groups": [
+    {
+      "audit": false,
+      "damage": false,
+      "change": false,
+      "cases": 1760,
+      "repeated": 0,
+      "detected": 0,
+      "stale": 0
+    },
+    {
+      "audit": false,
+      "damage": false,
+      "change": true,
+      "cases": 1760,
+      "repeated": 0,
+      "detected": 1320,
+      "stale": 440
+    },
+    {
+      "audit": false,
+      "damage": true,
+      "change": false,
+      "cases": 3520,
+      "repeated": 880,
+      "detected": 0,
+      "stale": 0
+    },
+    {
+      "audit": false,
+      "damage": true,
+      "change": true,
+      "cases": 3520,
+      "repeated": 880,
+      "detected": 0,
+      "stale": 0
+    },
+    {
+      "audit": true,
+      "damage": false,
+      "change": false,
+      "cases": 1760,
+      "repeated": 440,
+      "detected": 0,
+      "stale": 0
+    },
+    {
+      "audit": true,
+      "damage": false,
+      "change": true,
+      "cases": 1760,
+      "repeated": 440,
+      "detected": 1760,
+      "stale": 0
+    },
+    {
+      "audit": true,
+      "damage": true,
+      "change": false,
+      "cases": 3520,
+      "repeated": 880,
+      "detected": 0,
+      "stale": 0
+    },
+    {
+      "audit": true,
+      "damage": true,
+      "change": true,
+      "cases": 3520,
+      "repeated": 880,
+      "detected": 0,
+      "stale": 0
+    }
+  ],
+  "distances": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "nodes": 514106,
+  "sweeps": 21024,
+  "degree": 1682
+}
