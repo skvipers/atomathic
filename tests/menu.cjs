@@ -40,6 +40,20 @@ async function run() {
     await page.reload();
     await page.waitForSelector('#syncSettings:visible');
 
+    // The phase-memory experiment and the clock-free comparison use different APIs.
+    await toggle.click();
+    await input.fill('фазовая память');
+    const memory = page.waitForResponse(r => r.url().endsWith('/api/phases'));
+    await options.first().click();
+    assert.ok((await (await memory).json()).phases.length);
+    await toggle.click();
+    await input.fill('без часов');
+    await options.first().click();
+    await page.waitForSelector('#causalPhaseResult:not(:empty)');
+    assert.equal(await page.locator('#phaseRows tr').count(), 8);
+    await page.selectOption('#phaseTime', 'even');
+    assert.match(await page.locator('#causalPhaseResult').innerText(), /различаются 0\./);
+
     for (const width of [320, 375, 720, 880, 1024, 1440]) {
       await page.setViewportSize({width, height: 720});
       for (const [query, selector] of [

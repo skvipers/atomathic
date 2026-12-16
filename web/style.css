@@ -220,7 +220,7 @@ nav{gap:clamp(12px,1.9vw,30px)}
 #causalTransport{padding:16px;background:#fff;color:var(--ink)}
 #causalTransport button{min-width:100px}
 #depthValue{font:13px var(--mono);white-space:nowrap;min-width:72px;text-align:right}
-#causalResult,#phaseResult{color:#5d43bd}
+#causalResult,#causalPhaseResult{color:#5d43bd}
 #assemblyInfo,#causalExplanation{font-size:13px}
 #phaseStudy{margin-top:20px}
 #phaseStudy td{font:14px var(--mono);letter-spacing:1px}

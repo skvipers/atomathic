@@ -21,6 +21,14 @@ class LayoutTests(unittest.TestCase):
                      TRIALS / "motion_trials.json"):
             self.assertTrue(path.is_file(), path)
 
+    def test_unique_ui_ids_and_post_routes(self):
+        html = (ROOT / 'web/index.html').read_text(encoding='utf-8')
+        server = (ROOT / 'lab.py').read_text(encoding='utf-8')
+        for keys in (re.findall(r'\bid="([^"]+)"', html),
+                     re.findall(r'if self.path == "(/api/[^"]+)"', server)):
+            self.assertTrue(keys)
+            self.assertEqual(len(keys), len(set(keys)), {k for k in keys if keys.count(k) > 1})
+
     def test_documentation(self):
         docs = [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md")]
         articles = {f: f.read_text(encoding="utf-8-sig") for f in docs}

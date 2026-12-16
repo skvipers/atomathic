@@ -129,13 +129,13 @@ const causalLab=(()=>{
     const theorem=space==='even'?' Чётные позиции совпадают при любом общем двоичном старте для всех тактов.':
       seed==='111'?' Для старта 111 различия возникают ровно на нечётных тактах.':
       seed==='1'?' Для старта 1 различия возникают на положительных чётных тактах.':'';
-    $('phaseResult').textContent='Вход '+seed+'. Среди '+observed+' наблюдаемых строк до такта 256 различаются '+different+
+    $('causalPhaseResult').textContent='Вход '+seed+'. Среди '+observed+' наблюдаемых строк до такта 256 различаются '+different+
       (different?' (впервые на такте '+first+').':'.')+theorem;
   }
   async function compare(){
     const token=++phaseToken,word=$('phaseSeed').value;
     try{
-      const data=await request('phases',{seed:word,ticks:256});
+      const data=await request('causal-phases',{seed:word,ticks:256});
       if(token!==phaseToken)return;
       seed=word;rows=data;renderPhases();
     }catch(e){notify(e.message)}

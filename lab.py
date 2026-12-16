@@ -315,7 +315,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.respond(two_clocks.twins())
             if self.path == "/api/common":
                 return self.respond(common.experiment(**args))
-            if self.path == "/api/phases":
+            if self.path == "/api/causal-phases":
                 return self.respond(causal.compare(**args))
             if self.path == "/api/blocks":
                 return self.respond(search(**args))
