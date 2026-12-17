@@ -29,7 +29,8 @@ const logicLab=(()=>{
     $('logicPlay').innerHTML=icon('pause');$('logicPlay').setAttribute('aria-label','Пауза');
     timer=setInterval(()=>{
       const k=frame(),next=run.stops.find(([n])=>n>k)?.[0]??run.max;
-      $('logicFrame').value=Math.min(next,k+(tab>=9?1:Math.ceil(run.max/160)));draw();
+      const step=['memory','trap'].includes(run.config?.mode)?run.stride:tab>=9?1:Math.ceil(run.max/160);
+      $('logicFrame').value=Math.min(next,k+step);draw();
       if(frame()===run.max)stop();
     },tab===0?55:tab===5?125:tab===6?195:tab===9?500:tab>=10?320:tab>=7?105:280);
   }
@@ -210,7 +211,10 @@ const logicLab=(()=>{
     seek(preserve?old:tab===1?run.n:tab===2?32:run.focus??run.max);
   }
   async function open(){
-    tab=Math.max(0,routes.indexOf(location.hash.split('/')[2]||''));
+    const path=location.hash.split('/');
+    tab=Math.max(0,routes.indexOf(path[2]||''));
+    if(path[2]==='tape'&&[...$('tapeMode').options].some(o=>o.value===path[3]))
+      $('tapeMode').value=path[3];
     if(data){setup();return}
     if(loading)return;
     loading=true;

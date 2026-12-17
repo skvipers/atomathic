@@ -1,5 +1,7 @@
 # Лента, указатель и двоичный счётчик
 
+Продолжение — [лента внутри ячейки](NESTED_TAPE.md).
+
 [Открыть опыт](http://127.0.0.1:8765/#geometry/logic/tape) · [Лента](../../experiments/logic/tape.py) · [Генератор ячеек](../../experiments/logic/tape_rules.py) · [Перебор](../../data/trials/tape_trials.json) · [Тесты](../../tests/test_tape.py)
 
 В свободной ленте один бит способен изменить направление среднего движения

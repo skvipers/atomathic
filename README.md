@@ -31,13 +31,15 @@ double-click `Atomathic.cmd`. The links below open experiments on your local ser
 In **Химия** (Chemistry) or **Геометрия** (Geometry), press `/` to search
 both sections. Try `rings`, `silence` or `fibonacci`. Use ↑, ↓, Enter and Esc.
 
-## Three experiments to try
+## Experiments to try
 
 | Open in the lab | What to change | What to look for |
 | --- | --- | --- |
 | [Geometry](http://127.0.0.1:8765/#geometry/face) | Change the observation speed | A ridge in a space-time diagram can look three-dimensional. [Model](docs/models/GEOMETRY.md) |
 | [Silence](http://127.0.0.1:8765/#chemistry/silence) | Compare a chain of length 2 with a long chain | Two complete records can differ even when no finite wait can certify one answer. [Proof](docs/signals/READ_FAMILY.md) |
 | [Rings](http://127.0.0.1:8765/#chemistry/rings) | Change the answers for `001011` and its mirror | Measure the number of states needed to read the input once in the best fixed order. [Analysis](docs/machines/RINGS.md) |
+| [Diagnosis](http://127.0.0.1:8765/#geometry/logic/tape/mean) | Choose a threshold uniformly or derive it from a random recording error | See how often expensive checks occur and how much work they take. [Proof](docs/logic/NESTED_MEAN.md) |
+| [Workspace](http://127.0.0.1:8765/#workspace) | Change the cost of switching between drafting and reviewing | Find the smallest possible peak workload for a team of three. [Model](docs/workspace/README.md) |
 
 ## Start with one rule
 
@@ -68,7 +70,7 @@ Development and exploration have used AI assistance.
 
 - [Pick a question](docs/OPEN_PROBLEMS.md) or [discuss a result](https://github.com/skvipers/atomathic/issues).
 - [Reproduction and contribution guide](CONTRIBUTING.md) · [Agent map (RU)](AGENTS.md)
-- [Web guide (RU)](docs/GUIDE.md) · [Research summary (RU)](docs/2026-12-16.md) · [Applications under study (RU)](docs/APPLICATIONS.md)
+- [Web guide (RU)](docs/GUIDE.md) · [Diagnosis and memory (RU)](docs/2026-12-17.md) · [Signals and programs (RU)](docs/2026-12-16.md) · [Applications under study (RU)](docs/APPLICATIONS.md)
 
 ```sh
 python -m experiments.models.worlds show 033-130 111 --ticks 4

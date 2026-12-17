@@ -2,8 +2,8 @@
 
 [Contributing](../CONTRIBUTING.md) · [Research log (RU)](../ROADMAP.md) · [GitHub issues](https://github.com/skvipers/atomathic/issues)
 
-Start with R594 for a small coding exercise. R449 and R591 ask for independent
-checks of existing results. The others are open or partially answered.
+Start with R594 for a small coding exercise. R449, R591, R594 and R595
+invite independent checks. The others are open or partially answered.
 Please search for the R number before starting a new issue.
 
 For the tape experiments the [local rule](machines/CLEAN_MACHINE.md) is
@@ -15,7 +15,7 @@ odd positions on the next. The tape is open and padded with zeros.
 
 Start with a binary word at x = 0 on the open tape, zeros outside. Count the words that leave the tape empty after exactly two pair updates, grouped by length and number of ones. Include the all-zero case separately. A brute-force table for small lengths with a test is a useful first contribution.
 
-[Background (RU)](machines/ERASER.md) · good first issue · [Issue #1](https://github.com/skvipers/atomathic/issues/1)
+[Background (RU)](machines/ERASER.md) · [Derivation to check (RU)](machines/VANISHING.md#r594-два-полутакта) · good first issue · [Issue #1](https://github.com/skvipers/atomathic/issues/1)
 
 ## R449 · Reproduce the silent-chain counterexample
 
@@ -45,7 +45,7 @@ Simulate delayed processing and reordered delivery. Compare passive logs, fixed 
 
 Extend R594 to four and six half-steps. Distinguish the first empty frame from an empty frame after an earlier erasure. Look for a recurrence and test it on lengths excluded from fitting.
 
-[Background (RU)](machines/ERASER.md) · experiment · [Issue #6](https://github.com/skvipers/atomathic/issues/6)
+[Background (RU)](machines/ERASER.md) · [Derivation to check (RU)](machines/VANISHING.md#r595-сроки-от-трёх-до-шести) · experiment · [Issue #6](https://github.com/skvipers/atomathic/issues/6)
 
 ## R596 · Separate stored messages from transient ones
 

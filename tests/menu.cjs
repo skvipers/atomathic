@@ -20,7 +20,9 @@ async function run() {
     await input.press('Enter');
     await page.waitForSelector('#fibSettings:visible');
     await page.keyboard.press('/');
-    assert.equal(await options.count(), 34);
+    assert.equal(await options.count(), 46);
+    await input.fill('geometry/logic/tape/');
+    assert.equal(await options.count(), 12);
     await input.fill('счетчик');
     await input.press('Enter');
     await page.waitForSelector('#slCounter:visible');
@@ -53,6 +55,23 @@ async function run() {
     assert.equal(await page.locator('#phaseRows tr').count(), 8);
     await page.selectOption('#phaseTime', 'even');
     assert.match(await page.locator('#causalPhaseResult').innerText(), /различаются 0\./);
+
+    // The search result, tape selector and URL should point to the same experiment.
+    await toggle.click();
+    await input.fill('R824');
+    assert.equal(await options.count(), 1);
+    await input.press('Enter');
+    await page.waitForSelector('#meanControls:visible');
+    await page.waitForSelector('#tapeScene .meanBoard:visible');
+    assert.equal(await page.inputValue('#tapeMode'), 'mean');
+    assert.equal(new URL(page.url()).hash, '#geometry/logic/tape/mean');
+    await page.selectOption('#tapeMode', 'residues');
+    await page.waitForSelector('#tapeScene .residueBoard:visible');
+    assert.equal(new URL(page.url()).hash, '#geometry/logic/tape/residues');
+    assert.equal(await toggle.locator('strong').innerText(), 'След умножения');
+    await page.reload();
+    await page.waitForSelector('#tapeScene .residueBoard:visible');
+    assert.equal(await page.inputValue('#tapeMode'), 'residues');
 
     for (const width of [320, 375, 720, 880, 1024, 1440]) {
       await page.setViewportSize({width, height: 720});

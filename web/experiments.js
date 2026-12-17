@@ -54,6 +54,22 @@ const experimentMenu = (() => {
     ['geometry/logic','Логика · знания',[
       ['witness','Свидетели'],['researcher','Исследователь'],
       ['inheritance','Наследование'],['lineage','Цепочка знаний'],['learning','Обучение']
+    ]],
+    ['geometry/logic/tape','Лента · диагностика',[
+      ['damage','Ошибка наблюдателя','геометрия ущерба'],
+      ['batches','Поиск ошибки по раундам','обратная связь пакеты'],
+      ['noisy','Ненадёжные ответы','ложь ошибка проверки'],
+      ['pairs','Два сбоя с одним следом','две ошибки пакеты инверсии R789'],
+      ['access','Потерянные эталоны','пропали регистры пары надёжность архива сверки R804 R805'],
+      ['threshold','Распознать порог ущерба','максимум катастрофа'],
+      ['frontier','Цена на большой глубине','7/12 Такаги цена сверок'],
+      ['mean','Средняя цена диагностики','порог распределение медиана случайный сбой работа R824 R825 R826 R827 R832'],
+      ['residues','След умножения','остатки произведение последние младшие биты чётность R846 R847 R848 R849 R850']
+    ]],
+    ['geometry/logic/tape','Лента · глубина и память',[
+      ['memory','Как измерить глубину','порядок память перемешивание пропуск вставка инверсия часы R811'],
+      ['blocks','32 блока и семь бит','порядок память перемешивание последний бит глубина 40 R814'],
+      ['trap','Зачем нужен пятый бит','память четыре бита счётчик совпадение два блока глубина R818 R822']
     ]]
   ];
   const names={chemistry:'Химия',geometry:'Геометрия'};
@@ -180,7 +196,9 @@ const experimentMenu = (() => {
     if(!names[section])return;
     if(!host)mount();
     if(['chemistry/not','chemistry/nand','chemistry/twice'].includes(path))path='chemistry/link';
-    current=items.find(i=>i.path===path)||items.find(i=>i.section===section);
+    current=items.find(i=>i.path===path)||
+      (path.startsWith('geometry/logic/tape/')&&items.find(i=>i.path==='geometry/logic/tape'))||
+      items.find(i=>i.section===section);
     trigger.querySelector('small').textContent=current.group;
     trigger.querySelector('strong').textContent=current.title;
     document.querySelector('#'+section+' > .intro').append(host);

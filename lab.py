@@ -20,7 +20,7 @@ from experiments.observers import (
 )
 from experiments.logic import (
     assembly, branch, cascade, fib_errors, fib_reader, fibonacci, formulas, fused,
-    readout, replay, rewrite, ripple, tape, tape_rules, wake,
+    nested_lab, readout, replay, rewrite, ripple, tape, tape_rules, wake,
 )
 from experiments.matter import (
     adder, catalyst, chemistry, copy_bit, emission, formation, interface, inverter,
@@ -57,6 +57,9 @@ FILES = {"/": ("web/index.html", "text/html"), "/style.css": ("web/style.css", "
          "/branch.js": ("web/branch.js", "text/javascript"),
          "/fused.js": ("web/fused.js", "text/javascript"),
          "/tape.js": ("web/tape.js", "text/javascript"),
+         "/diagnosis.js": ("web/diagnosis.js", "text/javascript"),
+         "/tape-depth.js": ("web/tape-depth.js", "text/javascript"),
+         "/api/nested-noisy6": (DATA_DIR / "certificates" / "nested_noisy6.json", "application/json"),
          "/ripple.js": ("web/ripple.js", "text/javascript"),
          "/fibonacci.js": ("web/fibonacci.js", "text/javascript"),
          "/fib_reader.js": ("web/fib_reader.js", "text/javascript"),
@@ -285,6 +288,18 @@ class Handler(BaseHTTPRequestHandler):
                 return self.respond(fibonacci.experiment(**args))
             if self.path == "/api/ripple":
                 return self.respond(ripple.experiment(**args))
+            if self.path == "/api/tape-frontier":
+                return self.respond(nested_lab.window(**args))
+            if self.path == "/api/tape-verdict":
+                return self.respond(nested_lab.verdict(**args))
+            if self.path == "/api/tape-pairs":
+                return self.respond(nested_lab.pair_trace(**args))
+            if self.path == "/api/tape-access":
+                return self.respond(nested_lab.access_trace(**args))
+            if self.path == "/api/tape-depth":
+                return self.respond(nested_lab.depth_trace(**args))
+            if self.path == "/api/tape-blocks":
+                return self.respond(nested_lab.block_trace(**args))
             if self.path == "/api/tape":
                 n, mode = args.get("n"), args.get("mode")
                 if type(n) is not int or not 2 <= n <= 12 or mode not in ("free", "joint", "absolute", "counter"):
